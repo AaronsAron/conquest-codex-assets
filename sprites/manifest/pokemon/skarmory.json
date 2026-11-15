@@ -39,7 +39,7 @@
                                           "id": "alternate-default",
                                           "path": "pokemon/skarmory/alternate-default/battle/animation.png",
                                           "animationFlags": {"asymmetric": true, "longAttack": false},
-                                          "artists": ["Soulja"],
+                                          "artists": ["Chunsoft", "Aaron's Aron"],
                                           "dateModified": "2026-04-01"
                                         }
                             ]

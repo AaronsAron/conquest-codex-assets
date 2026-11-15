@@ -10,7 +10,8 @@
 
   "credits": {
     "animation": [
-      { "name": "Soulja", "role": "draw" }
+      { "name": "Chunsoft", "role": "draw" },
+      { "name": "Aaron's Aron", "role": "convert" },
     ]
   },
 

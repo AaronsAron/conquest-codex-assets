@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+
+  "_documentation": {
+      "description": "Maps each assigned game Warrior Skill record to a stable Conquest Codex website identity. This allows Warrior Skill names and URLs to remain consistent across games, romhacks, and future naming changes.",
+      "mappingKey": "Each key under mappings is the game-local skillIndex from raw/warrior-skills.json. skillIndex is the authoritative connector between Warrior Skill-related files within this game. Only Warrior Skills assigned to Warriors are included.",
+      "fields": {
+            "websiteId": "Stable website route ID for this Warrior Skill. Equivalent Warrior Skills should use the same websiteId across games and romhacks whenever they represent the same skill.",
+            "displayName": "Name displayed by Conquest Codex. This may be more descriptive than the source game name when abbreviations or character limits were used.",
+            "notes": "Optional explanation for renamed Warrior Skills, shortened names, romhack-specific variants, or other mapping decisions."
+          },
+      "maintenance": "This file is intended to be generated once per game and then manually reviewed. Do not regenerate with --force after manual review unless replacing existing mappings is intentional."
+    },
+
+  "mappings": {
+    "20": {
+      "websiteId": "added-bonus",
+      "displayName": "Added Bonus",
+
+      "notes": ""
+    },
+
+    "21": {
+      "websiteId": "convalesce",
+      "displayName": "Convalesce",
+
+      "notes": ""
+    },
+
+    "22": {
+      "websiteId": "eagle-eye",
+      "displayName": "Eagle Eye",
+
+      "notes": ""
+    },
+
+    "23": {
+      "websiteId": "courage",
+      "displayName": "Courage",
+
+      "notes": ""
+    },
+
+    "24": {
+      "websiteId": "motivate",
+      "displayName": "Motivate",
+
+      "notes": ""
+    },
+
+    "25": {
+      "websiteId": "desire",
+      "displayName": "Desire",
+
+      "notes": ""
+    },
+
+    "26": {
+      "websiteId": "ambition",
+      "displayName": "Ambition",
+
+      "notes": ""
+    },
+
+    "27": {
+      "websiteId": "soft-light",
+      "displayName": "Soft Light",
+
+      "notes": ""
+    },
+
+    "28": {
+      "websiteId": "grand-dream",
+      "displayName": "Grand Dream",
+
+      "notes": ""
+    },
+
+    "29": {
+      "websiteId": "great-uniter",
+      "displayName": "Great Uniter",
+
+      "notes": ""
+    },
+
+    "30": {
+      "websiteId": "rebellion",
+      "displayName": "Rebellion",
+
+      "notes": ""
+    },
+
+    "31": {
+      "websiteId": "thunderclap",
+      "displayName": "Thunderclap",
+
+      "notes": ""
+    },
+
+    "32": {
+      "websiteId": "strategist",
+      "displayName": "Strategist",
+
+      "notes": ""
+    },
+
+    "33": {
+      "websiteId": "cold-eyes",
+      "displayName": "Cold Eyes",
+
+      "notes": ""
+    },
+
+    "34": {
+      "websiteId": "chesto",
+      "displayName": "Chesto!",
+
+      "notes": ""
+    },
+
+    "35": {
+      "websiteId": "nene-ninpo",
+      "displayName": "Nene Ninpo",
+
+      "notes": ""
+    },
+
+    "36": {
+      "websiteId": "furin-kazan",
+      "displayName": "Furin Kazan",
+
+      "notes": ""
+    },
+
+    "37": {
+      "websiteId": "one-eyed-dragon",
+      "displayName": "One-Eyed Dragon",
+
+      "notes": ""
+    },
+
+    "38": {
+      "websiteId": "inspiration",
+      "displayName": "Inspiration",
+
+      "notes": ""
+    },
+
+    "39": {
+      "websiteId": "grace",
+      "displayName": "Grace",
+
+      "notes": ""
+    },
+
+    "40": {
+      "websiteId": "father-figure",
+      "displayName": "Father Figure",
+
+      "notes": ""
+    },
+
+    "41": {
+      "websiteId": "vipers-bite",
+      "displayName": "Viper's Bite",
+
+      "notes": ""
+    },
+
+    "42": {
+      "websiteId": "mayhem",
+      "displayName": "Mayhem",
+
+      "notes": ""
+    },
+
+    "43": {
+      "websiteId": "resolution",
+      "displayName": "Resolution",
+
+      "notes": ""
+    },
+
+    "44": {
+      "websiteId": "lazybones",
+      "displayName": "Lazybones",
+
+      "notes": ""
+    },
+
+    "46": {
+      "websiteId": "typhoon",
+      "displayName": "Typhoon",
+
+      "notes": ""
+    },
+
+    "47": {
+      "websiteId": "bewilder",
+      "displayName": "Bewilder",
+
+      "notes": ""
+    },
+
+    "48": {
+      "websiteId": "ninjutsu",
+      "displayName": "Ninjutsu",
+
+      "notes": ""
+    },
+
+    "49": {
+      "websiteId": "trickster",
+      "displayName": "Trickster",
+
+      "notes": ""
+    },
+
+    "50": {
+      "websiteId": "willpower",
+      "displayName": "Willpower",
+
+      "notes": ""
+    },
+
+    "51": {
+      "websiteId": "cupid",
+      "displayName": "Cupid",
+
+      "notes": ""
+    },
+
+    "52": {
+      "websiteId": "love-and-honor",
+      "displayName": "Love & Honor",
+
+      "notes": ""
+    },
+
+    "53": {
+      "websiteId": "compassion",
+      "displayName": "Compassion",
+
+      "notes": ""
+    },
+
+    "54": {
+      "websiteId": "warrior-woman",
+      "displayName": "Warrior Woman",
+
+      "notes": ""
+    },
+
+    "55": {
+      "websiteId": "kabuki-dance",
+      "displayName": "Kabuki Dance",
+
+      "notes": ""
+    },
+
+    "56": {
+      "websiteId": "faith",
+      "displayName": "Faith",
+
+      "notes": ""
+    },
+
+    "57": {
+      "websiteId": "unrivaled",
+      "displayName": "Unrivaled",
+
+      "notes": ""
+    },
+
+    "58": {
+      "websiteId": "elegance",
+      "displayName": "Elegance",
+
+      "notes": ""
+    },
+
+    "59": {
+      "websiteId": "carefree",
+      "displayName": "Carefree",
+
+      "notes": ""
+    },
+
+    "60": {
+      "websiteId": "cunning",
+      "displayName": "Cunning",
+
+      "notes": ""
+    },
+
+    "61": {
+      "websiteId": "belief",
+      "displayName": "Belief",
+
+      "notes": ""
+    },
+
+    "62": {
+      "websiteId": "sacrifice",
+      "displayName": "Sacrifice",
+
+      "notes": ""
+    },
+
+    "63": {
+      "websiteId": "fortify",
+      "displayName": "Fortify",
+
+      "notes": ""
+    },
+
+    "68": {
+      "websiteId": "marksman",
+      "displayName": "Marksman",
+
+      "notes": ""
+    },
+
+    "69": {
+      "websiteId": "mighty-blow",
+      "displayName": "Mighty Blow",
+
+      "notes": ""
+    },
+
+    "70": {
+      "websiteId": "rally",
+      "displayName": "Rally",
+
+      "notes": ""
+    },
+
+    "71": {
+      "websiteId": "salve",
+      "displayName": "Salve",
+
+      "notes": ""
+    },
+
+    "72": {
+      "websiteId": "top-speed",
+      "displayName": "Top Speed",
+
+      "notes": ""
+    }
+  }
+}

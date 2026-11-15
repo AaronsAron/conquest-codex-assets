@@ -1,0 +1,725 @@
+[
+  {
+    "skillIndex": 20,
+    "name": "Added Bonus",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 2,
+
+    "effects": [
+      { "index": 24, "name": "Increase Status Chance", "amount": 30 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 21,
+    "name": "Convalesce",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 2,
+
+    "effects": [
+      { "index": 17, "name": "Restore Hp Over Time", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 22,
+    "name": "Eagle Eye",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 23,
+    "name": "Courage",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 5, "name": "Raise Range", "amount": 2 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 24,
+    "name": "Motivate",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 29, "name": "Additional Moves", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 25,
+    "name": "Desire",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 2 },
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 26,
+    "name": "Ambition",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 29, "name": "Additional Moves", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 27,
+    "name": "Soft Light",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 2,
+
+    "effects": [
+      { "index": 7, "name": "Restore Hp", "amount": 50 },
+      { "index": 9, "name": "Cure Status", "amount": 0 },
+      { "index": 17, "name": "Restore Hp Over Time", "amount": 0 }
+    ],
+
+    "animation": { "index": 203, "name": "Blue Yellow Stars" }
+  },
+
+  {
+    "skillIndex": 28,
+    "name": "Grand Dream",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 28, "name": "Increase Tension", "amount": 0 },
+      { "index": 5, "name": "Raise Range", "amount": 2 },
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 29,
+    "name": "Great Uniter",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 28, "name": "Increase Tension", "amount": 0 },
+      { "index": 5, "name": "Raise Range", "amount": 2 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 30,
+    "name": "Rebellion",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 31,
+    "name": "Thunderclap",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 32,
+    "name": "Strategist",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 2, "name": "Raise Speed", "amount": 1 },
+      { "index": 23, "name": "Block Crits", "amount": 0 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 33,
+    "name": "Cold Eyes",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 },
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 70 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 34,
+    "name": "Chesto!",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 2 },
+      { "index": 11, "name": "Cure Sleep", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 35,
+    "name": "Nene Ninpo",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 21, "name": "Dodge", "amount": 0 },
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 36,
+    "name": "Furin Kazan",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 37,
+    "name": "One-Eyed Dragon",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 2 },
+      { "index": 2, "name": "Raise Speed", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 38,
+    "name": "Inspiration",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 5, "name": "Raise Range", "amount": 1 },
+      { "index": 1, "name": "Raise Defence", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 39,
+    "name": "Grace",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 7, "name": "Restore Hp", "amount": 0 },
+      { "index": 9, "name": "Cure Status", "amount": 0 },
+      { "index": 18, "name": "Cant Move", "amount": 0 }
+    ],
+
+    "animation": { "index": 203, "name": "Blue Yellow Stars" }
+  },
+
+  {
+    "skillIndex": 40,
+    "name": "Father Figure",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 28, "name": "Increase Tension", "amount": 0 },
+      { "index": 1, "name": "Raise Defence", "amount": 1 },
+      { "index": 23, "name": "Block Crits", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 41,
+    "name": "Viper's Bite",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 27, "name": "Weaken Opponent Attack If Male", "amount": 100 },
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 42,
+    "name": "Mayhem",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 1 },
+      { "index": 31, "name": "Confuse Opponent", "amount": 30 },
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 50 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 43,
+    "name": "Resolution",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 1, "name": "Raise Defence", "amount": 3 },
+      { "index": 23, "name": "Block Crits", "amount": 0 },
+      { "index": 25, "name": "Block Status", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 44,
+    "name": "Lazybones",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 23, "name": "Block Crits", "amount": 0 },
+      { "index": 25, "name": "Block Status", "amount": 0 },
+      { "index": 24, "name": "Increase Status Chance", "amount": 40 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 46,
+    "name": "Typhoon",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 1 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 47,
+    "name": "Bewilder",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 2, "name": "Raise Speed", "amount": 2 },
+      { "index": 31, "name": "Confuse Opponent", "amount": 100 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 48,
+    "name": "Ninjutsu",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 3 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 },
+      { "index": 19, "name": "Climb Higher", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 49,
+    "name": "Trickster",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 2, "name": "Raise Speed", "amount": 2 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 },
+      { "index": 5, "name": "Raise Range", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 50,
+    "name": "Willpower",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 29, "name": "Additional Moves", "amount": 1 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 51,
+    "name": "Cupid",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 52,
+    "name": "Love & Honor",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 2,
+
+    "effects": [
+      { "index": 17, "name": "Restore Hp Over Time", "amount": 0 },
+      { "index": 9, "name": "Cure Status", "amount": 0 },
+      { "index": 28, "name": "Increase Tension", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 53,
+    "name": "Compassion",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 2,
+
+    "effects": [
+      { "index": 17, "name": "Restore Hp Over Time", "amount": 0 },
+      { "index": 9, "name": "Cure Status", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 54,
+    "name": "Warrior Woman",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 2, "name": "Raise Speed", "amount": 2 },
+      { "index": 0, "name": "Raise Attack", "amount": 1 },
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 50 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 55,
+    "name": "Kabuki Dance",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 56,
+    "name": "Faith",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 57,
+    "name": "Unrivaled",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 2 },
+      { "index": 1, "name": "Raise Defence", "amount": 2 },
+      { "index": 2, "name": "Raise Speed", "amount": 2 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 58,
+    "name": "Elegance",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 2 },
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 59,
+    "name": "Carefree",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 2 },
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 50 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 60,
+    "name": "Cunning",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 2, "name": "Raise Speed", "amount": 2 },
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 },
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 61,
+    "name": "Belief",
+
+    "target": { "index": 2, "name": "All Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 }
+    ],
+
+    "animation": { "index": 213, "name": "Blue Rising Blobs" }
+  },
+
+  {
+    "skillIndex": 62,
+    "name": "Sacrifice",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 3 },
+      { "index": 5, "name": "Raise Range", "amount": 3 },
+      { "index": 22, "name": "Lower Hp To One", "amount": 0 }
+    ],
+
+    "animation": { "index": 215, "name": "Healing Stars" }
+  },
+
+  {
+    "skillIndex": 63,
+    "name": "Fortify",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 1, "name": "Raise Defence", "amount": 2 },
+      { "index": 23, "name": "Block Crits", "amount": 0 },
+      { "index": 25, "name": "Block Status", "amount": 0 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  },
+
+  {
+    "skillIndex": 68,
+    "name": "Marksman",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 4, "name": "Raise Crit Chance", "amount": 6 },
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 20 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  },
+
+  {
+    "skillIndex": 69,
+    "name": "Mighty Blow",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 2 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  },
+
+  {
+    "skillIndex": 70,
+    "name": "Rally",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 0, "name": "Raise Attack", "amount": 1 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  },
+
+  {
+    "skillIndex": 71,
+    "name": "Salve",
+
+    "target": { "index": 1, "name": "Self and Adjacent Allies" },
+    "duration": 0,
+
+    "effects": [
+      { "index": 9, "name": "Cure Status", "amount": 0 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  },
+
+  {
+    "skillIndex": 72,
+    "name": "Top Speed",
+
+    "target": { "index": 0, "name": "Self" },
+    "duration": 1,
+
+    "effects": [
+      { "index": 5, "name": "Raise Range", "amount": 2 }
+    ],
+
+    "animation": { "index": 255, "name": "Default" }
+  }
+]

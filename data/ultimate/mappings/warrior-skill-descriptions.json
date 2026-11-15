@@ -1,0 +1,385 @@
+[
+  {
+    "skillIndex": 20,
+    "skillName": "Added Bonus",
+
+    "shortDescription": "Self: +30% move secondary effect chance for two turns.",
+    "longDescription": "This Pokemon's moves have a 30% increased chance of it's secondary effects triggering until the end of its second turn after activation."
+  },
+
+  {
+    "skillIndex": 21,
+    "skillName": "Convalesce",
+
+    "shortDescription": "All allies: restores 12.5% of HP at start of next turn.",
+    "longDescription": "Restores 12.5% of max HP to all allied Pokemon at the start of the user's next turn."
+  },
+
+  {
+    "skillIndex": 22,
+    "skillName": "Eagle Eye",
+
+    "shortDescription": "Self: bypasses accuracy checks this turn.",
+    "longDescription": "This Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation this turn."
+  },
+
+  {
+    "skillIndex": 23,
+    "skillName": "Courage",
+
+    "shortDescription": "Self: +1 Attack and +2 Range this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by one stage and this Pokemon's Range is raised by two this turn."
+  },
+
+  {
+    "skillIndex": 24,
+    "skillName": "Motivate",
+
+    "shortDescription": "Self: can take two actions this turn.",
+    "longDescription": "This Pokemon can move and attack twice this turn."
+  },
+
+  {
+    "skillIndex": 25,
+    "skillName": "Desire",
+
+    "shortDescription": "Self: +1 Attack and +2 Range this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by one stage and this Pokemon's Range is raised by two this turn."
+  },
+
+  {
+    "skillIndex": 26,
+    "skillName": "Ambition",
+
+    "shortDescription": "Self: can take two actions this turn.",
+    "longDescription": "This Pokemon can move and attack twice this turn."
+  },
+
+  {
+    "skillIndex": 27,
+    "skillName": "Soft Light",
+
+    "shortDescription": "All allies: restores 50 HP, cures status conditions, restore 12.5% HP start of next turn.",
+    "longDescription": "All allied Pokemon Immediately restore 100 HP, are cured of all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep), and restore 12.5% of max HP at the start of the user's next turn."
+  },
+
+  {
+    "skillIndex": 28,
+    "skillName": "Grand Dream",
+
+    "shortDescription": "Self: +1 Attack, +2 Range, and +1 Energy this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by one stage, this Pokemon's Range is raised by two, and this Pokemon's Energy is raised by one this turn."
+  },
+
+  {
+    "skillIndex": 29,
+    "skillName": "Great Uniter",
+
+    "shortDescription": "Self and ajacent allies: +1 Attack, +2 Range, and +1 Energy this turn.",
+    "longDescription": "This turn, Attack stat is raised by one stage, Range is raised by two, and Energy is raised by one to this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 30,
+    "skillName": "Rebellion",
+
+    "shortDescription": "Self and adjacent allies: bypasses accuracy checks and boosted crit-rate this turn.",
+    "longDescription": "This turn, moves do not check for accuracy and bypass dodge-granting abilities during damage calculation and the Critical Hit rate is raised by six stages for this Pokemon and adjacent allies when the skill was activated."
+  },
+
+  {
+    "skillIndex": 31,
+    "skillName": "Thunderclap",
+
+    "shortDescription": "Self and adjacent allies: +1 Attack this turn.",
+    "longDescription": "This turn, raises the Attack stat by one stage of all allied Pokemon."
+  },
+
+  {
+    "skillIndex": 32,
+    "skillName": "Strategist",
+
+    "shortDescription": "All allies: +1 Speed, blocks critical hits, and boosted crit-rate this turn.",
+    "longDescription": "Raises the Speed stat by one stage, blocks enemies from landing critical hits on allied Pokemon, and boosts the Critical Hit rate by one stage for all allied Pokemon this turn."
+  },
+
+  {
+    "skillIndex": 33,
+    "skillName": "Cold Eyes",
+
+    "shortDescription": "Self: bypasses accuracy checks and +70% flinch chance this turn.",
+    "longDescription": "This Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation and have a 70% chance to flinch the target this turn."
+  },
+
+  {
+    "skillIndex": 34,
+    "skillName": "Chesto!",
+
+    "shortDescription": "Self and adjacent allies: +2 Attack and cures sleep.",
+    "longDescription": "This turn, raises the Attack stat by two stages and cures of sleep this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 35,
+    "skillName": "Nene Ninpo",
+
+    "shortDescription": "Self: dodges all attacks until it's next turn, +1 Attack, boosted crit-rate this turn.",
+    "longDescription": "This Pokemon dodges all attacks from allies and enemies until the start of its next turn. This  turn, raises the Attack stat by one stage and the raises the Critical Hit rate by one stage."
+  },
+
+  {
+    "skillIndex": 36,
+    "skillName": "Furin Kazan",
+
+    "shortDescription": "All allies: +1 Attack this turn.",
+    "longDescription": "Raises the Attack stat by one stage of all allied Pokemon this turn."
+  },
+
+  {
+    "skillIndex": 37,
+    "skillName": "One-Eyed Dragon",
+
+    "shortDescription": "Self and adjacent allies: +2 Range and +1 Speed for this turn.",
+    "longDescription": "This turn, raises the Range by two and the Speed stat by one stage of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 38,
+    "skillName": "Inspiration",
+
+    "shortDescription": "Self and adjacent allies: +1 Attack, +1 Defense, +1 Range this turn.",
+    "longDescription": "Until the start of its next turn, raises the Attack stat by one stage, the Defense stat by one stage, and Range by one of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 39,
+    "skillName": "Grace",
+
+    "shortDescription": "Self: fully restore HP, cure status conditions, and Range to 0 this turn.",
+    "longDescription": "Immediately restores this Pokemon to full HP, cures this Pokemon of any status conditions, and lowers its Range to zero this turn."
+  },
+
+  {
+    "skillIndex": 40,
+    "skillName": "Father Figure",
+
+    "shortDescription": "All allies: +1 Defense, +1 Energy, and blocks critical hits this turn.",
+    "longDescription": "Until the start of its next turn, raises the Defense stat by one stage, Energy by one, and blocks enemies from landing critical hits on allied Pokemon."
+  },
+
+  {
+    "skillIndex": 41,
+    "skillName": "Viper's Bite",
+
+    "shortDescription": "Self: boosted crit-rate, bypasses accuracy checks, 100% status chance on male Warriors this turn.",
+    "longDescription": "This turn, this Pokemon's Critical Hit rate is raised by one stage, its moves do not check for accuracy and bypass dodge-granting abilities during damage calculation, and its moves have an 100% chance to inflict a status condition againt Pokemon used by male Warriors."
+  },
+
+  {
+    "skillIndex": 42,
+    "skillName": "Mayhem",
+
+    "shortDescription": "Self: +1 Range, 30% chance to confuse, and 50% chance to flinch this turn.",
+    "longDescription": "Raises the Range by one of this Pokemon. This Pokemon's moves have a 30% chance to confuse the target and a 50% chance to make the target flinch. These effects last until the end of its turn."
+  },
+
+  {
+    "skillIndex": 43,
+    "skillName": "Resolution",
+
+    "shortDescription": "Self and adjacent allies: +3 Defense, blocks critical hits and status conditions this turn.",
+    "longDescription": "This turn, raises the Defense stat by three stages and blocks enemies from landing critical hits or inflicting status conditions on this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 44,
+    "skillName": "Lazybones",
+
+    "shortDescription": "All allies: blocks critical hits and status conditions, 40% chance to inflict status this turn.",
+    "longDescription": "Blocks enemies from landing critical hits on allied Pokemon. Prevents allied Pokemon from being afflicted with status conditions. These effects last until the start of its next turn."
+  },
+
+  {
+    "skillIndex": 46,
+    "skillName": "Typhoon",
+
+    "shortDescription": "Self and adjacent allies: +1 Range and boosted crit-rate this turn.",
+    "longDescription": "This turn, raises Range by one and the Critical Hit rate by six stages of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 47,
+    "skillName": "Bewilder",
+
+    "shortDescription": "Self: +2 Speed and 100% chance to inflict confusion this turn.",
+    "longDescription": "This turn, raises the Speed stat by one stage and moves this Pokemon have a 100% chance to inflict confusion."
+  },
+
+  {
+    "skillIndex": 48,
+    "skillName": "Ninjutsu",
+
+    "shortDescription": "Self: +3 Range, bypass height movement restriction, boosted crit-rate this turn.",
+    "longDescription": "Raises the Range by three of this Pokemon. This Pokemon's Critical Hit rate is raised by six stages. This Pokemon can move around freely and is not limited by terrain height. These effects last until the end of its turn."
+  },
+
+  {
+    "skillIndex": 49,
+    "skillName": "Trickster",
+
+    "shortDescription": "Self: +2 Speed, +1 Range, and boosted crit-rate this turn.",
+    "longDescription": "Raises the Speed stat by two stages and Range by one of this Pokemon. This Pokemon's Critical Hit rate is raised by six stages. These effects last until the end of its turn."
+  },
+
+  {
+    "skillIndex": 50,
+    "skillName": "Willpower",
+
+    "shortDescription": "Self: can take two actions this turn.",
+    "longDescription": "This Pokemon can move and attack twice this turn."
+  },
+
+  {
+    "skillIndex": 51,
+    "skillName": "Cupid",
+
+    "shortDescription": "Self: bypass accuracy check; boost Attack for every female Warrior in battle; +1 Attack this turn.",
+    "longDescription": "This Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation. Raise this Pokemon's Attack stat per female Warrior in battle (30% of the stat prior to skill activation per female warrior), then raise the Attack stat by one stage. These effects last for this turn."
+  },
+
+  {
+    "skillIndex": 52,
+    "skillName": "Love & Honor",
+
+    "shortDescription": "All allies: +1 Energy and cures status this turn; restores 12.5% of HP at start of next turn.",
+    "longDescription": "This turn, raises Energy by one and cures status conditions of all allied Pokemon. Restores 12.5% of max HP to all allied Pokemon at the start of the user's next turn."
+  },
+
+  {
+    "skillIndex": 53,
+    "skillName": "Compassion",
+
+    "shortDescription": "All allies: cures status conditions this turn; restores 12.5% of HP at start of next turn.",
+    "longDescription": "Immediately cures all allied Pokemon of status conditions. Restores 12.5% of max HP to all allied Pokemon at the start of the user's next turn."
+  },
+
+  {
+    "skillIndex": 54,
+    "skillName": "Warrior Woman",
+
+    "shortDescription": "Self: +1 Attack, +2 Speed and 50% chance to flinch targets this turn.",
+    "longDescription": "This turn, this Pokemon's Attack stat is raised by one stage, Speed stat is raised by two stages, and this Pokemon's moves have a 50% chance to flinch the target."
+  },
+
+  {
+    "skillIndex": 55,
+    "skillName": "Kabuki Dance",
+
+    "shortDescription": "All allies: +1 Attack this turn.",
+    "longDescription": "Raise the Attack stat by one stage of all allied Pokemon this turn."
+  },
+
+  {
+    "skillIndex": 56,
+    "skillName": "Faith",
+
+    "shortDescription": "All allies: bypasses accuracy checks this turn.",
+    "longDescription": "Moves from all allied Pokemon do not check for accuracy and bypass dodge-granting abilities during damage calculation this turn. "
+  },
+
+  {
+    "skillIndex": 57,
+    "skillName": "Unrivaled",
+
+    "shortDescription": "Self: +2 Attack, +2 Defense, and +2 Speed this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by two stages, its Defense stat is raised by two stages, and its Speed stat is raised by two stages this turn."
+  },
+
+  {
+    "skillIndex": 58,
+    "skillName": "Elegance",
+
+    "shortDescription": "Self: +2 Range and bypasses accuracy checks this turn.",
+    "longDescription": "This Pokemon's Range is raised by two and this Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation this turn."
+  },
+
+  {
+    "skillIndex": 59,
+    "skillName": "Carefree",
+
+    "shortDescription": "Self: +2 Attack and +50% chance to flinch target this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by two stages and this Pokemon's moves have a 50% chance to make the target flinch this turn."
+  },
+
+  {
+    "skillIndex": 60,
+    "skillName": "Cunning",
+
+    "shortDescription": "Self: +2 Speed, bypasses accuracy checks, and boosted crit-rate this turn.",
+    "longDescription": "This Pokemon's Speed stat is raised by two stages, the Critical Hit rate is raised by six stages, and this Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation. These effects last until the end of its turn."
+  },
+
+  {
+    "skillIndex": 61,
+    "skillName": "Belief",
+
+    "shortDescription": "All allies: bypasses accuracy checks this turn.",
+    "longDescription": "Moves from all allied Pokemon do not check for accuracy and bypass dodge-granting abilities during damage calculation this turn."
+  },
+
+  {
+    "skillIndex": 62,
+    "skillName": "Sacrifice",
+
+    "shortDescription": "Self: +3 Attack and +3 Range this turn; HP reduced to 1.",
+    "longDescription": "This Pokemon's Attack stat is raised by three stages and this Pokemon's Range is raised by three this turn. This Pokemon's HP is reduced to one."
+  },
+
+  {
+    "skillIndex": 63,
+    "skillName": "Fortify",
+
+    "shortDescription": "Self: +2 Defense, blocks critical hits and status conditions this turn.",
+    "longDescription": "This turn, raises the Defense stat by two stages and blocks enemies from landing critical hits or inflicting status conditions on this Pokemon."
+  },
+
+  {
+    "skillIndex": 68,
+    "skillName": "Marksman",
+
+    "shortDescription": "Self: boosted crit-rate and 20% chance to flinch target this turn.",
+    "longDescription": "This Pokemon's Critical Hit rate is raised by six stages and this Pokemon's moves have a 20% chance to flinch the target this turn."
+  },
+
+  {
+    "skillIndex": 69,
+    "skillName": "Mighty Blow",
+
+    "shortDescription": "Self: +2 Attack this turn.",
+    "longDescription": "This Pokemon's Attack stat is raised by two stages this turn."
+  },
+
+  {
+    "skillIndex": 70,
+    "skillName": "Rally",
+
+    "shortDescription": "Self and adjacent allies: +1 Attack this turn.",
+    "longDescription": "This turn, Attack stat by one stage of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 71,
+    "skillName": "Salve",
+
+    "shortDescription": "Self and adjacent allies: cures status conditions.",
+    "longDescription": "This turn, cures all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep) of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+  },
+
+  {
+    "skillIndex": 72,
+    "skillName": "Top Speed",
+
+    "shortDescription": "Self: +2 Range this turn.",
+    "longDescription": "This Pokemon's Range is raised by two this turn."
+  }
+]
