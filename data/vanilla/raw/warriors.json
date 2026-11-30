@@ -9,8 +9,12 @@
     "spriteIndex": 0,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -49,8 +53,12 @@
     "spriteIndex": 1,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 23, "skillName": "Courage" },
 
@@ -89,8 +97,12 @@
     "spriteIndex": 2,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 24, "skillName": "Motivate" },
 
@@ -113,8 +125,12 @@
     "spriteIndex": 3,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -153,8 +169,12 @@
     "spriteIndex": 4,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 23, "skillName": "Courage" },
 
@@ -193,8 +213,12 @@
     "spriteIndex": 5,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 24, "skillName": "Motivate" },
 
@@ -217,8 +241,13 @@
     "spriteIndex": 6,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "electric"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 25, "skillName": "Desire" },
 
@@ -257,8 +286,13 @@
     "spriteIndex": 7,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "electric"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 26, "skillName": "Ambition" },
 
@@ -281,8 +315,13 @@
     "spriteIndex": 8,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal", "dragon"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -321,8 +360,13 @@
     "spriteIndex": 9,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal", "dragon"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 27, "skillName": "Soft Light" },
 
@@ -345,8 +389,13 @@
     "spriteIndex": 10,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "fighting"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -385,8 +434,13 @@
     "spriteIndex": 11,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "fighting"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 28, "skillName": "Grand Dream" },
 
@@ -425,8 +479,13 @@
     "spriteIndex": 12,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "fighting"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 29, "skillName": "Great Uniter" },
 
@@ -449,8 +508,12 @@
     "spriteIndex": 13,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -489,8 +552,12 @@
     "spriteIndex": 14,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 30, "skillName": "Rebellion" },
 
@@ -513,8 +580,12 @@
     "spriteIndex": 15,
     "genderId": "female",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -553,8 +624,12 @@
     "spriteIndex": 16,
     "genderId": "female",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 31, "skillName": "Thunderclap" },
 
@@ -577,8 +652,12 @@
     "spriteIndex": 17,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -617,8 +696,12 @@
     "spriteIndex": 18,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 32, "skillName": "Strategist" },
 
@@ -641,8 +724,14 @@
     "spriteIndex": 19,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice", "flying"],
-    "weaknessTypeIds": ["steel", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -681,8 +770,14 @@
     "spriteIndex": 20,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice", "flying"],
-    "weaknessTypeIds": ["steel", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 33, "skillName": "Cold Eyes" },
 
@@ -705,8 +800,12 @@
     "spriteIndex": 21,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -745,8 +844,12 @@
     "spriteIndex": 22,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 34, "skillName": "Chesto!" },
 
@@ -769,8 +872,14 @@
     "spriteIndex": 23,
     "genderId": "female",
 
-    "specialityTypeIds": ["poison", "flying"],
-    "weaknessTypeIds": ["psychic", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -809,8 +918,14 @@
     "spriteIndex": 24,
     "genderId": "female",
 
-    "specialityTypeIds": ["poison", "flying"],
-    "weaknessTypeIds": ["psychic", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 35, "skillName": "Nene Ninp?" },
 
@@ -833,8 +948,13 @@
     "spriteIndex": 25,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground", "rock"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -873,8 +993,13 @@
     "spriteIndex": 26,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground", "rock"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 36, "skillName": "F?rin Kazan" },
 
@@ -897,8 +1022,12 @@
     "spriteIndex": 27,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -937,8 +1066,12 @@
     "spriteIndex": 28,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 37, "skillName": "One-Eyed Dragon" },
 
@@ -961,8 +1094,13 @@
     "spriteIndex": 29,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "fighting"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -1001,8 +1139,13 @@
     "spriteIndex": 30,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "fighting"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 38, "skillName": "Inspiration" },
 
@@ -1025,8 +1168,14 @@
     "spriteIndex": 31,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "steel"],
-    "weaknessTypeIds": ["ice", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -1065,8 +1214,14 @@
     "spriteIndex": 32,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "steel"],
-    "weaknessTypeIds": ["ice", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 39, "skillName": "Grace" },
 
@@ -1089,8 +1244,12 @@
     "spriteIndex": 33,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -1129,8 +1288,12 @@
     "spriteIndex": 34,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 40, "skillName": "Father Figure" },
 
@@ -1153,8 +1316,14 @@
     "spriteIndex": 35,
     "genderId": "female",
 
-    "specialityTypeIds": ["ghost", "dragon"],
-    "weaknessTypeIds": ["bug", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -1193,8 +1362,14 @@
     "spriteIndex": 36,
     "genderId": "female",
 
-    "specialityTypeIds": ["ghost", "dragon"],
-    "weaknessTypeIds": ["bug", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 41, "skillName": "Viper's Bite" },
 
@@ -1217,8 +1392,12 @@
     "spriteIndex": 37,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -1257,8 +1436,12 @@
     "spriteIndex": 38,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 42, "skillName": "Mayhem" },
 
@@ -1281,8 +1464,14 @@
     "spriteIndex": 39,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "rock"],
-    "weaknessTypeIds": ["fire", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -1321,8 +1510,14 @@
     "spriteIndex": 40,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "rock"],
-    "weaknessTypeIds": ["fire", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 43, "skillName": "Resolution" },
 
@@ -1345,8 +1540,14 @@
     "spriteIndex": 41,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric", "fire"],
-    "weaknessTypeIds": ["ground", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -1385,8 +1586,14 @@
     "spriteIndex": 42,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric", "fire"],
-    "weaknessTypeIds": ["ground", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 44, "skillName": "Lazybones" },
 
@@ -1409,8 +1616,14 @@
     "spriteIndex": 43,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -1449,8 +1662,14 @@
     "spriteIndex": 44,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 45, "skillName": "Extinguish" },
 
@@ -1473,8 +1692,14 @@
     "spriteIndex": 45,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "normal"],
-    "weaknessTypeIds": ["rock", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -1513,8 +1738,14 @@
     "spriteIndex": 46,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "normal"],
-    "weaknessTypeIds": ["rock", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 46, "skillName": "Typhoon" },
 
@@ -1537,8 +1768,14 @@
     "spriteIndex": 47,
     "genderId": "female",
 
-    "specialityTypeIds": ["psychic", "ice"],
-    "weaknessTypeIds": ["bug", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -1577,8 +1814,14 @@
     "spriteIndex": 48,
     "genderId": "female",
 
-    "specialityTypeIds": ["psychic", "ice"],
-    "weaknessTypeIds": ["bug", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 47, "skillName": "Bewilder" },
 
@@ -1601,8 +1844,14 @@
     "spriteIndex": 49,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "poison"],
-    "weaknessTypeIds": ["ground", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -1641,8 +1890,14 @@
     "spriteIndex": 50,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "poison"],
-    "weaknessTypeIds": ["ground", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 48, "skillName": "Ninjutsu" },
 
@@ -1665,8 +1920,14 @@
     "spriteIndex": 51,
     "genderId": "female",
 
-    "specialityTypeIds": ["dark", "ice"],
-    "weaknessTypeIds": ["bug", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -1705,8 +1966,14 @@
     "spriteIndex": 52,
     "genderId": "female",
 
-    "specialityTypeIds": ["dark", "ice"],
-    "weaknessTypeIds": ["bug", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 49, "skillName": "Trickster" },
 
@@ -1729,8 +1996,14 @@
     "spriteIndex": 53,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "flying"],
-    "weaknessTypeIds": ["ground", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -1769,8 +2042,14 @@
     "spriteIndex": 54,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "flying"],
-    "weaknessTypeIds": ["ground", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 50, "skillName": "Willpower" },
 
@@ -1793,8 +2072,14 @@
     "spriteIndex": 55,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "flying"],
-    "weaknessTypeIds": ["rock", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -1833,8 +2118,14 @@
     "spriteIndex": 56,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "flying"],
-    "weaknessTypeIds": ["rock", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 51, "skillName": "Cupid" },
 
@@ -1857,8 +2148,12 @@
     "spriteIndex": 57,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -1897,8 +2192,12 @@
     "spriteIndex": 58,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 52, "skillName": "Love & Honor" },
 
@@ -1921,8 +2220,14 @@
     "spriteIndex": 59,
     "genderId": "female",
 
-    "specialityTypeIds": ["ice", "ghost"],
-    "weaknessTypeIds": ["fighting", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -1961,8 +2266,14 @@
     "spriteIndex": 60,
     "genderId": "female",
 
-    "specialityTypeIds": ["ice", "ghost"],
-    "weaknessTypeIds": ["fighting", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 53, "skillName": "Compassion" },
 
@@ -1985,8 +2296,14 @@
     "spriteIndex": 61,
     "genderId": "female",
 
-    "specialityTypeIds": ["fire", "rock"],
-    "weaknessTypeIds": ["water", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -2025,8 +2342,14 @@
     "spriteIndex": 62,
     "genderId": "female",
 
-    "specialityTypeIds": ["fire", "rock"],
-    "weaknessTypeIds": ["water", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 54, "skillName": "Warrior Woman" },
 
@@ -2049,8 +2372,14 @@
     "spriteIndex": 63,
     "genderId": "female",
 
-    "specialityTypeIds": ["bug", "fire"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -2089,8 +2418,14 @@
     "spriteIndex": 64,
     "genderId": "female",
 
-    "specialityTypeIds": ["bug", "fire"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 55, "skillName": "Kabuki Dance" },
 
@@ -2113,8 +2448,13 @@
     "spriteIndex": 65,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "steel"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -2153,8 +2493,13 @@
     "spriteIndex": 66,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "steel"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 56, "skillName": "Faith" },
 
@@ -2177,8 +2522,13 @@
     "spriteIndex": 67,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -2217,8 +2567,13 @@
     "spriteIndex": 68,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 57, "skillName": "Unrivaled" },
 
@@ -2241,8 +2596,14 @@
     "spriteIndex": 69,
     "genderId": "female",
 
-    "specialityTypeIds": ["water", "steel"],
-    "weaknessTypeIds": ["grass", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -2281,8 +2642,14 @@
     "spriteIndex": 70,
     "genderId": "female",
 
-    "specialityTypeIds": ["water", "steel"],
-    "weaknessTypeIds": ["grass", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 58, "skillName": "Elegance" },
 
@@ -2305,8 +2672,14 @@
     "spriteIndex": 71,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock", "fighting"],
-    "weaknessTypeIds": ["grass", "flying"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -2345,8 +2718,14 @@
     "spriteIndex": 72,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock", "fighting"],
-    "weaknessTypeIds": ["grass", "flying"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 59, "skillName": "Carefree" },
 
@@ -2369,8 +2748,14 @@
     "spriteIndex": 73,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "dark"],
-    "weaknessTypeIds": ["fire", "electric"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -2409,8 +2794,14 @@
     "spriteIndex": 74,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "dark"],
-    "weaknessTypeIds": ["fire", "electric"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "skill": { "skillIndex": 60, "skillName": "Cunning" },
 
@@ -2433,8 +2824,14 @@
     "spriteIndex": 75,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "ground"],
-    "weaknessTypeIds": ["ice", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -2473,8 +2870,14 @@
     "spriteIndex": 76,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "ground"],
-    "weaknessTypeIds": ["ice", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 61, "skillName": "Belief" },
 
@@ -2497,8 +2900,14 @@
     "spriteIndex": 77,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground", "dark"],
-    "weaknessTypeIds": ["grass", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -2537,8 +2946,14 @@
     "spriteIndex": 78,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground", "dark"],
-    "weaknessTypeIds": ["grass", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 62, "skillName": "Sacrifice" },
 
@@ -2561,8 +2976,12 @@
     "spriteIndex": 112,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -2585,8 +3004,12 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -2609,8 +3032,14 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground", "normal"],
-    "weaknessTypeIds": ["ice", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -2633,8 +3062,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "normal"],
-    "weaknessTypeIds": ["dragon", "bug"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -2657,8 +3092,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -2681,8 +3120,14 @@
     "spriteIndex": 118,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "normal"],
-    "weaknessTypeIds": ["poison", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -2705,8 +3150,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -2729,8 +3178,14 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["water", "normal"],
-    "weaknessTypeIds": ["grass", "fighting"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -2753,8 +3208,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -2777,8 +3236,14 @@
     "spriteIndex": 122,
     "genderId": "male",
 
-    "specialityTypeIds": ["water", "dragon"],
-    "weaknessTypeIds": ["grass", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -2801,8 +3266,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -2825,8 +3294,14 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["water", "dragon"],
-    "weaknessTypeIds": ["grass", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -2849,8 +3324,14 @@
     "spriteIndex": 118,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "dragon"],
-    "weaknessTypeIds": ["poison", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -2873,8 +3354,12 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -2897,8 +3382,14 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "dragon"],
-    "weaknessTypeIds": ["ice", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -2921,8 +3412,14 @@
     "spriteIndex": 118,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "dragon"],
-    "weaknessTypeIds": ["poison", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -2945,8 +3442,12 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -2969,8 +3470,14 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "dragon"],
-    "weaknessTypeIds": ["ice", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -2993,8 +3500,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -3017,8 +3528,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["dragon"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -3041,8 +3556,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -3065,8 +3584,14 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "fire"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -3089,8 +3614,14 @@
     "spriteIndex": 110,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "fire"],
-    "weaknessTypeIds": ["rock", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -3113,8 +3644,14 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "fire"],
-    "weaknessTypeIds": ["dark", "water"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -3137,8 +3674,14 @@
     "spriteIndex": 119,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal", "fire"],
-    "weaknessTypeIds": ["ground", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -3161,8 +3704,14 @@
     "spriteIndex": 118,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "fire"],
-    "weaknessTypeIds": ["poison", "water"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -3185,8 +3734,12 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -3209,8 +3762,14 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["ground", "fire"],
-    "weaknessTypeIds": ["ice", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -3233,8 +3792,12 @@
     "spriteIndex": 110,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -3257,8 +3820,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -3281,8 +3848,12 @@
     "spriteIndex": 109,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -3305,8 +3876,14 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "fire"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -3329,8 +3906,14 @@
     "spriteIndex": 128,
     "genderId": "female",
 
-    "specialityTypeIds": ["ground", "fire"],
-    "weaknessTypeIds": ["ice", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -3353,8 +3936,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -3377,8 +3964,14 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -3401,8 +3994,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -3425,8 +4022,14 @@
     "spriteIndex": 126,
     "genderId": "female",
 
-    "specialityTypeIds": ["steel", "fire"],
-    "weaknessTypeIds": ["normal", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -3449,8 +4052,12 @@
     "spriteIndex": 110,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -3473,8 +4080,12 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -3497,8 +4108,12 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -3521,8 +4136,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -3545,8 +4164,14 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric", "water"],
-    "weaknessTypeIds": ["grass", "dark"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -3569,8 +4194,14 @@
     "spriteIndex": 110,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric", "water"],
-    "weaknessTypeIds": ["grass", "dark"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -3593,8 +4224,14 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric", "water"],
-    "weaknessTypeIds": ["grass", "dark"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -3617,8 +4254,12 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -3641,8 +4282,12 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -3665,8 +4310,14 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark", "electric"],
-    "weaknessTypeIds": ["psychic", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -3689,8 +4340,12 @@
     "spriteIndex": 121,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -3713,8 +4368,12 @@
     "spriteIndex": 118,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -3737,8 +4396,12 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -3761,8 +4424,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -3785,8 +4452,14 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "grass"],
-    "weaknessTypeIds": ["ice", "poison"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -3809,8 +4482,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -3833,8 +4510,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -3857,8 +4538,14 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["water", "grass"],
-    "weaknessTypeIds": ["electric", "poison"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -3881,8 +4568,12 @@
     "spriteIndex": 121,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -3905,8 +4596,12 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -3929,8 +4624,12 @@
     "spriteIndex": 109,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass"],
-    "weaknessTypeIds": ["poison"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -3953,8 +4652,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -3977,8 +4680,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -4001,8 +4708,12 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -4025,8 +4736,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -4049,8 +4764,12 @@
     "spriteIndex": 109,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -4073,8 +4792,14 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "ice"],
-    "weaknessTypeIds": ["bug", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -4097,8 +4822,14 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "ice"],
-    "weaknessTypeIds": ["bug", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -4121,8 +4852,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["ice"],
-    "weaknessTypeIds": ["normal"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -4145,8 +4880,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -4169,8 +4908,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -4193,8 +4936,12 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -4217,8 +4964,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -4241,8 +4992,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -4265,8 +5020,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -4289,8 +5048,14 @@
     "spriteIndex": 112,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "fighting"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -4313,8 +5078,12 @@
     "spriteIndex": 122,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison"],
-    "weaknessTypeIds": ["psychic"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -4337,8 +5106,12 @@
     "spriteIndex": 122,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison"],
-    "weaknessTypeIds": ["psychic"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -4361,8 +5134,12 @@
     "spriteIndex": 112,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison"],
-    "weaknessTypeIds": ["psychic"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -4385,8 +5162,12 @@
     "spriteIndex": 123,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison"],
-    "weaknessTypeIds": ["psychic"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -4409,8 +5190,12 @@
     "spriteIndex": 124,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison"],
-    "weaknessTypeIds": ["psychic"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -4433,8 +5218,14 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock", "ground"],
-    "weaknessTypeIds": ["grass", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -4457,8 +5248,14 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "ground"],
-    "weaknessTypeIds": ["grass", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -4481,8 +5278,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "ground"],
-    "weaknessTypeIds": ["grass", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -4505,8 +5308,12 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -4529,8 +5336,12 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -4553,8 +5364,14 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "ground"],
-    "weaknessTypeIds": ["grass", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -4577,8 +5394,14 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "ground"],
-    "weaknessTypeIds": ["grass", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -4601,8 +5424,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -4625,8 +5452,14 @@
     "spriteIndex": 125,
     "genderId": "female",
 
-    "specialityTypeIds": ["dark", "ground"],
-    "weaknessTypeIds": ["bug", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -4649,8 +5482,14 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["fire", "ground"],
-    "weaknessTypeIds": ["grass", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -4673,8 +5512,14 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "flying"],
-    "weaknessTypeIds": ["rock", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 1, "skillName": "Fortify" },
 
@@ -4697,8 +5542,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "flying"],
-    "weaknessTypeIds": ["dark", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -4721,8 +5572,14 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice", "flying"],
-    "weaknessTypeIds": ["fighting", "rock"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -4745,8 +5602,12 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -4769,8 +5630,14 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "flying"],
-    "weaknessTypeIds": ["rock", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 16, "skillName": "Deep Breath" },
 
@@ -4793,8 +5660,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -4817,8 +5688,12 @@
     "spriteIndex": 125,
     "genderId": "female",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -4841,8 +5716,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -4865,8 +5744,12 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -4889,8 +5772,14 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice", "psychic"],
-    "weaknessTypeIds": ["normal", "bug"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -4913,8 +5802,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -4937,8 +5830,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock", "psychic"],
-    "weaknessTypeIds": ["grass", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -4961,8 +5860,14 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark", "psychic"],
-    "weaknessTypeIds": ["bug", "electric"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -4985,8 +5890,12 @@
     "spriteIndex": 112,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -5009,8 +5918,14 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "psychic"],
-    "weaknessTypeIds": ["ice", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -5033,8 +5948,12 @@
     "spriteIndex": 112,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -5057,8 +5976,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -5081,8 +6004,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["ghost"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -5105,8 +6032,12 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -5129,8 +6060,12 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -5153,8 +6088,14 @@
     "spriteIndex": 121,
     "genderId": "male",
 
-    "specialityTypeIds": ["ice", "bug"],
-    "weaknessTypeIds": ["normal", "psychic"],
+    "specialityTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -5177,8 +6118,12 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -5201,8 +6146,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -5225,8 +6174,12 @@
     "spriteIndex": 109,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -5249,8 +6202,12 @@
     "spriteIndex": 109,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -5273,8 +6230,12 @@
     "spriteIndex": 125,
     "genderId": "female",
 
-    "specialityTypeIds": ["bug"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -5297,8 +6258,12 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -5321,8 +6286,14 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "rock"],
-    "weaknessTypeIds": ["flying", "water"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -5345,8 +6316,12 @@
     "spriteIndex": 121,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 21, "skillName": "Temperate" },
 
@@ -5369,8 +6344,12 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -5393,8 +6372,12 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -5417,8 +6400,12 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 7, "skillName": "Brotherhood" },
 
@@ -5441,8 +6428,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -5465,8 +6456,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -5489,8 +6484,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["rock"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -5513,8 +6512,14 @@
     "spriteIndex": 119,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison", "ghost"],
-    "weaknessTypeIds": ["psychic", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -5537,8 +6542,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison", "ghost"],
-    "weaknessTypeIds": ["psychic", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -5561,8 +6572,14 @@
     "spriteIndex": 104,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel", "ghost"],
-    "weaknessTypeIds": ["normal", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -5585,8 +6602,12 @@
     "spriteIndex": 107,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -5609,8 +6630,12 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -5633,8 +6658,14 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["poison", "ghost"],
-    "weaknessTypeIds": ["psychic", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -5657,8 +6688,14 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["poison", "ghost"],
-    "weaknessTypeIds": ["psychic", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -5681,8 +6718,12 @@
     "spriteIndex": 124,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -5705,8 +6746,14 @@
     "spriteIndex": 123,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "dark"],
-    "weaknessTypeIds": ["psychic", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -5729,8 +6776,14 @@
     "spriteIndex": 124,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "dark"],
-    "weaknessTypeIds": ["psychic", "grass"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -5753,8 +6806,14 @@
     "spriteIndex": 123,
     "genderId": "male",
 
-    "specialityTypeIds": ["poison", "dark"],
-    "weaknessTypeIds": ["psychic", "normal"],
+    "specialityTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -5777,8 +6836,12 @@
     "spriteIndex": 123,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -5801,8 +6864,12 @@
     "spriteIndex": 100,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -5825,8 +6892,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire", "steel"],
-    "weaknessTypeIds": ["normal", "poison"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -5849,8 +6922,14 @@
     "spriteIndex": 102,
     "genderId": "male",
 
-    "specialityTypeIds": ["dragon", "steel"],
-    "weaknessTypeIds": ["ice", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 10, "skillName": "Marksman" },
 
@@ -5873,8 +6952,14 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -5897,8 +6982,12 @@
     "spriteIndex": 105,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 18, "skillName": "Salve" },
 
@@ -5921,8 +7010,12 @@
     "spriteIndex": 108,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -5945,8 +7038,14 @@
     "spriteIndex": 119,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal", "steel"],
-    "weaknessTypeIds": ["fire", "electric"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -5969,8 +7068,14 @@
     "spriteIndex": 121,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "steel"],
-    "weaknessTypeIds": ["normal", "electric"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -5993,8 +7098,14 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "steel"],
-    "weaknessTypeIds": ["normal", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -6017,8 +7128,14 @@
     "spriteIndex": 126,
     "genderId": "female",
 
-    "specialityTypeIds": ["bug", "steel"],
-    "weaknessTypeIds": ["normal", "ghost"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "skill": { "skillIndex": 9, "skillName": "Crack Shot" },
 
@@ -6041,8 +7158,12 @@
     "spriteIndex": 114,
     "genderId": "female",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 12, "skillName": "Added Bonus" },
 
@@ -6065,8 +7186,14 @@
     "spriteIndex": 122,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -6089,8 +7216,14 @@
     "spriteIndex": 124,
     "genderId": "male",
 
-    "specialityTypeIds": ["flying", "fire"],
-    "weaknessTypeIds": ["rock", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 4, "skillName": "Bustle" },
 
@@ -6113,8 +7246,12 @@
     "spriteIndex": 126,
     "genderId": "female",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -6137,8 +7274,12 @@
     "spriteIndex": 123,
     "genderId": "male",
 
-    "specialityTypeIds": ["fire"],
-    "weaknessTypeIds": ["water"],
+    "specialityTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 15, "skillName": "Empathy" },
 
@@ -6161,8 +7302,12 @@
     "spriteIndex": 113,
     "genderId": "female",
 
-    "specialityTypeIds": ["ghost"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 19, "skillName": "Detox" },
 
@@ -6185,8 +7330,12 @@
     "spriteIndex": 126,
     "genderId": "female",
 
-    "specialityTypeIds": ["psychic"],
-    "weaknessTypeIds": ["dark"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -6209,8 +7358,14 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["ghost", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 2, "skillName": "Top Speed" },
 
@@ -6233,8 +7388,14 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["bug", "fire"],
-    "weaknessTypeIds": ["water", "ground"],
+    "specialityTypes": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -6257,8 +7418,14 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting", "fire"],
-    "weaknessTypeIds": ["ground", "water"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "skill": { "skillIndex": 11, "skillName": "High Jump" },
 
@@ -6281,8 +7448,12 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["fighting"],
-    "weaknessTypeIds": ["flying"],
+    "specialityTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -6305,8 +7476,12 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 17, "skillName": "Convalesce" },
 
@@ -6329,8 +7504,14 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["grass", "dragon"],
-    "weaknessTypeIds": ["poison", "ice"],
+    "specialityTypes": [
+      { "typeIndex": 4, "name": "Grass" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 22, "skillName": "Greed" },
 
@@ -6353,8 +7534,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["dark"],
-    "weaknessTypeIds": ["bug"],
+    "specialityTypes": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -6377,8 +7562,14 @@
     "spriteIndex": 103,
     "genderId": "male",
 
-    "specialityTypeIds": ["psychic", "steel"],
-    "weaknessTypeIds": ["ghost", "fire"],
+    "specialityTypes": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -6401,8 +7592,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -6425,8 +7620,12 @@
     "spriteIndex": 101,
     "genderId": "male",
 
-    "specialityTypeIds": ["steel"],
-    "weaknessTypeIds": ["fire"],
+    "specialityTypes": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "skill": { "skillIndex": 3, "skillName": "Rally" },
 
@@ -6449,8 +7648,12 @@
     "spriteIndex": 126,
     "genderId": "female",
 
-    "specialityTypeIds": ["flying"],
-    "weaknessTypeIds": ["rock"],
+    "specialityTypes": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "skill": { "skillIndex": 5, "skillName": "Sweet Song" },
 
@@ -6473,8 +7676,12 @@
     "spriteIndex": 119,
     "genderId": "male",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -6497,8 +7704,12 @@
     "spriteIndex": 120,
     "genderId": "female",
 
-    "specialityTypeIds": ["normal"],
-    "weaknessTypeIds": ["fighting"],
+    "specialityTypes": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -6521,8 +7732,12 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 6, "skillName": "Mighty Blow" },
 
@@ -6545,8 +7760,12 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -6569,8 +7788,12 @@
     "spriteIndex": 111,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 14, "skillName": "Quick Strike" },
 
@@ -6593,8 +7816,12 @@
     "spriteIndex": 117,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 20, "skillName": "Shout" },
 
@@ -6617,8 +7844,12 @@
     "spriteIndex": 116,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 8, "skillName": "Eagle Eye" },
 
@@ -6641,8 +7872,12 @@
     "spriteIndex": 106,
     "genderId": "male",
 
-    "specialityTypeIds": ["ground"],
-    "weaknessTypeIds": ["ice"],
+    "specialityTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "skill": { "skillIndex": 13, "skillName": "Impact" },
 
@@ -6665,8 +7900,12 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["water"],
-    "weaknessTypeIds": ["grass"],
+    "specialityTypes": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 
@@ -6689,8 +7928,12 @@
     "spriteIndex": 129,
     "genderId": "male",
 
-    "specialityTypeIds": ["electric"],
-    "weaknessTypeIds": ["ground"],
+    "specialityTypes": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "weaknessTypes": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "skill": { "skillIndex": 0, "skillName": "Adrenaline" },
 

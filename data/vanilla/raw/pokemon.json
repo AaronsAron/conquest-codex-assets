@@ -18,7 +18,9 @@
     "bst": 569,
     "movementRange": 4,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 5, "moveName": "Quick Attack" },
 
@@ -69,7 +71,9 @@
     "bst": 889,
     "movementRange": 4,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 30, "moveName": "Hydro Pump" },
 
@@ -113,7 +117,9 @@
     "bst": 889,
     "movementRange": 4,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 35, "moveName": "Thunderbolt" },
 
@@ -157,7 +163,9 @@
     "bst": 815,
     "movementRange": 4,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 14, "moveName": "Fire Fang" },
 
@@ -201,7 +209,9 @@
     "bst": 889,
     "movementRange": 4,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 79, "moveName": "Psybeam" },
 
@@ -244,7 +254,9 @@
     "bst": 815,
     "movementRange": 4,
 
-    "typeIds": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 109, "moveName": "Assurance" },
 
@@ -287,7 +299,9 @@
     "bst": 859,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 43, "moveName": "Leaf Blade" },
 
@@ -330,7 +344,9 @@
     "bst": 849,
     "movementRange": 4,
 
-    "typeIds": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 48, "moveName": "Icy Wind" },
 
@@ -373,7 +389,9 @@
     "bst": 411,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 77, "moveName": "Confusion" },
 
@@ -418,7 +436,9 @@
     "bst": 521,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 82, "moveName": "Psyshock" },
 
@@ -464,7 +484,9 @@
     "bst": 851,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 84, "moveName": "Psychic" },
 
@@ -507,7 +529,10 @@
     "bst": 851,
     "movementRange": 3,
 
-    "typeIds": ["psychic", "fighting"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 83, "moveName": "Psycho Cut" },
 
@@ -551,7 +576,9 @@
     "bst": 419,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 0, "moveName": "Splash" },
 
@@ -596,7 +623,10 @@
     "bst": 905,
     "movementRange": 3,
 
-    "typeIds": ["water", "flying"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 29, "moveName": "Aqua Tail" },
 
@@ -639,7 +669,9 @@
     "bst": 405,
     "movementRange": 4,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 31, "moveName": "ThunderShock" },
 
@@ -684,7 +716,9 @@
     "bst": 545,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 35, "moveName": "Thunderbolt" },
 
@@ -729,7 +763,9 @@
     "bst": 759,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 38, "moveName": "Volt Tackle" },
 
@@ -773,7 +809,10 @@
     "bst": 385,
     "movementRange": 3,
 
-    "typeIds": ["water", "ground"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 25, "moveName": "Water Gun" },
 
@@ -818,7 +857,10 @@
     "bst": 705,
     "movementRange": 3,
 
-    "typeIds": ["water", "ground"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 70, "moveName": "Mud Bomb" },
 
@@ -861,7 +903,9 @@
     "bst": 429,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 1, "moveName": "Pound" },
 
@@ -906,7 +950,9 @@
     "bst": 529,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 3, "moveName": "DoubleSlap" },
 
@@ -951,7 +997,9 @@
     "bst": 729,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 11, "moveName": "Hyper Voice" },
 
@@ -995,7 +1043,10 @@
     "bst": 479,
     "movementRange": 4,
 
-    "typeIds": ["poison", "flying"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 74, "moveName": "Wing Attack" },
 
@@ -1040,7 +1091,10 @@
     "bst": 729,
     "movementRange": 4,
 
-    "typeIds": ["poison", "flying"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 63, "moveName": "Poison Fang" },
 
@@ -1085,7 +1139,10 @@
     "bst": 895,
     "movementRange": 4,
 
-    "typeIds": ["poison", "flying"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 64, "moveName": "Cross Poison" },
 
@@ -1128,7 +1185,10 @@
     "bst": 495,
     "movementRange": 4,
 
-    "typeIds": ["normal", "flying"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 5, "moveName": "Quick Attack" },
 
@@ -1173,7 +1233,10 @@
     "bst": 635,
     "movementRange": 4,
 
-    "typeIds": ["normal", "flying"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 74, "moveName": "Wing Attack" },
 
@@ -1218,7 +1281,10 @@
     "bst": 855,
     "movementRange": 4,
 
-    "typeIds": ["normal", "flying"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 76, "moveName": "Brave Bird" },
 
@@ -1261,7 +1327,9 @@
     "bst": 475,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 6, "moveName": "Headbutt" },
 
@@ -1306,7 +1374,10 @@
     "bst": 715,
     "movementRange": 3,
 
-    "typeIds": ["normal", "water"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 9, "moveName": "Hyper Fang" },
 
@@ -1349,7 +1420,10 @@
     "bst": 487,
     "movementRange": 3,
 
-    "typeIds": ["bug", "poison"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 61, "moveName": "Poison Sting" },
 
@@ -1394,7 +1468,10 @@
     "bst": 587,
     "movementRange": 2,
 
-    "typeIds": ["bug", "poison"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 62, "moveName": "Poison Tail" },
 
@@ -1439,7 +1516,10 @@
     "bst": 807,
     "movementRange": 3,
 
-    "typeIds": ["bug", "poison"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 67, "moveName": "Venoshock" },
 
@@ -1482,7 +1562,9 @@
     "bst": 453,
     "movementRange": 4,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 33, "moveName": "Spark" },
 
@@ -1527,7 +1609,9 @@
     "bst": 633,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 34, "moveName": "Discharge" },
 
@@ -1572,7 +1656,9 @@
     "bst": 773,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 37, "moveName": "Thunder" },
 
@@ -1615,7 +1701,10 @@
     "bst": 505,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "fire"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 13, "moveName": "Ember" },
 
@@ -1660,7 +1749,10 @@
     "bst": 665,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "fire"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 16, "moveName": "Flame Burst" },
 
@@ -1705,7 +1797,10 @@
     "bst": 875,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "fire"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 18, "moveName": "Fire Spin" },
 
@@ -1749,7 +1844,9 @@
     "bst": 525,
     "movementRange": 3,
 
-    "typeIds": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 91, "moveName": "Rock Blast" },
 
@@ -1794,7 +1891,9 @@
     "bst": 659,
     "movementRange": 2,
 
-    "typeIds": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 93, "moveName": "Rock Slide" },
 
@@ -1839,7 +1938,9 @@
     "bst": 815,
     "movementRange": 2,
 
-    "typeIds": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 94, "moveName": "Stone Edge" },
 
@@ -1882,7 +1983,9 @@
     "bst": 515,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 42, "moveName": "Mega Drain" },
 
@@ -1927,7 +2030,9 @@
     "bst": 815,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 45, "moveName": "Petal Dance" },
 
@@ -1971,7 +2076,9 @@
     "bst": 519,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 31, "moveName": "ThunderShock" },
 
@@ -2016,7 +2123,9 @@
     "bst": 629,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 34, "moveName": "Discharge" },
 
@@ -2061,7 +2170,9 @@
     "bst": 809,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 37, "moveName": "Thunder" },
 
@@ -2104,7 +2215,9 @@
     "bst": 521,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 40, "moveName": "Absorb" },
 
@@ -2149,7 +2262,9 @@
     "bst": 791,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 44, "moveName": "Razor Leaf" },
 
@@ -2193,7 +2308,9 @@
     "bst": 545,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 54, "moveName": "Force Palm" },
 
@@ -2238,7 +2355,10 @@
     "bst": 815,
     "movementRange": 3,
 
-    "typeIds": ["fighting", "steel"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 57, "moveName": "Aura Sphere" },
 
@@ -2281,7 +2401,9 @@
     "bst": 535,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 77, "moveName": "Confusion" },
 
@@ -2326,7 +2448,9 @@
     "bst": 725,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 82, "moveName": "Psyshock" },
 
@@ -2369,7 +2493,9 @@
     "bst": 523,
     "movementRange": 3,
 
-    "typeIds": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 61, "moveName": "Poison Sting" },
 
@@ -2414,7 +2540,9 @@
     "bst": 723,
     "movementRange": 3,
 
-    "typeIds": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 67, "moveName": "Venoshock" },
 
@@ -2457,7 +2585,9 @@
     "bst": 509,
     "movementRange": 3,
 
-    "typeIds": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "move": { "moveIndex": 87, "moveName": "Bug Bite" },
 
@@ -2502,7 +2632,10 @@
     "bst": 735,
     "movementRange": 3,
 
-    "typeIds": ["bug", "steel"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 119, "moveName": "Gyro Ball" },
 
@@ -2545,7 +2678,9 @@
     "bst": 549,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 4, "moveName": "Fury Swipes" },
 
@@ -2590,7 +2725,9 @@
     "bst": 749,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 10, "moveName": "Slash" },
 
@@ -2633,7 +2770,10 @@
     "bst": 525,
     "movementRange": 3,
 
-    "typeIds": ["ice", "water"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 47, "moveName": "Powder Snow" },
 
@@ -2678,7 +2818,10 @@
     "bst": 685,
     "movementRange": 3,
 
-    "typeIds": ["ice", "water"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 50, "moveName": "Ice Ball" },
 
@@ -2723,7 +2866,10 @@
     "bst": 845,
     "movementRange": 2,
 
-    "typeIds": ["ice", "water"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 52, "moveName": "Blizzard" },
 
@@ -2766,7 +2912,9 @@
     "bst": 529,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 77, "moveName": "Confusion" },
 
@@ -2811,7 +2959,9 @@
     "bst": 659,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 79, "moveName": "Psybeam" },
 
@@ -2856,7 +3006,9 @@
     "bst": 789,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 85, "moveName": "Future Sight" },
 
@@ -2899,7 +3051,10 @@
     "bst": 569,
     "movementRange": 3,
 
-    "typeIds": ["ground", "dark"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 68, "moveName": "Mud-Slap" },
 
@@ -2944,7 +3099,10 @@
     "bst": 647,
     "movementRange": 3,
 
-    "typeIds": ["ground", "dark"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 110, "moveName": "Bite" },
 
@@ -2989,7 +3147,10 @@
     "bst": 873,
     "movementRange": 3,
 
-    "typeIds": ["ground", "dark"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 113, "moveName": "Crunch" },
 
@@ -3032,7 +3193,9 @@
     "bst": 475,
     "movementRange": 3,
 
-    "typeIds": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 97, "moveName": "Astonish" },
 
@@ -3077,7 +3240,9 @@
     "bst": 655,
     "movementRange": 3,
 
-    "typeIds": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 99, "moveName": "Shadow Sneak" },
 
@@ -3122,7 +3287,9 @@
     "bst": 775,
     "movementRange": 2,
 
-    "typeIds": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 100, "moveName": "Shadow Ball" },
 
@@ -3166,7 +3333,9 @@
     "bst": 559,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 80, "moveName": "Hypnosis" },
 
@@ -3211,7 +3380,9 @@
     "bst": 809,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 81, "moveName": "Dream Eater" },
 
@@ -3255,7 +3426,9 @@
     "bst": 551,
     "movementRange": 4,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 33, "moveName": "Spark" },
 
@@ -3300,7 +3473,9 @@
     "bst": 793,
     "movementRange": 3,
 
-    "typeIds": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 34, "moveName": "Discharge" },
 
@@ -3343,7 +3518,9 @@
     "bst": 501,
     "movementRange": 3,
 
-    "typeIds": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 101, "moveName": "Dragon Rage" },
 
@@ -3388,7 +3565,9 @@
     "bst": 689,
     "movementRange": 3,
 
-    "typeIds": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 103, "moveName": "Dragon Tail" },
 
@@ -3433,7 +3612,10 @@
     "bst": 929,
     "movementRange": 2,
 
-    "typeIds": ["dragon", "flying"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 105, "moveName": "Dragon Rush" },
 
@@ -3476,7 +3658,10 @@
     "bst": 535,
     "movementRange": 3,
 
-    "typeIds": ["rock", "ground"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 92, "moveName": "Rock Tomb" },
 
@@ -3521,7 +3706,10 @@
     "bst": 675,
     "movementRange": 3,
 
-    "typeIds": ["rock", "ground"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 93, "moveName": "Rock Slide" },
 
@@ -3566,7 +3754,10 @@
     "bst": 925,
     "movementRange": 2,
 
-    "typeIds": ["rock", "dark"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 94, "moveName": "Stone Edge" },
 
@@ -3609,7 +3800,10 @@
     "bst": 515,
     "movementRange": 3,
 
-    "typeIds": ["steel", "psychic"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 116, "moveName": "Iron Head" },
 
@@ -3654,7 +3848,10 @@
     "bst": 675,
     "movementRange": 3,
 
-    "typeIds": ["steel", "psychic"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 120, "moveName": "Bullet Punch" },
 
@@ -3699,7 +3896,10 @@
     "bst": 915,
     "movementRange": 3,
 
-    "typeIds": ["steel", "psychic"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 118, "moveName": "Meteor Mash" },
 
@@ -3742,7 +3942,10 @@
     "bst": 495,
     "movementRange": 3,
 
-    "typeIds": ["dragon", "ground"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 101, "moveName": "Dragon Rage" },
 
@@ -3787,7 +3990,10 @@
     "bst": 725,
     "movementRange": 3,
 
-    "typeIds": ["dragon", "ground"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 102, "moveName": "Dragon Claw" },
 
@@ -3832,7 +4038,10 @@
     "bst": 985,
     "movementRange": 3,
 
-    "typeIds": ["dragon", "ground"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 105, "moveName": "Dragon Rush" },
 
@@ -3875,7 +4084,10 @@
     "bst": 523,
     "movementRange": 3,
 
-    "typeIds": ["poison", "fighting"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 66, "moveName": "Poison Jab" },
 
@@ -3920,7 +4132,10 @@
     "bst": 763,
     "movementRange": 3,
 
-    "typeIds": ["poison", "fighting"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 65, "moveName": "Sludge Bomb" },
 
@@ -3963,7 +4178,10 @@
     "bst": 495,
     "movementRange": 3,
 
-    "typeIds": ["dark", "dragon"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 101, "moveName": "Dragon Rage" },
 
@@ -4008,7 +4226,10 @@
     "bst": 695,
     "movementRange": 3,
 
-    "typeIds": ["dark", "dragon"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 113, "moveName": "Crunch" },
 
@@ -4053,7 +4274,10 @@
     "bst": 935,
     "movementRange": 3,
 
-    "typeIds": ["dark", "dragon"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 104, "moveName": "Dragon Pulse" },
 
@@ -4096,7 +4320,9 @@
     "bst": 525,
     "movementRange": 3,
 
-    "typeIds": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 47, "moveName": "Powder Snow" },
 
@@ -4142,7 +4368,9 @@
     "bst": 765,
     "movementRange": 3,
 
-    "typeIds": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 49, "moveName": "Ice Beam" },
 
@@ -4185,7 +4413,10 @@
     "bst": 785,
     "movementRange": 3,
 
-    "typeIds": ["ice", "ghost"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 48, "moveName": "Icy Wind" },
 
@@ -4229,7 +4460,9 @@
     "bst": 565,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 3, "moveName": "DoubleSlap" },
 
@@ -4274,7 +4507,9 @@
     "bst": 815,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 7, "moveName": "Tail Slap" },
 
@@ -4318,7 +4553,9 @@
     "bst": 579,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 53, "moveName": "Karate Chop" },
 
@@ -4363,7 +4600,9 @@
     "bst": 705,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 55, "moveName": "Wake-Up Slap" },
 
@@ -4408,7 +4647,9 @@
     "bst": 839,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 58, "moveName": "Cross Chop" },
 
@@ -4451,7 +4692,9 @@
     "bst": 595,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 122, "moveName": "Low Kick" },
 
@@ -4496,7 +4739,9 @@
     "bst": 719,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 55, "moveName": "Wake-Up Slap" },
 
@@ -4541,7 +4786,9 @@
     "bst": 865,
     "movementRange": 3,
 
-    "typeIds": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 59, "moveName": "Superpower" },
 
@@ -4584,7 +4831,9 @@
     "bst": 515,
     "movementRange": 3,
 
-    "typeIds": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 47, "moveName": "Powder Snow" },
 
@@ -4629,7 +4878,9 @@
     "bst": 795,
     "movementRange": 2,
 
-    "typeIds": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 51, "moveName": "Icicle Crash" },
 
@@ -4672,7 +4923,9 @@
     "bst": 541,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 25, "moveName": "Water Gun" },
 
@@ -4717,7 +4970,9 @@
     "bst": 681,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 28, "moveName": "Water Pulse" },
 
@@ -4762,7 +5017,9 @@
     "bst": 809,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 29, "moveName": "Aqua Tail" },
 
@@ -4805,7 +5062,9 @@
     "bst": 545,
     "movementRange": 4,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 13, "moveName": "Ember" },
 
@@ -4850,7 +5109,9 @@
     "bst": 651,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 14, "moveName": "Fire Fang" },
 
@@ -4895,7 +5156,10 @@
     "bst": 861,
     "movementRange": 2,
 
-    "typeIds": ["fire", "flying"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 19, "moveName": "Flamethrower" },
 
@@ -4938,7 +5202,10 @@
     "bst": 609,
     "movementRange": 4,
 
-    "typeIds": ["ghost", "poison"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 96, "moveName": "Lick" },
 
@@ -4983,7 +5250,10 @@
     "bst": 735,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "poison"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 98, "moveName": "Hex" },
 
@@ -5028,7 +5298,10 @@
     "bst": 859,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "poison"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 100, "moveName": "Shadow Ball" },
 
@@ -5071,7 +5344,9 @@
     "bst": 539,
     "movementRange": 4,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 13, "moveName": "Ember" },
 
@@ -5116,7 +5391,10 @@
     "bst": 675,
     "movementRange": 3,
 
-    "typeIds": ["fire", "fighting"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 15, "moveName": "Flame Wheel" },
 
@@ -5161,7 +5439,10 @@
     "bst": 843,
     "movementRange": 3,
 
-    "typeIds": ["fire", "fighting"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 18, "moveName": "Fire Spin" },
 
@@ -5204,7 +5485,9 @@
     "bst": 541,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 41, "moveName": "Vine Whip" },
 
@@ -5249,7 +5532,9 @@
     "bst": 681,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 43, "moveName": "Leaf Blade" },
 
@@ -5294,7 +5579,9 @@
     "bst": 841,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 46, "moveName": "Leaf Storm" },
 
@@ -5337,7 +5624,9 @@
     "bst": 525,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 13, "moveName": "Ember" },
 
@@ -5382,7 +5671,10 @@
     "bst": 711,
     "movementRange": 3,
 
-    "typeIds": ["fire", "fighting"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 17, "moveName": "Heat Crash" },
 
@@ -5427,7 +5719,10 @@
     "bst": 805,
     "movementRange": 2,
 
-    "typeIds": ["fire", "fighting"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 21, "moveName": "Fire Blast" },
 
@@ -5470,7 +5765,10 @@
     "bst": 509,
     "movementRange": 3,
 
-    "typeIds": ["bug", "grass"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 87, "moveName": "Bug Bite" },
 
@@ -5515,7 +5813,10 @@
     "bst": 589,
     "movementRange": 2,
 
-    "typeIds": ["bug", "grass"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 44, "moveName": "Razor Leaf" },
 
@@ -5560,7 +5861,10 @@
     "bst": 749,
     "movementRange": 3,
 
-    "typeIds": ["bug", "grass"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 89, "moveName": "X-Scissor" },
 
@@ -5603,7 +5907,9 @@
     "bst": 635,
     "movementRange": 4,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 78, "moveName": "Teleport" },
 
@@ -5648,7 +5954,9 @@
     "bst": 755,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 79, "moveName": "Psybeam" },
 
@@ -5693,7 +6001,9 @@
     "bst": 875,
     "movementRange": 3,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 84, "moveName": "Psychic" },
 
@@ -5736,7 +6046,9 @@
     "bst": 565,
     "movementRange": 4,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 40, "moveName": "Absorb" },
 
@@ -5781,7 +6093,9 @@
     "bst": 695,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 43, "moveName": "Leaf Blade" },
 
@@ -5826,7 +6140,9 @@
     "bst": 865,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 46, "moveName": "Leaf Storm" },
 
@@ -5869,7 +6185,9 @@
     "bst": 541,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 24, "moveName": "Bubble" },
 
@@ -5914,7 +6232,9 @@
     "bst": 659,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 26, "moveName": "BubbleBeam" },
 
@@ -5959,7 +6279,10 @@
     "bst": 823,
     "movementRange": 3,
 
-    "typeIds": ["water", "steel"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 30, "moveName": "Hydro Pump" },
 
@@ -6002,7 +6325,9 @@
     "bst": 555,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 41, "moveName": "Vine Whip" },
 
@@ -6047,7 +6372,9 @@
     "bst": 799,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 46, "moveName": "Leaf Storm" },
 
@@ -6091,7 +6418,9 @@
     "bst": 555,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 16, "moveName": "Flame Burst" },
 
@@ -6136,7 +6465,9 @@
     "bst": 799,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 23, "moveName": "Incinerate" },
 
@@ -6180,7 +6511,9 @@
     "bst": 555,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 25, "moveName": "Water Gun" },
 
@@ -6225,7 +6558,9 @@
     "bst": 799,
     "movementRange": 3,
 
-    "typeIds": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
 
     "move": { "moveIndex": 27, "moveName": "Brine" },
 
@@ -6269,7 +6604,9 @@
     "bst": 635,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 15, "moveName": "Flame Wheel" },
 
@@ -6314,7 +6651,9 @@
     "bst": 915,
     "movementRange": 3,
 
-    "typeIds": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 21, "moveName": "Fire Blast" },
 
@@ -6357,7 +6696,9 @@
     "bst": 605,
     "movementRange": 3,
 
-    "typeIds": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 101, "moveName": "Dragon Rage" },
 
@@ -6402,7 +6743,9 @@
     "bst": 745,
     "movementRange": 3,
 
-    "typeIds": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 102, "moveName": "Dragon Claw" },
 
@@ -6447,7 +6790,9 @@
     "bst": 925,
     "movementRange": 3,
 
-    "typeIds": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 107, "moveName": "Outrage" },
 
@@ -6490,7 +6835,10 @@
     "bst": 569,
     "movementRange": 4,
 
-    "typeIds": ["bug", "electric"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 32, "moveName": "Electro Ball" },
 
@@ -6535,7 +6883,10 @@
     "bst": 795,
     "movementRange": 3,
 
-    "typeIds": ["bug", "electric"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 34, "moveName": "Discharge" },
 
@@ -6578,7 +6929,10 @@
     "bst": 565,
     "movementRange": 3,
 
-    "typeIds": ["steel", "rock"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 115, "moveName": "Metal Claw" },
 
@@ -6623,7 +6977,10 @@
     "bst": 695,
     "movementRange": 3,
 
-    "typeIds": ["steel", "rock"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 116, "moveName": "Iron Head" },
 
@@ -6668,7 +7025,10 @@
     "bst": 825,
     "movementRange": 2,
 
-    "typeIds": ["steel", "rock"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 117, "moveName": "Iron Tail" },
 
@@ -6711,7 +7071,9 @@
     "bst": 635,
     "movementRange": 3,
 
-    "typeIds": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 71, "moveName": "Dig" },
 
@@ -6756,7 +7118,10 @@
     "bst": 915,
     "movementRange": 3,
 
-    "typeIds": ["ground", "steel"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 72, "moveName": "Drill Run" },
 
@@ -6799,7 +7164,9 @@
     "bst": 575,
     "movementRange": 4,
 
-    "typeIds": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 111, "moveName": "Foul Play" },
 
@@ -6844,7 +7211,9 @@
     "bst": 815,
     "movementRange": 4,
 
-    "typeIds": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 114, "moveName": "Night Daze" },
 
@@ -6887,7 +7256,10 @@
     "bst": 579,
     "movementRange": 3,
 
-    "typeIds": ["poison", "bug"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "move": { "moveIndex": 66, "moveName": "Poison Jab" },
 
@@ -6932,7 +7304,10 @@
     "bst": 819,
     "movementRange": 3,
 
-    "typeIds": ["poison", "dark"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 64, "moveName": "Cross Poison" },
 
@@ -6975,7 +7350,10 @@
     "bst": 615,
     "movementRange": 3,
 
-    "typeIds": ["dark", "steel"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 109, "moveName": "Assurance" },
 
@@ -7020,7 +7398,10 @@
     "bst": 815,
     "movementRange": 3,
 
-    "typeIds": ["dark", "steel"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 112, "moveName": "Night Slash" },
 
@@ -7063,7 +7444,10 @@
     "bst": 629,
     "movementRange": 3,
 
-    "typeIds": ["ground", "rock"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 69, "moveName": "Bulldoze" },
 
@@ -7108,7 +7492,10 @@
     "bst": 839,
     "movementRange": 2,
 
-    "typeIds": ["ground", "rock"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 72, "moveName": "Drill Run" },
 
@@ -7153,7 +7540,10 @@
     "bst": 899,
     "movementRange": 2,
 
-    "typeIds": ["ground", "rock"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" },
+      { "typeIndex": 12, "name": "Rock" }
+    ],
 
     "move": { "moveIndex": 95, "moveName": "Rock Wrecker" },
 
@@ -7197,7 +7587,10 @@
     "bst": 535,
     "movementRange": 3,
 
-    "typeIds": ["rock", "steel"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 116, "moveName": "Iron Head" },
 
@@ -7242,7 +7635,10 @@
     "bst": 715,
     "movementRange": 2,
 
-    "typeIds": ["rock", "steel"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 93, "moveName": "Rock Slide" },
 
@@ -7285,7 +7681,10 @@
     "bst": 611,
     "movementRange": 3,
 
-    "typeIds": ["dark", "fighting"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 108, "moveName": "Faint Attack" },
 
@@ -7330,7 +7729,10 @@
     "bst": 781,
     "movementRange": 3,
 
-    "typeIds": ["dark", "fighting"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 56, "moveName": "Hi Jump Kick" },
 
@@ -7373,7 +7775,10 @@
     "bst": 643,
     "movementRange": 4,
 
-    "typeIds": ["ghost", "flying"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 97, "moveName": "Astonish" },
 
@@ -7418,7 +7823,10 @@
     "bst": 843,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "flying"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 100, "moveName": "Shadow Ball" },
 
@@ -7461,7 +7869,10 @@
     "bst": 651,
     "movementRange": 4,
 
-    "typeIds": ["normal", "flying"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 74, "moveName": "Wing Attack" },
 
@@ -7506,7 +7917,10 @@
     "bst": 881,
     "movementRange": 4,
 
-    "typeIds": ["normal", "flying"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 75, "moveName": "Sky Drop" },
 
@@ -7549,7 +7963,10 @@
     "bst": 655,
     "movementRange": 3,
 
-    "typeIds": ["rock", "bug"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "move": { "moveIndex": 88, "moveName": "Fury Cutter" },
 
@@ -7594,7 +8011,10 @@
     "bst": 795,
     "movementRange": 2,
 
-    "typeIds": ["rock", "bug"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 11, "name": "Bug" }
+    ],
 
     "move": { "moveIndex": 89, "moveName": "X-Scissor" },
 
@@ -7637,7 +8057,10 @@
     "bst": 635,
     "movementRange": 3,
 
-    "typeIds": ["bug", "fire"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 15, "moveName": "Flame Wheel" },
 
@@ -7682,7 +8105,10 @@
     "bst": 935,
     "movementRange": 3,
 
-    "typeIds": ["bug", "fire"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 20, "moveName": "Fiery Dance" },
 
@@ -7725,7 +8151,10 @@
     "bst": 629,
     "movementRange": 2,
 
-    "typeIds": ["rock", "ground"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 92, "moveName": "Rock Tomb" },
 
@@ -7770,7 +8199,10 @@
     "bst": 769,
     "movementRange": 2,
 
-    "typeIds": ["steel", "ground"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 117, "moveName": "Iron Tail" },
 
@@ -7814,7 +8246,10 @@
     "bst": 685,
     "movementRange": 3,
 
-    "typeIds": ["bug", "poison"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 7, "name": "Poison" }
+    ],
 
     "move": { "moveIndex": 90, "moveName": "Twineedle" },
 
@@ -7857,7 +8292,9 @@
     "bst": 699,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 2, "moveName": "Tackle" },
 
@@ -7902,7 +8339,9 @@
     "bst": 899,
     "movementRange": 2,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 8, "moveName": "Body Slam" },
 
@@ -7945,7 +8384,10 @@
     "bst": 711,
     "movementRange": 4,
 
-    "typeIds": ["electric", "flying"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 36, "moveName": "Volt Switch" },
 
@@ -7988,7 +8430,10 @@
     "bst": 785,
     "movementRange": 3,
 
-    "typeIds": ["dark", "ice"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 108, "moveName": "Faint Attack" },
 
@@ -8033,7 +8478,10 @@
     "bst": 905,
     "movementRange": 3,
 
-    "typeIds": ["dark", "ice"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 112, "moveName": "Night Slash" },
 
@@ -8077,7 +8525,9 @@
     "bst": 729,
     "movementRange": 3,
 
-    "typeIds": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 97, "moveName": "Astonish" },
 
@@ -8122,7 +8572,9 @@
     "bst": 829,
     "movementRange": 3,
 
-    "typeIds": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
 
     "move": { "moveIndex": 100, "moveName": "Shadow Ball" },
 
@@ -8166,7 +8618,9 @@
     "bst": 723,
     "movementRange": 3,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 1, "moveName": "Pound" },
 
@@ -8209,7 +8663,9 @@
     "bst": 709,
     "movementRange": 3,
 
-    "typeIds": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
 
     "move": { "moveIndex": 41, "moveName": "Vine Whip" },
 
@@ -8252,7 +8708,10 @@
     "bst": 695,
     "movementRange": 3,
 
-    "typeIds": ["ghost", "dark"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" },
+      { "typeIndex": 15, "name": "Dark" }
+    ],
 
     "move": { "moveIndex": 99, "moveName": "Shadow Sneak" },
 
@@ -8295,7 +8754,10 @@
     "bst": 855,
     "movementRange": 3,
 
-    "typeIds": ["bug", "flying"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 88, "moveName": "Fury Cutter" },
 
@@ -8340,7 +8802,10 @@
     "bst": 835,
     "movementRange": 3,
 
-    "typeIds": ["bug", "steel"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" },
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 89, "moveName": "X-Scissor" },
 
@@ -8384,7 +8849,10 @@
     "bst": 849,
     "movementRange": 3,
 
-    "typeIds": ["water", "ice"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" },
+      { "typeIndex": 5, "name": "Ice" }
+    ],
 
     "move": { "moveIndex": 49, "moveName": "Ice Beam" },
 
@@ -8427,7 +8895,10 @@
     "bst": 961,
     "movementRange": 3,
 
-    "typeIds": ["rock", "fighting"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" },
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
 
     "move": { "moveIndex": 60, "moveName": "Sacred Sword" },
 
@@ -8470,7 +8941,10 @@
     "bst": 889,
     "movementRange": 3,
 
-    "typeIds": ["ice", "flying"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 52, "moveName": "Blizzard" },
 
@@ -8513,7 +8987,9 @@
     "bst": 835,
     "movementRange": 2,
 
-    "typeIds": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
 
     "move": { "moveIndex": 121, "moveName": "Flash Cannon" },
 
@@ -8556,7 +9032,9 @@
     "bst": 1035,
     "movementRange": 2,
 
-    "typeIds": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
 
     "move": { "moveIndex": 73, "moveName": "Earth Power" },
 
@@ -8599,7 +9077,10 @@
     "bst": 1025,
     "movementRange": 3,
 
-    "typeIds": ["steel", "dragon"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" },
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
 
     "move": { "moveIndex": 106, "moveName": "Roar of Time" },
 
@@ -8642,7 +9123,9 @@
     "bst": 1085,
     "movementRange": 4,
 
-    "typeIds": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
 
     "move": { "moveIndex": 86, "moveName": "Psystrike" },
 
@@ -8685,7 +9168,10 @@
     "bst": 1025,
     "movementRange": 3,
 
-    "typeIds": ["dragon", "fire"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 1, "name": "Fire" }
+    ],
 
     "move": { "moveIndex": 22, "moveName": "Blue Flare" },
 
@@ -8728,7 +9214,10 @@
     "bst": 1025,
     "movementRange": 3,
 
-    "typeIds": ["dragon", "electric"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 3, "name": "Electric" }
+    ],
 
     "move": { "moveIndex": 39, "moveName": "Bolt Strike" },
 
@@ -8771,7 +9260,9 @@
     "bst": 1085,
     "movementRange": 4,
 
-    "typeIds": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
 
     "move": { "moveIndex": 12, "moveName": "Judgment" },
 
@@ -8814,7 +9305,10 @@
     "bst": 1025,
     "movementRange": 4,
 
-    "typeIds": ["dragon", "flying"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" },
+      { "typeIndex": 9, "name": "Flying" }
+    ],
 
     "move": { "moveIndex": 104, "moveName": "Dragon Pulse" },
 

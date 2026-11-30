@@ -3,7 +3,9 @@
     "moveIndex": 1,
     "name": "Giga Impact",
 
-    "types": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
     "power": 58,
     "accuracy": 90,
 
@@ -38,7 +40,9 @@
     "moveIndex": 2,
     "name": "Aqua Step",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -72,7 +76,9 @@
     "moveIndex": 3,
     "name": "Blaze Kick",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -108,7 +114,9 @@
     "moveIndex": 4,
     "name": "CeaselessEdge",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 40,
     "accuracy": 90,
 
@@ -142,7 +150,9 @@
     "moveIndex": 5,
     "name": "Infestation",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 9,
     "accuracy": 100,
 
@@ -178,7 +188,9 @@
     "moveIndex": 6,
     "name": "Aura Wheel",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 50,
     "accuracy": 100,
 
@@ -212,7 +224,9 @@
     "moveIndex": 7,
     "name": "Dragon Darts",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 20,
     "accuracy": 100,
 
@@ -246,7 +260,9 @@
     "moveIndex": 8,
     "name": "Close Combat",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -280,7 +296,9 @@
     "moveIndex": 9,
     "name": "Air Cutter",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 40,
     "accuracy": 95,
 
@@ -314,7 +332,9 @@
     "moveIndex": 10,
     "name": "Darkest Lariat",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -348,7 +368,9 @@
     "moveIndex": 11,
     "name": "Air Slash",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 40,
     "accuracy": 95,
 
@@ -382,7 +404,9 @@
     "moveIndex": 12,
     "name": "Judgment",
 
-    "types": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -416,7 +440,9 @@
     "moveIndex": 13,
     "name": "Armor Cannon",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -450,7 +476,9 @@
     "moveIndex": 14,
     "name": "Bitter Blade",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -484,7 +512,9 @@
     "moveIndex": 15,
     "name": "Flare Blitz",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 50,
     "accuracy": 100,
 
@@ -520,7 +550,9 @@
     "moveIndex": 16,
     "name": "Bitter Malice",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -554,7 +586,9 @@
     "moveIndex": 17,
     "name": "Dire Claw",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -590,7 +624,9 @@
     "moveIndex": 18,
     "name": "Fire Punch",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 38,
     "accuracy": 100,
 
@@ -624,7 +660,9 @@
     "moveIndex": 19,
     "name": "Flamethrower",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -658,7 +696,9 @@
     "moveIndex": 20,
     "name": "Fiery Dance",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -692,7 +732,9 @@
     "moveIndex": 21,
     "name": "Horn Leech",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -726,7 +768,9 @@
     "moveIndex": 22,
     "name": "Blue Flare",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 48,
     "accuracy": 85,
 
@@ -760,7 +804,9 @@
     "moveIndex": 23,
     "name": "Dark Pulse",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -794,7 +840,9 @@
     "moveIndex": 24,
     "name": "SandsearStorm",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 48,
     "accuracy": 80,
 
@@ -828,7 +876,9 @@
     "moveIndex": 25,
     "name": "Wildbolt Storm",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 48,
     "accuracy": 80,
 
@@ -862,7 +912,9 @@
     "moveIndex": 26,
     "name": "BleakwndStorm",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 48,
     "accuracy": 80,
 
@@ -896,7 +948,9 @@
     "moveIndex": 27,
     "name": "Bug Buzz",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -930,7 +984,9 @@
     "moveIndex": 28,
     "name": "Barb Barrage",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -966,7 +1022,9 @@
     "moveIndex": 29,
     "name": "Aqua Tail",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 44,
     "accuracy": 90,
 
@@ -1000,7 +1058,9 @@
     "moveIndex": 30,
     "name": "Hydro Pump",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 50,
     "accuracy": 85,
 
@@ -1034,7 +1094,9 @@
     "moveIndex": 31,
     "name": "Thunder Cage",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 9,
     "accuracy": 90,
 
@@ -1070,7 +1132,9 @@
     "moveIndex": 32,
     "name": "ClangingScales",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -1104,7 +1168,9 @@
     "moveIndex": 33,
     "name": "Double Shock",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -1138,7 +1204,9 @@
     "moveIndex": 34,
     "name": "Electroweb",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 40,
     "accuracy": 95,
 
@@ -1172,7 +1240,9 @@
     "moveIndex": 35,
     "name": "Thunderbolt",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -1206,7 +1276,9 @@
     "moveIndex": 36,
     "name": "Flower Trick",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1242,7 +1314,9 @@
     "moveIndex": 37,
     "name": "Hurricane",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 48,
     "accuracy": 80,
 
@@ -1276,7 +1350,9 @@
     "moveIndex": 38,
     "name": "Dragon Claw",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -1310,7 +1386,9 @@
     "moveIndex": 39,
     "name": "Bolt Strike",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 48,
     "accuracy": 85,
 
@@ -1344,7 +1422,9 @@
     "moveIndex": 40,
     "name": "Grav Apple",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1378,7 +1458,9 @@
     "moveIndex": 41,
     "name": "Fire Lash",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1412,7 +1494,9 @@
     "moveIndex": 42,
     "name": "Giga Drain",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -1446,7 +1530,9 @@
     "moveIndex": 43,
     "name": "Leaf Blade",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -1480,7 +1566,9 @@
     "moveIndex": 44,
     "name": "1st Impression",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1514,7 +1602,9 @@
     "moveIndex": 45,
     "name": "Petal Blizzard",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -1548,7 +1638,9 @@
     "moveIndex": 46,
     "name": "Chloroblast",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 58,
     "accuracy": 95,
 
@@ -1582,7 +1674,9 @@
     "moveIndex": 47,
     "name": "Icy Wind",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1616,7 +1710,9 @@
     "moveIndex": 48,
     "name": "Gunk Shot",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 52,
     "accuracy": 95,
 
@@ -1650,7 +1746,9 @@
     "moveIndex": 49,
     "name": "Ice Beam",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -1684,7 +1782,9 @@
     "moveIndex": 50,
     "name": "Ice Ball",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 9,
     "accuracy": 100,
 
@@ -1718,7 +1818,9 @@
     "moveIndex": 51,
     "name": "Icicle Crash",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 42,
     "accuracy": 95,
 
@@ -1752,7 +1854,9 @@
     "moveIndex": 52,
     "name": "Blizzard",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 50,
     "accuracy": 85,
 
@@ -1786,7 +1890,9 @@
     "moveIndex": 53,
     "name": "Dual Chop",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 19,
     "accuracy": 90,
 
@@ -1820,7 +1926,9 @@
     "moveIndex": 54,
     "name": "Flying Press",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 46,
     "accuracy": 95,
 
@@ -1854,7 +1962,9 @@
     "moveIndex": 55,
     "name": "Gear Grind",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 22,
     "accuracy": 90,
 
@@ -1888,7 +1998,9 @@
     "moveIndex": 56,
     "name": "Glaive Rush",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 50,
     "accuracy": 100,
 
@@ -1923,7 +2035,9 @@
     "moveIndex": 57,
     "name": "Aura Sphere",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -1957,7 +2071,9 @@
     "moveIndex": 58,
     "name": "Last Respects",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -1991,7 +2107,9 @@
     "moveIndex": 59,
     "name": "Head Smash",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 50,
     "accuracy": 90,
 
@@ -2025,7 +2143,9 @@
     "moveIndex": 60,
     "name": "Sacred Sword",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2059,7 +2179,9 @@
     "moveIndex": 61,
     "name": "HyprspaceHole",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2093,7 +2215,9 @@
     "moveIndex": 62,
     "name": "Headlong Rush",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -2127,7 +2251,9 @@
     "moveIndex": 63,
     "name": "Heavy Slam",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -2161,7 +2287,9 @@
     "moveIndex": 64,
     "name": "Leech Life",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2195,7 +2323,9 @@
     "moveIndex": 65,
     "name": "Sludge Bomb",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -2229,7 +2359,9 @@
     "moveIndex": 66,
     "name": "Drain Punch",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2263,7 +2395,9 @@
     "moveIndex": 67,
     "name": "Earthquake",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -2297,7 +2431,9 @@
     "moveIndex": 68,
     "name": "InfernalParade",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 32,
     "accuracy": 100,
 
@@ -2333,7 +2469,9 @@
     "moveIndex": 69,
     "name": "Kowtow Cleave",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -2367,7 +2505,9 @@
     "moveIndex": 70,
     "name": "Luster Purge",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2401,7 +2541,9 @@
     "moveIndex": 72,
     "name": "Drill Run",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 40,
     "accuracy": 95,
 
@@ -2435,7 +2577,9 @@
     "moveIndex": 73,
     "name": "Earth Power",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2469,7 +2613,9 @@
     "moveIndex": 74,
     "name": "Megahorn",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 52,
     "accuracy": 85,
 
@@ -2503,7 +2649,9 @@
     "moveIndex": 76,
     "name": "Brave Bird",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 50,
     "accuracy": 100,
 
@@ -2537,7 +2685,9 @@
     "moveIndex": 77,
     "name": "Magma Storm",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 7,
     "accuracy": 85,
 
@@ -2573,7 +2723,9 @@
     "moveIndex": 79,
     "name": "Magnet Bomb",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2607,7 +2759,9 @@
     "moveIndex": 80,
     "name": "Toxic Thread",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 0,
     "accuracy": 100,
 
@@ -2643,7 +2797,9 @@
     "moveIndex": 81,
     "name": "Dream Eater",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2677,7 +2833,9 @@
     "moveIndex": 82,
     "name": "Eerie Spell",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2711,7 +2869,9 @@
     "moveIndex": 83,
     "name": "Psycho Cut",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2745,7 +2905,9 @@
     "moveIndex": 84,
     "name": "Psychic",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2779,7 +2941,9 @@
     "moveIndex": 86,
     "name": "Psycho Boost",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 54,
     "accuracy": 100,
 
@@ -2813,7 +2977,9 @@
     "moveIndex": 87,
     "name": "Mortal Spin",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 36,
     "accuracy": 100,
 
@@ -2847,7 +3013,9 @@
     "moveIndex": 88,
     "name": "Fury Cutter",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 9,
     "accuracy": 95,
 
@@ -2881,7 +3049,9 @@
     "moveIndex": 89,
     "name": "X-Scissor",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -2915,7 +3085,9 @@
     "moveIndex": 90,
     "name": "Twineedle",
 
-    "types": ["bug"],
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
     "power": 19,
     "accuracy": 100,
 
@@ -2951,7 +3123,9 @@
     "moveIndex": 91,
     "name": "Power Gem",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -2985,7 +3159,9 @@
     "moveIndex": 92,
     "name": "Salt Cure",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 15,
     "accuracy": 100,
 
@@ -3021,7 +3197,9 @@
     "moveIndex": 93,
     "name": "Rock Slide",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 40,
     "accuracy": 90,
 
@@ -3055,7 +3233,9 @@
     "moveIndex": 94,
     "name": "Stone Edge",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 48,
     "accuracy": 80,
 
@@ -3089,7 +3269,9 @@
     "moveIndex": 95,
     "name": "Muddy Water",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 44,
     "accuracy": 95,
 
@@ -3123,7 +3305,9 @@
     "moveIndex": 96,
     "name": "Noble Roar",
 
-    "types": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3157,7 +3341,9 @@
     "moveIndex": 97,
     "name": "NoxiousTorque",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 48,
     "accuracy": 100,
 
@@ -3191,7 +3377,9 @@
     "moveIndex": 98,
     "name": "Overdrive",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -3225,7 +3413,9 @@
     "moveIndex": 99,
     "name": "Shadow Sneak",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3259,7 +3449,9 @@
     "moveIndex": 100,
     "name": "Shadow Ball",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3293,7 +3485,9 @@
     "moveIndex": 101,
     "name": "Overheat",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 54,
     "accuracy": 100,
 
@@ -3327,7 +3521,9 @@
     "moveIndex": 102,
     "name": "Rage Fist",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 13,
     "accuracy": 100,
 
@@ -3361,7 +3557,9 @@
     "moveIndex": 103,
     "name": "Shadow Punch",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3395,7 +3593,9 @@
     "moveIndex": 104,
     "name": "Dragon Pulse",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 42,
     "accuracy": 100,
 
@@ -3429,7 +3629,9 @@
     "moveIndex": 105,
     "name": "Dragon Rush",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 48,
     "accuracy": 85,
 
@@ -3463,7 +3665,9 @@
     "moveIndex": 106,
     "name": "Roar of Time",
 
-    "types": ["dragon"],
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
     "power": 58,
     "accuracy": 90,
 
@@ -3497,7 +3701,9 @@
     "moveIndex": 107,
     "name": "Mach Punch",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3531,7 +3737,9 @@
     "moveIndex": 108,
     "name": "Make It Rain",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 54,
     "accuracy": 100,
 
@@ -3565,7 +3773,9 @@
     "moveIndex": 109,
     "name": "Spectral Thief",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3599,7 +3809,9 @@
     "moveIndex": 110,
     "name": "Steel Wing",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3633,7 +3845,9 @@
     "moveIndex": 111,
     "name": "Foul Play",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -3667,7 +3881,9 @@
     "moveIndex": 112,
     "name": "Night Slash",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3701,7 +3917,9 @@
     "moveIndex": 113,
     "name": "Stone Axe",
 
-    "types": ["rock"],
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
     "power": 40,
     "accuracy": 90,
 
@@ -3735,7 +3953,9 @@
     "moveIndex": 114,
     "name": "ParabolicChrge",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3769,7 +3989,9 @@
     "moveIndex": 115,
     "name": "Poltergeist",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 50,
     "accuracy": 90,
 
@@ -3803,7 +4025,9 @@
     "moveIndex": 116,
     "name": "Iron Head",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3837,7 +4061,9 @@
     "moveIndex": 117,
     "name": "Sucker Punch",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3871,7 +4097,9 @@
     "moveIndex": 118,
     "name": "Meteor Mash",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -3905,7 +4133,9 @@
     "moveIndex": 119,
     "name": "Gyro Ball",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -3939,7 +4169,9 @@
     "moveIndex": 120,
     "name": "Bullet Punch",
 
-    "types": ["steel"],
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -3973,7 +4205,9 @@
     "moveIndex": 121,
     "name": "Relic Song",
 
-    "types": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -4007,7 +4241,9 @@
     "moveIndex": 122,
     "name": "ThunderusKick",
 
-    "types": ["fighting"],
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -4041,7 +4277,9 @@
     "moveIndex": 123,
     "name": "Sand Tomb",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 7,
     "accuracy": 85,
 
@@ -4077,7 +4315,9 @@
     "moveIndex": 124,
     "name": "Scald",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4113,7 +4353,9 @@
     "moveIndex": 125,
     "name": "ScorchingSand",
 
-    "types": ["ground"],
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4149,7 +4391,9 @@
     "moveIndex": 126,
     "name": "Searing Shot",
 
-    "types": ["fire"],
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -4183,7 +4427,9 @@
     "moveIndex": 127,
     "name": "Seed Flare",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 52,
     "accuracy": 85,
 
@@ -4217,7 +4463,9 @@
     "moveIndex": 128,
     "name": "Shell Side Arm",
 
-    "types": ["poison"],
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -4253,7 +4501,9 @@
     "moveIndex": 129,
     "name": "Shock Wave",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4287,7 +4537,9 @@
     "moveIndex": 130,
     "name": "Snarl",
 
-    "types": ["dark"],
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
     "power": 40,
     "accuracy": 95,
 
@@ -4321,7 +4573,9 @@
     "moveIndex": 131,
     "name": "Spicy Extract",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4355,7 +4609,9 @@
     "moveIndex": 132,
     "name": "Spirit Shackle",
 
-    "types": ["ghost"],
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4389,7 +4645,9 @@
     "moveIndex": 133,
     "name": "Steam Eruption",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 48,
     "accuracy": 90,
 
@@ -4425,7 +4683,9 @@
     "moveIndex": 134,
     "name": "Aerial Ace",
 
-    "types": ["flying"],
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
     "power": 40,
     "accuracy": 100,
 
@@ -4459,7 +4719,9 @@
     "moveIndex": 135,
     "name": "Tri Attack",
 
-    "types": ["normal"],
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -4495,7 +4757,9 @@
     "moveIndex": 136,
     "name": "Twin Beam",
 
-    "types": ["psychic"],
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
     "power": 20,
     "accuracy": 100,
 
@@ -4529,7 +4793,9 @@
     "moveIndex": 137,
     "name": "Water Shuriken",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 10,
     "accuracy": 100,
 
@@ -4565,7 +4831,9 @@
     "moveIndex": 138,
     "name": "Wave Crash",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 50,
     "accuracy": 100,
 
@@ -4599,7 +4867,9 @@
     "moveIndex": 139,
     "name": "Weather Ball",
 
-    "types": ["ice"],
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
     "power": 46,
     "accuracy": 100,
 
@@ -4633,7 +4903,9 @@
     "moveIndex": 140,
     "name": "Whirlpool",
 
-    "types": ["water"],
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
     "power": 7,
     "accuracy": 90,
 
@@ -4669,7 +4941,9 @@
     "moveIndex": 141,
     "name": "Grassy Glide",
 
-    "types": ["grass"],
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
     "power": 44,
     "accuracy": 100,
 
@@ -4703,7 +4977,9 @@
     "moveIndex": 142,
     "name": "Zing Zap",
 
-    "types": ["electric"],
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
     "power": 44,
     "accuracy": 100,
 
