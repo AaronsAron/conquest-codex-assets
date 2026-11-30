@@ -1,0 +1,20 @@
+[
+  { "typeIndex": 0, "name": "Normal" },
+  { "typeIndex": 1, "name": "Fire" },
+  { "typeIndex": 2, "name": "Water" },
+  { "typeIndex": 3, "name": "Electric" },
+  { "typeIndex": 4, "name": "Grass" },
+  { "typeIndex": 5, "name": "Ice" },
+  { "typeIndex": 6, "name": "Fighting" },
+  { "typeIndex": 7, "name": "Poison" },
+  { "typeIndex": 8, "name": "Ground" },
+  { "typeIndex": 9, "name": "Flying" },
+  { "typeIndex": 10, "name": "Psychic" },
+  { "typeIndex": 11, "name": "Bug" },
+  { "typeIndex": 12, "name": "Rock" },
+  { "typeIndex": 13, "name": "Ghost" },
+  { "typeIndex": 14, "name": "Dragon" },
+  { "typeIndex": 15, "name": "Dark" },
+  { "typeIndex": 16, "name": "Steel" },
+  { "typeIndex": 31, "name": "No Type" }
+]

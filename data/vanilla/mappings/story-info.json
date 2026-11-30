@@ -16,7 +16,7 @@
   "mappings": {
     "0": {
       "websiteId": "the-legend-of-ransei",
-      "displayName": "The Legend Of Ransei",
+      "displayName": "The Legend of Ransei",
 
       "warlords": [
         { "warriorIndex": 0, "warriorName": "Player-Male-Rank-I" },
