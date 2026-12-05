@@ -49,7 +49,7 @@
     },
 
     "11": {
-      "websiteId": "paralyze-heal",
+      "websiteId": "parlyz-heal",
       "displayName": "Paralyze Heal",
 
       "notes": ""
@@ -91,7 +91,7 @@
     },
 
     "17": {
-      "websiteId": "paralyze-block",
+      "websiteId": "parlyz-block",
       "displayName": "Paralyze Block",
 
       "notes": ""
