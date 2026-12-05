@@ -1,0 +1,241 @@
+[
+  {
+    "itemIndex": 1,
+    "itemName": "Super Potion",
+
+    "shortDescription": "Single-use: Restores 60 HP to this Pokemon.",
+    "longDescription": "For a single use, restore 60 HP to this Pokemon. "
+  },
+
+  {
+    "itemIndex": 2,
+    "itemName": "Hyper Potion",
+
+    "shortDescription": "Single-use: Restores 120 HP to this Pokemon.",
+    "longDescription": "For a single use, restore 120 HP to this Pokemon."
+  },
+
+  {
+    "itemIndex": 27,
+    "itemName": "Couplink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 20% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 20% for three turns."
+  },
+
+  {
+    "itemIndex": 28,
+    "itemName": "Excellink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 40% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 40% for three turns."
+  },
+
+  {
+    "itemIndex": 29,
+    "itemName": "Idyllink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 60% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 60% for three turns."
+  },
+
+  {
+    "itemIndex": 38,
+    "itemName": "Dumbbell",
+
+    "shortDescription": "Equipped: +30 Warrior Power (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Power by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 39,
+    "itemName": "Strategy Tome",
+
+    "shortDescription": "Equipped: +30 Warrior Wisdom (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Wisdom by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 40,
+    "itemName": "Magic Mirror",
+
+    "shortDescription": "Equipped: +30 Warrior Charisma (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Charisma by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 41,
+    "itemName": "Staff of Purpose",
+
+    "shortDescription": "Equipped: Restores 15% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 15% of its maximum HP."
+  },
+
+  {
+    "itemIndex": 42,
+    "itemName": "Staff of Courage",
+
+    "shortDescription": "Equipped: Restores 30% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 30% of its maximum HP."
+  },
+
+   {
+    "itemIndex": 53,
+    "itemName": "Generator",
+
+    "shortDescription": "Equipped: +2 Range when hit by an Electric move.",
+    "longDescription": "Increases the equipped Pokemon's movement Range by two when it is hit by an Electric-type attack."
+  },
+
+  {
+    "itemIndex": 55,
+    "itemName": "Harmony Flute",
+
+    "shortDescription": "Equipped: Increases Link growth by 20%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 20%."
+  },
+
+  {
+    "itemIndex": 56,
+    "itemName": "Harmony Harp",
+
+    "shortDescription": "Equipped: Increases Link growth by 40%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 40%."
+  },
+
+  {
+    "itemIndex": 57,
+    "itemName": "Harmony Drum",
+
+    "shortDescription": "Equipped: Increases Link growth by 60%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 60%."
+  },
+
+  {
+    "itemIndex": 76,
+    "itemName": "Warrior Crystal",
+
+    "shortDescription": "{warriorIndex: 67} only: +10 Power, Wisdom, and Charisma; +1 Attack.",
+    "longDescription": "Only {warriorIndex: 67} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Attack by one stage."
+  },
+
+  {
+    "itemIndex": 77,
+    "itemName": "Conqueror Crystal",
+
+    "shortDescription": "{warriorIndex: 6} only: +10 Power, Wisdom, and Charisma; +1 Defense and Speed.",
+    "longDescription": "Only {warriorIndex: 6} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Defense and Speed by one stage."
+  },
+
+  {
+    "itemIndex": 78,
+    "itemName": "Unifier Crystal",
+
+    "shortDescription": "{warriorIndex: 39} only: +10 Power, Wisdom, and Charisma; +1 Attack and Defense.",
+    "longDescription": "Only {warriorIndex: 39} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Attack and Defense by one stage."
+  },
+
+  {
+    "itemIndex": 93,
+    "itemName": "Protector",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 94,
+    "itemName": "Metal Coat",
+
+    "shortDescription": "Equipped: +1 Attack if holder is Steel-type.",
+    "longDescription": "Raises the equipped Pokemon's Attack by one stage if it is Steel-type."
+  },
+
+  {
+    "itemIndex": 95,
+    "itemName": "Reaper Cloth",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 96,
+    "itemName": "Razor Claw",
+
+    "shortDescription": "Equipped: increased critical hit ratio.",
+    "longDescription": "Raises the equipped Pokemon's critical hit ratio."
+  },
+
+  {
+    "itemIndex": 97,
+    "itemName": "Fire Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 98,
+    "itemName": "Water Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 99,
+    "itemName": "Thunderstone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 100,
+    "itemName": "Leaf Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 101,
+    "itemName": "Moon Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 102,
+    "itemName": "Sun Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 103,
+    "itemName": "Dusk Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 104,
+    "itemName": "Shiny Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 105,
+    "itemName": "Dawn Stone",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+]
