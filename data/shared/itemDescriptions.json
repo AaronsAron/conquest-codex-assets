@@ -1,0 +1,985 @@
+[
+  {
+    "itemIndex": 0,
+    "itemName": "Potion",
+
+    "shortDescription": "Single-use: Restores 20 HP to this Pokemon.",
+    "longDescription": "For a single use, restore 20 HP to this Pokemon."
+  },
+
+  {
+    "itemIndex": 1,
+    "itemName": "Super Potion",
+
+    "shortDescription": "Single-use: Restores 50 HP to this Pokemon.",
+    "longDescription": "For a single use, restore 50 HP to this Pokemon. "
+  },
+
+  {
+    "itemIndex": 2,
+    "itemName": "Hyper Potion",
+
+    "shortDescription": "Single-use: Restores 200 HP to this Pokemon.",
+    "longDescription": "For a single use, restore 200 HP to this Pokemon."
+  },
+
+  {
+    "itemIndex": 3,
+    "itemName": "Max Potion",
+
+    "shortDescription": "Single-use: Fully restores the HP of this Pokemon.",
+    "longDescription": "For a single use, fully restore the HP of this Pokemon."
+  },
+
+  {
+    "itemIndex": 4,
+    "itemName": "Full Restore",
+
+    "shortDescription": "Single-use: Fully restores the HP and cures all status condtions of this Pokemon.",
+    "longDescription": "For a single use, fully restore the HP and cures all status condtions of this Pokemon."
+  },
+
+  {
+    "itemIndex": 5,
+    "itemName": "Emerald Grace",
+
+    "shortDescription": "Single-use: If standing on grass tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a grass tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 6,
+    "itemName": "Cerulean Grace",
+
+    "shortDescription": "Single-use: If standing on water tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a water tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 7,
+    "itemName": "Crimson Grace",
+
+    "shortDescription": "Single-use: If standing on magma tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a magma tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 8,
+    "itemName": "Indigo Grace",
+
+    "shortDescription": "Single-use: If standing on poison tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a poison tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 9,
+    "itemName": "Ashen Grace",
+
+    "shortDescription": "Single-use: If standing on rock tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a rock tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 10,
+    "itemName": "Ivory Grace",
+
+    "shortDescription": "Single-use: If standing on snow or ice tile, restore x% of Pokemon's max HP for three turns.",
+    "longDescription": "For a single use, if the Pokemon is standing on a snow or ice tile when this item is activated, restore x% of this Pokemon's max HP for three turns."
+  },
+
+  {
+    "itemIndex": 11,
+    "itemName": "Parlyz Heal",
+
+    "shortDescription": "Single-use: Cures this Pokemon of paralysis.",
+    "longDescription": "For a single use, immediately cure this Pokemon of paralysis."
+  },
+
+  {
+    "itemIndex": 12,
+    "itemName": "Awakening",
+
+    "shortDescription": "Single-use: Cures this Pokemon of sleep.",
+    "longDescription": "For a single use, immediately cure this Pokemon of sleep."
+  },
+
+  {
+    "itemIndex": 13,
+    "itemName": "Antidote",
+
+    "shortDescription": "Single-use: Cures this Pokemon of poison.",
+    "longDescription": "For a single use, immediately cure this Pokemon of poison."
+  },
+
+  {
+    "itemIndex": 14,
+    "itemName": "Burn Heal",
+
+    "shortDescription": "Single-use: Cures this Pokemon of burn.",
+    "longDescription": "For a single use, immediately cure this Pokemon of burn."
+  },
+
+  {
+    "itemIndex": 15,
+    "itemName": "Ice Heal",
+
+    "shortDescription": "Single-use: Cures this Pokemon of freeze.",
+    "longDescription": "For a single use, immediately cure this Pokemon of freeze."
+  },
+
+  {
+    "itemIndex": 16,
+    "itemName": "Full Heal",
+
+    "shortDescription": "Single-use: Cures this Pokemon of status conditions.",
+    "longDescription": "For a single use, immediately cure this Pokemon of all staus conditions."
+  },
+
+  {
+    "itemIndex": 17,
+    "itemName": "Parlyz Block",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming paralyzed for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming paralyzed for three turns."
+  },
+
+  {
+    "itemIndex": 18,
+    "itemName": "Sleep Block",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming asleep for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming asleep for three turns."
+  },
+
+  {
+    "itemIndex": 19,
+    "itemName": "Poison Block",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming poisoned for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming poisoned or badly poisoned for three turns."
+  },
+
+  {
+    "itemIndex": 20,
+    "itemName": "Burn Block",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming burned for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming burned for three turns."
+  },
+
+  {
+    "itemIndex": 21,
+    "itemName": "Freeze Block",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming frozen for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming frozen for three turns."
+  },
+
+  {
+    "itemIndex": 22,
+    "itemName": "Omniblock",
+
+    "shortDescription": "Single-use: Prevents this Pokemon from becoming afflicted with a status condition for three turns.",
+    "longDescription": "For a single use, prevent this Pokemon from becoming afflicted with a status condition for three turns."
+  },
+
+  {
+    "itemIndex": 23,
+    "itemName": "Ponigiri",
+
+    "shortDescription": "Single-use: +1 Energy.",
+    "longDescription": "For a single use, this Pokemon's Energy is raised by one."
+  },
+
+  {
+    "itemIndex": 24,
+    "itemName": "Red Ponigiri",
+
+    "shortDescription": "Single-use: +2 Energy.",
+    "longDescription": "For a single use, this Pokemon's Energy is raised by two."
+  },
+
+  {
+    "itemIndex": 25,
+    "itemName": "Blue Ponigiri",
+
+    "shortDescription": "Single-use: +3 Energy.",
+    "longDescription": "For a single use, this Pokemon's Energy is raised by three."
+  },
+
+  {
+    "itemIndex": 26,
+    "itemName": "Purple Ponigiri",
+
+    "shortDescription": "Single-use: Energy increased to max.",
+    "longDescription": " For a single use, this Pokemon's Energy is raised to the maximum level."
+  },
+
+  {
+    "itemIndex": 27,
+    "itemName": "Couplink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 10% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 10% for three turns."
+  },
+
+  {
+    "itemIndex": 28,
+    "itemName": "Excellink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 20% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 20% for three turns."
+  },
+
+  {
+    "itemIndex": 29,
+    "itemName": "Idyllink",
+
+    "shortDescription": "Single-use: Increases the speed of linking with wild Pokemon by 30% for three turns.",
+    "longDescription": "For a single use, increase the speed of linking with wild Pokemon by 30% for three turns."
+  },
+
+  {
+    "itemIndex": 30,
+    "itemName": "Sniper Lens",
+
+    "shortDescription": "Single-use: Guarantees a critical hit on this Pokemon's next attack (does not trigger {abilityIndex: 8}).",
+    "longDescription": "For a single use, this Pokemon's next attack is guaranteed to be a critical hit. Critical hits caused by this effect do not trigger {abilityIndex: 8}."
+  },
+
+  {
+    "itemIndex": 31,
+    "itemName": "Winged Boots",
+
+    "shortDescription": "Single-use: +1 Range for three turns.",
+    "longDescription": "For a single use, raise the Range by one of this Pokemon for three turns."
+  },
+
+  {
+    "itemIndex": 32,
+    "itemName": "Twice Lucky",
+
+    "shortDescription": "Single-use: Allows the user to reuse their exhausted Warrior Skill.",
+    "longDescription": "For a single use, the user is allowed to reuse their Warrior Skill once more this battle."
+  },
+
+  {
+    "itemIndex": 33,
+    "itemName": "Double Play",
+
+    "shortDescription": "Single-use: Allows this Pokemon to immedately move and attack twice in a row.",
+    "longDescription": "For a single use, this Pokemon can move and attack twice in a row this turn."
+  },
+
+  {
+    "itemIndex": 34,
+    "itemName": "Siren Song",
+
+    "shortDescription": "Single-use: Forces enemy attacks to be concentrated on the user for three turns.",
+    "longDescription": "For a single use, forces enemy attacks to be concentrated on the user for three turns."
+  },
+
+  {
+    "itemIndex": 35,
+    "itemName": "Sylph Wings",
+
+    "shortDescription": "Single-use: Allows this Pokemon to immedately move and attack twice in a row.",
+    "longDescription": "For a single use, this Pokemon can move and attack twice in a row this turn."
+  },
+
+  {
+    "itemIndex": 36,
+    "itemName": "Hachimaki",
+
+    "shortDescription": "Single-use: +4 Attack; faints on fourth turn.",
+    "longDescription": "For a single use, raises this Pokemon's Attack by four stages. This Pokemon faints on the fourth turn after activation."
+  },
+
+  {
+    "itemIndex": 37,
+    "itemName": "Noisemaker",
+
+    "shortDescription": "Single-use: Blocks enemy items and Warrior Skills next turn.",
+    "longDescription": "For a single use, prevents the opposing army from using items or Warrior Skills on its next turn."
+  },
+
+  {
+    "itemIndex": 38,
+    "itemName": "Dumbbell",
+
+    "shortDescription": "Equipped: +5 Warrior Power (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Power by five points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 39,
+    "itemName": "Strategy Tome",
+
+    "shortDescription": "Equipped: +5 Warrior Wisdom (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Wisdom by five points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 40,
+    "itemName": "Magic Mirror",
+
+    "shortDescription": "Equipped: +5 Warrior Charisma (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Charisma by five points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 41,
+    "itemName": "Staff of Purpose",
+
+    "shortDescription": "Equipped: Restores 5% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 5% of its maximum HP."
+  },
+
+  {
+    "itemIndex": 42,
+    "itemName": "Staff of Courage",
+
+    "shortDescription": "Equipped: Restores 10% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 10% of its maximum HP."
+  },
+
+  {
+    "itemIndex": 43,
+    "itemName": "Hero's Mantle",
+
+    "shortDescription": "Equipped: Chance to survive a knockout with 1 HP.",
+    "longDescription": "Occasionally allows the equipped Pokemon to survive an otherwise knockout attack with 1 HP remaining."
+  },
+
+  {
+    "itemIndex": 44,
+    "itemName": "Padded Cloak",
+
+    "shortDescription": "Equipped: Prevents burn and freeze.",
+    "longDescription": "Prevents the equipped Pokemon from being afflicted with burn or freeze."
+  },
+
+  {
+    "itemIndex": 45,
+    "itemName": "Cheering Conch",
+
+    "shortDescription": "Equipped: Occasionally increases move damage.",
+    "longDescription": "Occasionally increases the damage dealt by the equipped Pokemon's moves."
+  },
+
+  {
+    "itemIndex": 46,
+    "itemName": "Weak Spot Lens",
+
+    "shortDescription": "Equipped: Increases supereffective move damage.",
+    "longDescription": "Increases the damage dealt by the equipped Pokemon's supereffective attacks."
+  },
+
+  {
+    "itemIndex": 47,
+    "itemName": "Power Wristband",
+
+    "shortDescription": "Equipped: +1 Attack. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Attack by one stage. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 48,
+    "itemName": "Power Cuff",
+
+    "shortDescription": "Equipped: +2 Attack. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Attack by two stages. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 49,
+    "itemName": "Power Brace",
+
+    "shortDescription": "Equipped: +3 Attack. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Attack by three stages. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 50,
+    "itemName": "Iron Wristband",
+
+    "shortDescription": "Equipped: +1 Defense. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Defense by one stage. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 51,
+    "itemName": "Iron Cuff",
+
+    "shortDescription": "Equipped: +2 Defense. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Defense by two stages. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 52,
+    "itemName": "Iron Brace",
+
+    "shortDescription": "Equipped: +3 Defense. Chance to break during use.",
+    "longDescription": "Raises the equipped Pokemon's Defense by three stages. This equipment may permanently break during use."
+  },
+
+  {
+    "itemIndex": 53,
+    "itemName": "Generator",
+
+    "shortDescription": "Equipped: +1 Range when hit by an Electric move.",
+    "longDescription": "Increases the equipped Pokemon's movement Range by one when it is hit by an Electric-type attack."
+  },
+
+  {
+    "itemIndex": 54,
+    "itemName": "Lucky Charm",
+
+    "shortDescription": "Equipped: Prevents status conditions; consumed after battle.",
+    "longDescription": "Prevents the equipped Pokemon from being afflicted with status conditions. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 55,
+    "itemName": "Harmony Flute",
+
+    "shortDescription": "Equipped: Increases Link growth by 10%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 10%."
+  },
+
+  {
+    "itemIndex": 56,
+    "itemName": "Harmony Harp",
+
+    "shortDescription": "Equipped: Increases Link growth by 20%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 20%."
+  },
+
+  {
+    "itemIndex": 57,
+    "itemName": "Harmony Drum",
+
+    "shortDescription": "Equipped: Increases Link growth by 30%.",
+    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 30%."
+  },
+
+  {
+    "itemIndex": 61,
+    "itemName": "Metal Mirror",
+
+    "shortDescription": "Equipped: Reflects some damage to the attacker.",
+    "longDescription": "Reflects a portion of damage taken by the equipped Pokemon back onto the attacking Pokemon."
+  },
+
+  {
+    "itemIndex": 62,
+    "itemName": "Magic Balloon",
+
+    "shortDescription": "Equipped: Allows climbing higher terrain.",
+    "longDescription": "Allows the equipped Pokemon to climb to higher terrain than it normally could."
+  },
+
+  {
+    "itemIndex": 63,
+    "itemName": "Target Charm",
+
+    "shortDescription": "Equipped: Increases critical-hit chance; one battle.",
+    "longDescription": "Increases the equipped Pokemon's chance of landing critical hits. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 64,
+    "itemName": "Traveler's Charm",
+
+    "shortDescription": "Equipped: Prevents battlefield hazard damage; disappears after one battle.",
+    "longDescription": "Prevents damage to the equipped Pokemon from battlefield features. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 65,
+    "itemName": "Ball of Rage",
+
+    "shortDescription": "Equipped: After taking a critical hit, +3 Attack.",
+    "longDescription": "Raises the equipped Pokemon's Attack by three stages after it takes a critical hit."
+  },
+
+  {
+    "itemIndex": 66,
+    "itemName": "War Fan",
+
+    "shortDescription": "Equipped: Occasionally greatly increases move damage.",
+    "longDescription": "Occasionally provides a considerable increase to the damage dealt by the equipped Pokemon's moves."
+  },
+
+  {
+    "itemIndex": 67,
+    "itemName": "Chili Powder",
+
+    "shortDescription": "Equipped: Burns nearby Pokemon when holder faints.",
+    "longDescription": "When the equipped Pokemon faints, surrounding Pokemon are afflicted with burn."
+  },
+
+  {
+    "itemIndex": 68,
+    "itemName": "Sleeptight Salts",
+
+    "shortDescription": "Equipped: Puts nearby Pokemon to sleep when holder faints.",
+    "longDescription": "When the equipped Pokemon faints, surrounding Pokemon are put to sleep."
+  },
+
+  {
+    "itemIndex": 69,
+    "itemName": "Discharger",
+
+    "shortDescription": "Equipped: Paralyzes nearby Pokemon when holder faints.",
+    "longDescription": "When the equipped Pokemon faints, surrounding Pokemon are afflicted with paralysis."
+  },
+
+  {
+    "itemIndex": 70,
+    "itemName": "Dry Ice",
+
+    "shortDescription": "Equipped: Freezes nearby Pokemon when holder faints.",
+    "longDescription": "When the equipped Pokemon faints, surrounding Pokemon are afflicted with freeze."
+  },
+
+  {
+    "itemIndex": 71,
+    "itemName": "Cursed Flute",
+
+    "shortDescription": "Equipped: Confuses nearby Pokemon when holder faints.",
+    "longDescription": "When the equipped Pokemon faints, surrounding Pokemon are afflicted with confusion."
+  },
+
+  {
+    "itemIndex": 72,
+    "itemName": "Guardian Charm",
+
+    "shortDescription": "Equipped: When last ally standing, +3 Attack, +3 Defense, and +1 Range.",
+    "longDescription": "When the equipped Pokemon is the last remaining Pokemon in its army, raises its Attack and Defense stats by three stages and its movement Range by one."
+  },
+
+  {
+    "itemIndex": 73,
+    "itemName": "Fog Machine",
+
+    "shortDescription": "Equipped: Prevents taking critical hits.",
+    "longDescription": "Prevents enemy attacks from landing critical hits on the equipped Pokemon, even if the attacker has an effect active that would guarantee a critical hit."
+  },
+
+  {
+    "itemIndex": 74,
+    "itemName": "Lucky Coin",
+
+    "shortDescription": "Equipped: Increases gold obtained.",
+    "longDescription": "Increases the amount of gold obtained in battle and from kingdom locations."
+  },
+
+  {
+    "itemIndex": 75,
+    "itemName": "Large Sack",
+
+    "shortDescription": "Equipped: Collects all items after battle; one use.",
+    "longDescription": "Collects all items available after battle. This item disappears after one use."
+  },
+
+  {
+    "itemIndex": 76,
+    "itemName": "Warrior Crystal",
+
+    "shortDescription": "{warriorIndex: 67} only: +10 Power, Wisdom, and Charisma; +1 Attack; enables {pokemonIndex: 194} encounter.",
+    "longDescription": "Only {warriorIndex: 67} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Attack by one stage. It also enables a special {pokemonIndex: 194} encounter under the appropriate conditions."
+  },
+
+  {
+    "itemIndex": 77,
+    "itemName": "Conqueror Crystal",
+
+    "shortDescription": "{warriorIndex: 6} only: +10 Power, Wisdom, and Charisma; +1 Defense and Speed; enables {pokemonIndex: 197} encounter.",
+    "longDescription": "Only {warriorIndex: 6} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Defense and Speed by one stage. It also enables a special {pokemonIndex: 197} encounter under the appropriate conditions."
+  },
+
+  {
+    "itemIndex": 78,
+    "itemName": "Unifier Crystal",
+
+    "shortDescription": "{warriorIndex: 39} only: +10 Power, Wisdom, and Charisma; +1 Attack and Defense; enables {pokemonIndex: 192} encounter.",
+    "longDescription": "Only {warriorIndex: 39} can equip this item. Raises the Warrior's Power, Wisdom, and Charisma by 10 and the Pokemon's Attack and Defense by one stage. It also enables a special {pokemonIndex: 192} encounter."
+  },
+
+  {
+    "itemIndex": 79,
+    "itemName": "Healing Herbs",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 80,
+    "itemName": "Dashing Droplet",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 81,
+    "itemName": "Durability Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 82,
+    "itemName": "Power Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 83,
+    "itemName": "Wisdom Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 84,
+    "itemName": "Charisma Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 85,
+    "itemName": "Agility Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 86,
+    "itemName": "Canvas",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 87,
+    "itemName": "Mystery Orb",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 88,
+    "itemName": "Explosives",
+
+    "shortDescription": "Crafting material: Used to make other items.",
+    "longDescription": "A material obtained from wild Pokemon that can be combined with other materials at an Alchemist or Blacksmith to create items."
+  },
+
+  {
+    "itemIndex": 89,
+    "itemName": "Fireworks",
+
+    "shortDescription": "Kingdom event item: Raises Link at festivals.",
+    "longDescription": "Used during festivals in January and August to increase Link between Warriors and their Pokemon."
+  },
+
+  {
+    "itemIndex": 90,
+    "itemName": "Cold Medicine",
+
+    "shortDescription": "Kingdom event item: Cures colds.",
+    "longDescription": "Used in kingdom events to cure colds."
+  },
+
+  {
+    "itemIndex": 91,
+    "itemName": "Hayfever Pills",
+
+    "shortDescription": "Kingdom event item: Cures hay fever.",
+    "longDescription": "Used in kingdom events to cure hay fever."
+  },
+
+  {
+    "itemIndex": 92,
+    "itemName": "Junk",
+
+    "shortDescription": "Failed crafting product; may attract a junk collector and can be traded.",
+    "longDescription": "Produced when item combining fails. A visiting junk enthusiast may exchange it for gold or a rare item."
+  },
+
+  {
+    "itemIndex": 93,
+    "itemName": "Protector",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 160}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 160} into {pokemonIndex: 161}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 94,
+    "itemName": "Metal Coat",
+
+    "shortDescription": "Equipped: +1 Attack if holder is Steel-type. Evolution item: Evolves {pokemonIndex: 174} and {pokemonIndex: 187}.",
+    "longDescription": "Raises the equipped Pokemon's Attack by one stage if it is Steel-type. It is also an evolution item used to evolve {pokemonIndex: 74} into {pokemonIndex: 175} and {pokemonIndex: 187} into {pokemonIndex: 188}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 95,
+    "itemName": "Reaper Cloth",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 69}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 69} into {pokemonIndex: 70}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 96,
+    "itemName": "Razor Claw",
+
+    "shortDescription": "Equipped: increased critical hit ratio. Evolution item: Evolves {pokemonIndex: 180}.",
+    "longDescription": "Raises the equipped Pokemon's critical hit ratio. It is also an evolution item used to evolve {pokemonIndex: 180} into {pokemonIndex: 181}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 97,
+    "itemName": "Fire Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0} and {pokemonIndex: 137}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 3} and {pokemonIndex: 137} into {pokemonIndex: 138}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 98,
+    "itemName": "Water Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0} and {pokemonIndex: 139}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 3} and {pokemonIndex: 139} into {pokemonIndex: 140}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 99,
+    "itemName": "Thunderstone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0} and {pokemonIndex: 15}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 2} and {pokemonIndex: 15} into {pokemonIndex: 16}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 100,
+    "itemName": "Leaf Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 135}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 135} into {pokemonIndex: 136}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 101,
+    "itemName": "Moon Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 20} and {pokemonIndex: 71}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 20} into {pokemonIndex: 21} and {pokemonIndex: 71} into {pokemonIndex: 72}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 102,
+    "itemName": "Sun Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 42} and {pokemonIndex: 47}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 42} into {pokemonIndex: 43} and {pokemonIndex: 47} into {pokemonIndex: 48}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 103,
+    "itemName": "Dusk Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 37} and {pokemonIndex: 182}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 37} into {pokemonIndex: 38} and {pokemonIndex: 182} into {pokemonIndex: 183}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 104,
+    "itemName": "Shiny Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 95}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 95} into {pokemonIndex: 96}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 105,
+    "itemName": "Dawn Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 9} and {pokemonIndex: 92}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 9} into {pokemonIndex: 11} and {pokemonIndex: 92} into {pokemonIndex: 94}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 106,
+    "itemName": "Fragment",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 107,
+    "itemName": "Pretty Cord",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 108,
+    "itemName": "Scented Orb",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 109,
+    "itemName": "Soft Clay",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 110,
+    "itemName": "Shiny Bell",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 111,
+    "itemName": "Sparkling Shell",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 112,
+    "itemName": "Small Gem",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 113,
+    "itemName": "Rare Stone",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 114,
+    "itemName": "Crystal Ball",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 115,
+    "itemName": "Rainbow Glass",
+
+    "shortDescription": "Sellable item: Low value.",
+    "longDescription": "An item often found on wild Pokemon that can be sold at a Shop for gold."
+  },
+
+  {
+    "itemIndex": 116,
+    "itemName": "Gold Ornament",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 117,
+    "itemName": "Silver Ornament",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 118,
+    "itemName": "Rare Antique",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 119,
+    "itemName": "Ornate Gauntlet",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 120,
+    "itemName": "Ornate Armor",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 121,
+    "itemName": "Ornate Helmet",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 122,
+    "itemName": "History Tome",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 123,
+    "itemName": "Secret Map",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 124,
+    "itemName": "Precious Incense",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 125,
+    "itemName": "Jigglypuff Charm",
+
+    "shortDescription": "{warriorIndex: 8} only: Prevents status conditions.",
+    "longDescription": "Only {warriorIndex: 8} can equip this item. Prevents the equipped Pokemon from being afflicted with status conditions."
+  }
+]

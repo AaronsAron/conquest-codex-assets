@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+
+  "_documentation": {
+    "description": "Maps each game item record to a stable Conquest Codex website identity. Equivalent items can share website IDs across games and romhacks.",
+    "mappingKey": "Each key under mappings is the game-local itemIndex from raw/items.json. itemIndex is the authoritative connector within this game.",
+    "fields": {
+      "websiteId": "Stable website route ID for the item across compatible games.",
+      "displayName": "Player-facing name; may differ from the raw game name.",
+      "notes": "Optional notes about names, variants, or mapping decisions."
+    },
+    "maintenance": "Generate once per game and review manually. Existing mappings are not overwritten without --force; --force replaces all manual edits. The website must explicitly filter to mapped items if unmapped items should be hidden."
+  },
+
+  "mappings": {
+    "0": {
+      "websiteId": "potion",
+      "displayName": "Potion",
+
+      "notes": ""
+    },
+
+    "1": {
+      "websiteId": "super-potion",
+      "displayName": "Super Potion",
+
+      "notes": ""
+    },
+
+    "2": {
+      "websiteId": "hyper-potion",
+      "displayName": "Hyper Potion",
+
+      "notes": ""
+    },
+
+    "3": {
+      "websiteId": "max-potion",
+      "displayName": "Max Potion",
+
+      "notes": ""
+    },
+
+    "4": {
+      "websiteId": "full-restore",
+      "displayName": "Full Restore",
+
+      "notes": ""
+    },
+
+    "5": {
+      "websiteId": "emerald-grace",
+      "displayName": "Emerald Grace",
+
+      "notes": ""
+    },
+
+    "6": {
+      "websiteId": "cerulean-grace",
+      "displayName": "Cerulean Grace",
+
+      "notes": ""
+    },
+
+    "7": {
+      "websiteId": "crimson-grace",
+      "displayName": "Crimson Grace",
+
+      "notes": ""
+    },
+
+    "8": {
+      "websiteId": "indigo-grace",
+      "displayName": "Indigo Grace",
+
+      "notes": ""
+    },
+
+    "9": {
+      "websiteId": "ashen-grace",
+      "displayName": "Ashen Grace",
+
+      "notes": ""
+    },
+
+    "10": {
+      "websiteId": "ivory-grace",
+      "displayName": "Ivory Grace",
+
+      "notes": ""
+    },
+
+    "11": {
+      "websiteId": "parlyz-heal",
+      "displayName": "Parlyz Heal",
+
+      "notes": ""
+    },
+
+    "12": {
+      "websiteId": "awakening",
+      "displayName": "Awakening",
+
+      "notes": ""
+    },
+
+    "13": {
+      "websiteId": "antidote",
+      "displayName": "Antidote",
+
+      "notes": ""
+    },
+
+    "14": {
+      "websiteId": "burn-heal",
+      "displayName": "Burn Heal",
+
+      "notes": ""
+    },
+
+    "15": {
+      "websiteId": "ice-heal",
+      "displayName": "Ice Heal",
+
+      "notes": ""
+    },
+
+    "16": {
+      "websiteId": "full-heal",
+      "displayName": "Full Heal",
+
+      "notes": ""
+    },
+
+    "17": {
+      "websiteId": "parlyz-block",
+      "displayName": "Parlyz Block",
+
+      "notes": ""
+    },
+
+    "18": {
+      "websiteId": "sleep-block",
+      "displayName": "Sleep Block",
+
+      "notes": ""
+    },
+
+    "19": {
+      "websiteId": "poison-block",
+      "displayName": "Poison Block",
+
+      "notes": ""
+    },
+
+    "20": {
+      "websiteId": "burn-block",
+      "displayName": "Burn Block",
+
+      "notes": ""
+    },
+
+    "21": {
+      "websiteId": "freeze-block",
+      "displayName": "Freeze Block",
+
+      "notes": ""
+    },
+
+    "22": {
+      "websiteId": "omniblock",
+      "displayName": "Omniblock",
+
+      "notes": ""
+    },
+
+    "23": {
+      "websiteId": "ponigiri",
+      "displayName": "Ponigiri",
+
+      "notes": ""
+    },
+
+    "24": {
+      "websiteId": "red-ponigiri",
+      "displayName": "Red Ponigiri",
+
+      "notes": ""
+    },
+
+    "25": {
+      "websiteId": "blue-ponigiri",
+      "displayName": "Blue Ponigiri",
+
+      "notes": ""
+    },
+
+    "26": {
+      "websiteId": "purple-ponigiri",
+      "displayName": "Purple Ponigiri",
+
+      "notes": ""
+    },
+
+    "27": {
+      "websiteId": "couplink",
+      "displayName": "Couplink",
+
+      "notes": ""
+    },
+
+    "28": {
+      "websiteId": "excellink",
+      "displayName": "Excellink",
+
+      "notes": ""
+    },
+
+    "29": {
+      "websiteId": "idyllink",
+      "displayName": "Idyllink",
+
+      "notes": ""
+    },
+
+    "30": {
+      "websiteId": "sniper-lens",
+      "displayName": "Sniper Lens",
+
+      "notes": ""
+    },
+
+    "31": {
+      "websiteId": "winged-boots",
+      "displayName": "Winged Boots",
+
+      "notes": ""
+    },
+
+    "32": {
+      "websiteId": "twice-lucky",
+      "displayName": "Twice Lucky",
+
+      "notes": ""
+    },
+
+    "33": {
+      "websiteId": "double-play",
+      "displayName": "Double Play",
+
+      "notes": ""
+    },
+
+    "34": {
+      "websiteId": "siren-song",
+      "displayName": "Siren Song",
+
+      "notes": ""
+    },
+
+    "35": {
+      "websiteId": "sylph-wings",
+      "displayName": "Sylph Wings",
+
+      "notes": ""
+    },
+
+    "36": {
+      "websiteId": "hachimaki",
+      "displayName": "Hachimaki",
+
+      "notes": ""
+    },
+
+    "37": {
+      "websiteId": "noisemaker",
+      "displayName": "Noisemaker",
+
+      "notes": ""
+    },
+
+    "38": {
+      "websiteId": "dumbbell",
+      "displayName": "Dumbbell",
+
+      "notes": ""
+    },
+
+    "39": {
+      "websiteId": "strategy-tome",
+      "displayName": "Strategy Tome",
+
+      "notes": ""
+    },
+
+    "40": {
+      "websiteId": "magic-mirror",
+      "displayName": "Magic Mirror",
+
+      "notes": ""
+    },
+
+    "41": {
+      "websiteId": "staff-of-purpose",
+      "displayName": "Staff of Purpose",
+
+      "notes": ""
+    },
+
+    "42": {
+      "websiteId": "staff-of-courage",
+      "displayName": "Staff of Courage",
+
+      "notes": ""
+    },
+
+    "43": {
+      "websiteId": "heros-mantle",
+      "displayName": "Hero's Mantle",
+
+      "notes": ""
+    },
+
+    "44": {
+      "websiteId": "padded-cloak",
+      "displayName": "Padded Cloak",
+
+      "notes": ""
+    },
+
+    "45": {
+      "websiteId": "cheering-conch",
+      "displayName": "Cheering Conch",
+
+      "notes": ""
+    },
+
+    "46": {
+      "websiteId": "weak-spot-lens",
+      "displayName": "Weak Spot Lens",
+
+      "notes": ""
+    },
+
+    "47": {
+      "websiteId": "power-wristband",
+      "displayName": "Power Wristband",
+
+      "notes": ""
+    },
+
+    "48": {
+      "websiteId": "power-cuff",
+      "displayName": "Power Cuff",
+
+      "notes": ""
+    },
+
+    "49": {
+      "websiteId": "power-brace",
+      "displayName": "Power Brace",
+
+      "notes": ""
+    },
+
+    "50": {
+      "websiteId": "iron-wristband",
+      "displayName": "Iron Wristband",
+
+      "notes": ""
+    },
+
+    "51": {
+      "websiteId": "iron-cuff",
+      "displayName": "Iron Cuff",
+
+      "notes": ""
+    },
+
+    "52": {
+      "websiteId": "iron-brace",
+      "displayName": "Iron Brace",
+
+      "notes": ""
+    },
+
+    "53": {
+      "websiteId": "generator",
+      "displayName": "Generator",
+
+      "notes": ""
+    },
+
+    "54": {
+      "websiteId": "lucky-charm",
+      "displayName": "Lucky Charm",
+
+      "notes": ""
+    },
+
+    "55": {
+      "websiteId": "harmony-flute",
+      "displayName": "Harmony Flute",
+
+      "notes": ""
+    },
+
+    "56": {
+      "websiteId": "harmony-harp",
+      "displayName": "Harmony Harp",
+
+      "notes": ""
+    },
+
+    "57": {
+      "websiteId": "harmony-drum",
+      "displayName": "Harmony Drum",
+
+      "notes": ""
+    },
+
+    "61": {
+      "websiteId": "metal-mirror",
+      "displayName": "Metal Mirror",
+
+      "notes": ""
+    },
+
+    "62": {
+      "websiteId": "magic-balloon",
+      "displayName": "Magic Balloon",
+
+      "notes": ""
+    },
+
+    "63": {
+      "websiteId": "target-charm",
+      "displayName": "Target Charm",
+
+      "notes": ""
+    },
+
+    "64": {
+      "websiteId": "travelers-charm",
+      "displayName": "Traveler's Charm",
+
+      "notes": ""
+    },
+
+    "65": {
+      "websiteId": "ball-of-rage",
+      "displayName": "Ball of Rage",
+
+      "notes": ""
+    },
+
+    "66": {
+      "websiteId": "war-fan",
+      "displayName": "War Fan",
+
+      "notes": ""
+    },
+
+    "67": {
+      "websiteId": "chili-powder",
+      "displayName": "Chili Powder",
+
+      "notes": ""
+    },
+
+    "68": {
+      "websiteId": "sleeptight-salts",
+      "displayName": "Sleeptight Salts",
+
+      "notes": ""
+    },
+
+    "69": {
+      "websiteId": "discharger",
+      "displayName": "Discharger",
+
+      "notes": ""
+    },
+
+    "70": {
+      "websiteId": "dry-ice",
+      "displayName": "Dry Ice",
+
+      "notes": ""
+    },
+
+    "71": {
+      "websiteId": "cursed-flute",
+      "displayName": "Cursed Flute",
+
+      "notes": ""
+    },
+
+    "72": {
+      "websiteId": "guardian-charm",
+      "displayName": "Guardian Charm",
+
+      "notes": ""
+    },
+
+    "73": {
+      "websiteId": "fog-machine",
+      "displayName": "Fog Machine",
+
+      "notes": ""
+    },
+
+    "74": {
+      "websiteId": "lucky-coin",
+      "displayName": "Lucky Coin",
+
+      "notes": ""
+    },
+
+    "75": {
+      "websiteId": "large-sack",
+      "displayName": "Large Sack",
+
+      "notes": ""
+    },
+
+    "76": {
+      "websiteId": "warrior-crystal",
+      "displayName": "Warrior Crystal",
+
+      "notes": ""
+    },
+
+    "77": {
+      "websiteId": "conqueror-crystal",
+      "displayName": "Conqueror Crystal",
+
+      "notes": ""
+    },
+
+    "78": {
+      "websiteId": "unifier-crystal",
+      "displayName": "Unifier Crystal",
+
+      "notes": ""
+    },
+
+    "79": {
+      "websiteId": "healing-herbs",
+      "displayName": "Healing Herbs",
+
+      "notes": ""
+    },
+
+    "80": {
+      "websiteId": "dashing-droplet",
+      "displayName": "Dashing Droplet",
+
+      "notes": ""
+    },
+
+    "81": {
+      "websiteId": "durability-orb",
+      "displayName": "Durability Orb",
+
+      "notes": ""
+    },
+
+    "82": {
+      "websiteId": "power-orb",
+      "displayName": "Power Orb",
+
+      "notes": ""
+    },
+
+    "83": {
+      "websiteId": "wisdom-orb",
+      "displayName": "Wisdom Orb",
+
+      "notes": ""
+    },
+
+    "84": {
+      "websiteId": "charisma-orb",
+      "displayName": "Charisma Orb",
+
+      "notes": ""
+    },
+
+    "85": {
+      "websiteId": "agility-orb",
+      "displayName": "Agility Orb",
+
+      "notes": ""
+    },
+
+    "86": {
+      "websiteId": "canvas",
+      "displayName": "Canvas",
+
+      "notes": ""
+    },
+
+    "87": {
+      "websiteId": "mystery-orb",
+      "displayName": "Mystery Orb",
+
+      "notes": ""
+    },
+
+    "88": {
+      "websiteId": "explosives",
+      "displayName": "Explosives",
+
+      "notes": ""
+    },
+
+    "89": {
+      "websiteId": "fireworks",
+      "displayName": "Fireworks",
+
+      "notes": ""
+    },
+
+    "90": {
+      "websiteId": "cold-medicine",
+      "displayName": "Cold Medicine",
+
+      "notes": ""
+    },
+
+    "91": {
+      "websiteId": "hayfever-pills",
+      "displayName": "Hayfever Pills",
+
+      "notes": ""
+    },
+
+    "92": {
+      "websiteId": "junk",
+      "displayName": "Junk",
+
+      "notes": ""
+    },
+
+    "93": {
+      "websiteId": "protector",
+      "displayName": "Protector",
+
+      "notes": ""
+    },
+
+    "94": {
+      "websiteId": "metal-coat",
+      "displayName": "Metal Coat",
+
+      "notes": ""
+    },
+
+    "95": {
+      "websiteId": "reaper-cloth",
+      "displayName": "Reaper Cloth",
+
+      "notes": ""
+    },
+
+    "96": {
+      "websiteId": "razor-claw",
+      "displayName": "Razor Claw",
+
+      "notes": ""
+    },
+
+    "97": {
+      "websiteId": "fire-stone",
+      "displayName": "Fire Stone",
+
+      "notes": ""
+    },
+
+    "98": {
+      "websiteId": "water-stone",
+      "displayName": "Water Stone",
+
+      "notes": ""
+    },
+
+    "99": {
+      "websiteId": "thunderstone",
+      "displayName": "Thunderstone",
+
+      "notes": ""
+    },
+
+    "100": {
+      "websiteId": "leaf-stone",
+      "displayName": "Leaf Stone",
+
+      "notes": ""
+    },
+
+    "101": {
+      "websiteId": "moon-stone",
+      "displayName": "Moon Stone",
+
+      "notes": ""
+    },
+
+    "102": {
+      "websiteId": "sun-stone",
+      "displayName": "Sun Stone",
+
+      "notes": ""
+    },
+
+    "103": {
+      "websiteId": "dusk-stone",
+      "displayName": "Dusk Stone",
+
+      "notes": ""
+    },
+
+    "104": {
+      "websiteId": "shiny-stone",
+      "displayName": "Shiny Stone",
+
+      "notes": ""
+    },
+
+    "105": {
+      "websiteId": "dawn-stone",
+      "displayName": "Dawn Stone",
+
+      "notes": ""
+    },
+
+    "106": {
+      "websiteId": "fragment",
+      "displayName": "Fragment",
+
+      "notes": ""
+    },
+
+    "107": {
+      "websiteId": "pretty-cord",
+      "displayName": "Pretty Cord",
+
+      "notes": ""
+    },
+
+    "108": {
+      "websiteId": "scented-orb",
+      "displayName": "Scented Orb",
+
+      "notes": ""
+    },
+
+    "109": {
+      "websiteId": "soft-clay",
+      "displayName": "Soft Clay",
+
+      "notes": ""
+    },
+
+    "110": {
+      "websiteId": "shiny-bell",
+      "displayName": "Shiny Bell",
+
+      "notes": ""
+    },
+
+    "111": {
+      "websiteId": "sparkling-shell",
+      "displayName": "Sparkling Shell",
+
+      "notes": ""
+    },
+
+    "112": {
+      "websiteId": "small-gem",
+      "displayName": "Small Gem",
+
+      "notes": ""
+    },
+
+    "113": {
+      "websiteId": "rare-stone",
+      "displayName": "Rare Stone",
+
+      "notes": ""
+    },
+
+    "114": {
+      "websiteId": "crystal-ball",
+      "displayName": "Crystal Ball",
+
+      "notes": ""
+    },
+
+    "115": {
+      "websiteId": "rainbow-glass",
+      "displayName": "Rainbow Glass",
+
+      "notes": ""
+    },
+
+    "116": {
+      "websiteId": "gold-ornament",
+      "displayName": "Gold Ornament",
+
+      "notes": ""
+    },
+
+    "117": {
+      "websiteId": "silver-ornament",
+      "displayName": "Silver Ornament",
+
+      "notes": ""
+    },
+
+    "118": {
+      "websiteId": "rare-antique",
+      "displayName": "Rare Antique",
+
+      "notes": ""
+    },
+
+    "119": {
+      "websiteId": "ornate-gauntlet",
+      "displayName": "Ornate Gauntlet",
+
+      "notes": ""
+    },
+
+    "120": {
+      "websiteId": "ornate-armor",
+      "displayName": "Ornate Armor",
+
+      "notes": ""
+    },
+
+    "121": {
+      "websiteId": "ornate-helmet",
+      "displayName": "Ornate Helmet",
+
+      "notes": ""
+    },
+
+    "122": {
+      "websiteId": "history-tome",
+      "displayName": "History Tome",
+
+      "notes": ""
+    },
+
+    "123": {
+      "websiteId": "secret-map",
+      "displayName": "Secret Map",
+
+      "notes": ""
+    },
+
+    "124": {
+      "websiteId": "precious-incense",
+      "displayName": "Precious Incense",
+
+      "notes": ""
+    },
+
+    "125": {
+      "websiteId": "jigglypuff-charm",
+      "displayName": "Jigglypuff Charm",
+
+      "notes": ""
+    }
+  }
+}

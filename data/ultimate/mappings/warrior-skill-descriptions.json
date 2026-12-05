@@ -240,14 +240,6 @@
   },
 
   {
-    "skillIndex": 51,
-    "skillName": "Cupid",
-
-    "shortDescription": "Self: bypass accuracy check; boost Attack for every female Warrior in battle; +1 Attack this turn.",
-    "longDescription": "This Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation. Raise this Pokemon's Attack stat per female Warrior in battle (30% of the stat prior to skill activation per female warrior), then raise the Attack stat by one stage. These effects last for this turn."
-  },
-
-  {
     "skillIndex": 52,
     "skillName": "Love & Honor",
 

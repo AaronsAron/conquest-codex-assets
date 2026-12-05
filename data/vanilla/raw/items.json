@@ -1,0 +1,3565 @@
+[
+  {
+    "itemIndex": 0,
+    "name": "Potion",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 10,
+      "effectName": "Increase Max Hp",
+      "duration": 0,
+      "amount": 20
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 1,
+    "name": "Super Potion",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 10,
+      "effectName": "Increase Max Hp",
+      "duration": 0,
+      "amount": 50
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 0, "itemName": "Potion", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 2, "itemName": "Hyper Potion" }
+    }
+  },
+
+  {
+    "itemIndex": 2,
+    "name": "Hyper Potion",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 10,
+      "effectName": "Increase Max Hp",
+      "duration": 0,
+      "amount": 200
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 1, "itemName": "Super Potion", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 3, "itemName": "Max Potion" }
+    }
+  },
+
+  {
+    "itemIndex": 3,
+    "name": "Max Potion",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 10,
+      "effectName": "Increase Max Hp",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 2, "itemName": "Hyper Potion", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": 4, "itemName": "Full Restore" }
+    }
+  },
+
+  {
+    "itemIndex": 4,
+    "name": "Full Restore",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 10,
+      "effectName": "Increase Max Hp",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 30,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 5,
+    "name": "Emerald Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 6,
+    "name": "Cerulean Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 7,
+    "name": "Crimson Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 0, "itemName": "Potion", "amount": 1 },
+        { "itemIndex": 14, "itemName": "Burn Heal", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 44, "itemName": "Padded Cloak" }
+    }
+  },
+
+  {
+    "itemIndex": 8,
+    "name": "Indigo Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 0, "itemName": "Potion", "amount": 1 },
+        { "itemIndex": 13, "itemName": "Antidote", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 44, "itemName": "Padded Cloak" }
+    }
+  },
+
+  {
+    "itemIndex": 9,
+    "name": "Ashen Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 10,
+    "name": "Ivory Grace",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 19,
+      "effectName": "Heal Hp On Terrain",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 0, "itemName": "Potion", "amount": 1 },
+        { "itemIndex": 15, "itemName": "Ice Heal", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 44, "itemName": "Padded Cloak" }
+    }
+  },
+
+  {
+    "itemIndex": 11,
+    "name": "Parlyz Heal",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 2,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 12,
+    "name": "Awakening",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 1,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 13,
+    "name": "Antidote",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 1,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 14,
+    "name": "Burn Heal",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 15,
+    "name": "Ice Heal",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 16,
+    "name": "Full Heal",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 11,
+      "effectName": "Cures Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 6,
+      "kingdoms": [
+        { "kingdomIndex": 8, "kingdomName": "Terrera" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 17,
+    "name": "Parlyz Block",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 6,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 11, "itemName": "Parlyz Heal", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 22, "itemName": "Omniblock" }
+    }
+  },
+
+  {
+    "itemIndex": 18,
+    "name": "Sleep Block",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 5,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 12, "itemName": "Awakening", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 22, "itemName": "Omniblock" }
+    }
+  },
+
+  {
+    "itemIndex": 19,
+    "name": "Poison Block",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 5,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 13, "itemName": "Antidote", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 22, "itemName": "Omniblock" }
+    }
+  },
+
+  {
+    "itemIndex": 20,
+    "name": "Burn Block",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 14, "itemName": "Burn Heal", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 22, "itemName": "Omniblock" }
+    }
+  },
+
+  {
+    "itemIndex": 21,
+    "name": "Freeze Block",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 15, "itemName": "Ice Heal", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 22, "itemName": "Omniblock" }
+    }
+  },
+
+  {
+    "itemIndex": 22,
+    "name": "Omniblock",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": [
+        { "kingdomIndex": 8, "kingdomName": "Terrera" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 16, "itemName": "Full Heal", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 54, "itemName": "Lucky Charm" }
+    }
+  },
+
+  {
+    "itemIndex": 23,
+    "name": "Ponigiri",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 13,
+      "effectName": "Increases Pokemon Energy",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 1,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 24,
+    "name": "Red Ponigiri",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 13,
+      "effectName": "Increases Pokemon Energy",
+      "duration": 0,
+      "amount": 2
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 23, "itemName": "Ponigiri", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 25, "itemName": "Blue Ponigiri" }
+    }
+  },
+
+  {
+    "itemIndex": 25,
+    "name": "Blue Ponigiri",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 13,
+      "effectName": "Increases Pokemon Energy",
+      "duration": 0,
+      "amount": 3
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 24, "itemName": "Red Ponigiri", "amount": 1 },
+        { "itemIndex": 79, "itemName": "Healing Herbs", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": 26, "itemName": "Purple Ponigiri" }
+    }
+  },
+
+  {
+    "itemIndex": 26,
+    "name": "Purple Ponigiri",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 13,
+      "effectName": "Increases Pokemon Energy",
+      "duration": 0,
+      "amount": 4
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 27,
+    "name": "Couplink",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 15,
+      "effectName": "Easier To Link With Pokemon",
+      "duration": 3,
+      "amount": 110
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 5,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 84, "itemName": "Charisma Orb", "amount": 1 },
+        { "itemIndex": 87, "itemName": "Mystery Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 28, "itemName": "Excellink" }
+    }
+  },
+
+  {
+    "itemIndex": 28,
+    "name": "Excellink",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 15,
+      "effectName": "Easier To Link With Pokemon",
+      "duration": 4,
+      "amount": 120
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 27, "itemName": "Couplink", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 29, "itemName": "Idyllink" }
+    }
+  },
+
+  {
+    "itemIndex": 29,
+    "name": "Idyllink",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 15,
+      "effectName": "Easier To Link With Pokemon",
+      "duration": 5,
+      "amount": 130
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 15,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 28, "itemName": "Excellink", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 30,
+    "name": "Sniper Lens",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 1 },
+        { "itemIndex": 87, "itemName": "Mystery Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 73, "itemName": "Fog Machine" }
+    }
+  },
+
+  {
+    "itemIndex": 31,
+    "name": "Winged Boots",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 8,
+      "effectName": "Increase Movement Range",
+      "duration": 3,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 },
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 32,
+    "name": "Twice Lucky",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 33,
+    "name": "Double Play",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 34,
+    "name": "Siren Song",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 40, "itemName": "Magic Mirror", "amount": 1 },
+        { "itemIndex": 84, "itemName": "Charisma Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 35,
+    "name": "Sylph Wings",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 3,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 1 },
+        { "itemIndex": 87, "itemName": "Mystery Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 36,
+    "name": "Hachimaki",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 4,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 37,
+    "name": "Noisemaker",
+
+    "category": { "categoryIndex": 0, "categoryName": "Consumable" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 2,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 38,
+    "name": "Dumbbell",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 1,
+      "effectName": "Raise Warrior Power",
+      "duration": 0,
+      "amount": 5
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 8,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 },
+        { "itemIndex": 82, "itemName": "Power Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 39,
+    "name": "Strategy Tome",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 2,
+      "effectName": "Raise Warrior Wisdom",
+      "duration": 0,
+      "amount": 5
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 8,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 },
+        { "itemIndex": 83, "itemName": "Wisdom Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 122, "itemName": "History Tome" }
+    }
+  },
+
+  {
+    "itemIndex": 40,
+    "name": "Magic Mirror",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 3,
+      "effectName": "Raise Warrior Charisma",
+      "duration": 0,
+      "amount": 5
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 8,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 },
+        { "itemIndex": 84, "itemName": "Charisma Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 41,
+    "name": "Staff of Purpose",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 4,
+      "effectName": "Heal Pokemon Each Turn",
+      "duration": 0,
+      "amount": 5
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 42,
+    "name": "Staff of Courage",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 4,
+      "effectName": "Heal Pokemon Each Turn",
+      "duration": 0,
+      "amount": 10
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 41, "itemName": "Staff of Purpose", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 43,
+    "name": "Hero's Mantle",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 20
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 44,
+    "name": "Padded Cloak",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 0,
+      "amount": 20
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 },
+        { "itemIndex": 86, "itemName": "Canvas", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 54, "itemName": "Lucky Charm" }
+    }
+  },
+
+  {
+    "itemIndex": 45,
+    "name": "Cheering Conch",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 46,
+    "name": "Weak Spot Lens",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 82, "itemName": "Power Orb", "amount": 1 },
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 63, "itemName": "Target Charm" }
+    }
+  },
+
+  {
+    "itemIndex": 47,
+    "name": "Power Wristband",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 5,
+      "effectName": "Increase Attack May Break",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 },
+        { "itemIndex": 82, "itemName": "Power Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 48, "itemName": "Power Cuff" }
+    }
+  },
+
+  {
+    "itemIndex": 48,
+    "name": "Power Cuff",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 5,
+      "effectName": "Increase Attack May Break",
+      "duration": 0,
+      "amount": 2
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 47, "itemName": "Power Wristband", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 49, "itemName": "Power Brace" }
+    }
+  },
+
+  {
+    "itemIndex": 49,
+    "name": "Power Brace",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 5,
+      "effectName": "Increase Attack May Break",
+      "duration": 0,
+      "amount": 3
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 48, "itemName": "Power Cuff", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": 65, "itemName": "Ball of Rage" }
+    }
+  },
+
+  {
+    "itemIndex": 50,
+    "name": "Iron Wristband",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 6,
+      "effectName": "Increase Defence May Break",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 3,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 },
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 51, "itemName": "Iron Cuff" }
+    }
+  },
+
+  {
+    "itemIndex": 51,
+    "name": "Iron Cuff",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 6,
+      "effectName": "Increase Defence May Break",
+      "duration": 0,
+      "amount": 2
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 50, "itemName": "Iron Wristband", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 52, "itemName": "Iron Brace" }
+    }
+  },
+
+  {
+    "itemIndex": 52,
+    "name": "Iron Brace",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 6,
+      "effectName": "Increase Defence May Break",
+      "duration": 0,
+      "amount": 3
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 51, "itemName": "Iron Cuff", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": 72, "itemName": "Guardian Charm" }
+    }
+  },
+
+  {
+    "itemIndex": 53,
+    "name": "Generator",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 8,
+      "effectName": "Increase Movement Range",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 17, "itemName": "Parlyz Block", "amount": 1 },
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 54,
+    "name": "Lucky Charm",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 22, "itemName": "Omniblock", "amount": 1 },
+        { "itemIndex": 81, "itemName": "Durability Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 55,
+    "name": "Harmony Flute",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 14,
+      "effectName": "Percentage Multiply Link Gained",
+      "duration": 0,
+      "amount": 110
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 12,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 56,
+    "name": "Harmony Harp",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 14,
+      "effectName": "Percentage Multiply Link Gained",
+      "duration": 1,
+      "amount": 120
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 55, "itemName": "Harmony Flute", "amount": 1 },
+        { "itemIndex": 80, "itemName": "Dashing Droplet", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 57, "itemName": "Harmony Drum" }
+    }
+  },
+
+  {
+    "itemIndex": 57,
+    "name": "Harmony Drum",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 14,
+      "effectName": "Percentage Multiply Link Gained",
+      "duration": 1,
+      "amount": 130
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 61,
+    "name": "Metal Mirror",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 82, "itemName": "Power Orb", "amount": 1 },
+        { "itemIndex": 87, "itemName": "Mystery Orb", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 62,
+    "name": "Magic Balloon",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 1
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 9, "kingdomName": "Avia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 1 }
+      ],
+      "unknownItem": { "itemIndex": 31, "itemName": "Winged Boots" }
+    }
+  },
+
+  {
+    "itemIndex": 63,
+    "name": "Target Charm",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 46, "itemName": "Weak Spot Lens", "amount": 1 },
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 64,
+    "name": "Traveler's Charm",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 24,
+      "kingdoms": [
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 83, "itemName": "Wisdom Orb", "amount": 1 },
+        { "itemIndex": 85, "itemName": "Agility Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 65,
+    "name": "Ball of Rage",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 87, "itemName": "Mystery Orb", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": 72, "itemName": "Guardian Charm" }
+    }
+  },
+
+  {
+    "itemIndex": 66,
+    "name": "War Fan",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 12, "kingdomName": "Cragspur" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 82, "itemName": "Power Orb", "amount": 1 },
+        { "itemIndex": 83, "itemName": "Wisdom Orb", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 67,
+    "name": "Chili Powder",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 1, "kingdomName": "Ignis" },
+        { "kingdomIndex": 6, "kingdomName": "Pugilis" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 20, "itemName": "Burn Block", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 68,
+    "name": "Sleeptight Salts",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 0, "kingdomName": "Aurora" },
+        { "kingdomIndex": 7, "kingdomName": "Viperia" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 11, "kingdomName": "Chrysalia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 18, "itemName": "Sleep Block", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 69,
+    "name": "Discharger",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 3, "kingdomName": "Violight" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 17, "itemName": "Parlyz Block", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 70,
+    "name": "Dry Ice",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 2, "kingdomName": "Fontaine" },
+        { "kingdomIndex": 5, "kingdomName": "Nixtorm" },
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 9, "kingdomName": "Avia" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 21, "itemName": "Freeze Block", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 71,
+    "name": "Cursed Flute",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 25,
+      "kingdoms": [
+        { "kingdomIndex": 8, "kingdomName": "Terrera" },
+        { "kingdomIndex": 14, "kingdomName": "Dragnor" },
+        { "kingdomIndex": 15, "kingdomName": "Yaksha" }
+      ]
+    },
+
+    "crafting": {
+      "ingredients": [
+        { "itemIndex": 22, "itemName": "Omniblock", "amount": 1 },
+        { "itemIndex": 88, "itemName": "Explosives", "amount": 2 }
+      ],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 72,
+    "name": "Guardian Charm",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 73,
+    "name": "Fog Machine",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 74,
+    "name": "Lucky Coin",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 120
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 75,
+    "name": "Large Sack",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 76,
+    "name": "Warrior Crystal",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 0,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 77,
+    "name": "Conqueror Crystal",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 0,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 78,
+    "name": "Unifier Crystal",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 0,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 79,
+    "name": "Healing Herbs",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 5,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 80,
+    "name": "Dashing Droplet",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 5,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 81,
+    "name": "Durability Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 82,
+    "name": "Power Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 83,
+    "name": "Wisdom Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 84,
+    "name": "Charisma Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 85,
+    "name": "Agility Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 86,
+    "name": "Canvas",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 87,
+    "name": "Mystery Orb",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 88,
+    "name": "Explosives",
+
+    "category": { "categoryIndex": 2, "categoryName": "Raw Material" },
+
+    "effect": {
+      "effectIndex": 0,
+      "effectName": "No Effect",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 89,
+    "name": "Fireworks",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 90,
+    "name": "Cold Medicine",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 91,
+    "name": "Hayfever Pills",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 92,
+    "name": "Junk",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 0,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 93,
+    "name": "Protector",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 94,
+    "name": "Metal Coat",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 95,
+    "name": "Reaper Cloth",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 96,
+    "name": "Razor Claw",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 97,
+    "name": "Fire Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 98,
+    "name": "Water Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 99,
+    "name": "Thunderstone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 100,
+    "name": "Leaf Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 101,
+    "name": "Moon Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 102,
+    "name": "Sun Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 103,
+    "name": "Dusk Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 104,
+    "name": "Shiny Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 105,
+    "name": "Dawn Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 106,
+    "name": "Fragment",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 4,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 107,
+    "name": "Pretty Cord",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 0, "methodName": "Building Level 0" },
+      "shopPriceMultiplier": 4,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 108,
+    "name": "Scented Orb",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 109,
+    "name": "Soft Clay",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 1, "methodName": "Building Level 1" },
+      "shopPriceMultiplier": 7,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 110,
+    "name": "Shiny Bell",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 111,
+    "name": "Sparkling Shell",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 2, "methodName": "Building Level 2" },
+      "shopPriceMultiplier": 10,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 112,
+    "name": "Small Gem",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 14,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 113,
+    "name": "Rare Stone",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 3, "methodName": "Building Level 3" },
+      "shopPriceMultiplier": 14,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 114,
+    "name": "Crystal Ball",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 115,
+    "name": "Rainbow Glass",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 20,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 116,
+    "name": "Gold Ornament",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 117,
+    "name": "Silver Ornament",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 118,
+    "name": "Rare Antique",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 119,
+    "name": "Ornate Gauntlet",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 120,
+    "name": "Ornate Armor",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 121,
+    "name": "Ornate Helmet",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 122,
+    "name": "History Tome",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 123,
+    "name": "Secret Map",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 50,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 124,
+    "name": "Precious Incense",
+
+    "category": { "categoryIndex": 3, "categoryName": "Miscellaneous" },
+
+    "effect": {
+      "effectIndex": 16,
+      "effectName": "Placeholder",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 100,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  },
+
+  {
+    "itemIndex": 125,
+    "name": "Jigglypuff Charm",
+
+    "category": { "categoryIndex": 1, "categoryName": "Equipment" },
+
+    "effect": {
+      "effectIndex": 18,
+      "effectName": "Prevent Status Condition",
+      "duration": 0,
+      "amount": 0
+    },
+
+    "purchase": {
+      "method": { "methodIndex": 4, "methodName": "Wandering Merchant" },
+      "shopPriceMultiplier": 0,
+      "kingdoms": []
+    },
+
+    "crafting": {
+      "ingredients": [],
+      "unknownItem": { "itemIndex": null, "itemName": null }
+    }
+  }
+]
