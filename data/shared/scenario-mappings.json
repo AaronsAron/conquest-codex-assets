@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+
+  "_documentation": {
+    "description": "Shared default scenario website identities. Game-specific mappings override matching scenario indexes.",
+    "mappingKey": "The key under mappings is the game-local scenarioIndex.",
+    "fields": {
+      "websiteId": "Stable website route identifier.",
+      "displayName": "Player-facing scenario name.",
+      "notes": "Optional notes about the mapping."
+    },
+    "maintenance": "Keep game-local indexes authoritative. Game-specific entries override shared entries at the same index; unmatched shared entries remain available, subject to the selected game having that scenario."
+  },
+
+  "mappings": {
+    "0": {
+      "websiteId": "the-legend-of-ransei",
+      "displayName": "The Legend of Ransei",
+
+      "notes": ""
+    },
+
+    "1": {
+      "websiteId": "ninja",
+      "displayName": "Ninja",
+
+      "notes": ""
+    },
+
+    "2": {
+      "websiteId": "unite-ransei",
+      "displayName": "Unite Ransei",
+
+      "notes": ""
+    },
+
+    "3": {
+      "websiteId": "collect-100-pokemon",
+      "displayName": "Collect 100 Pokémon",
+
+      "notes": ""
+    },
+
+    "4": {
+      "websiteId": "junior-warlord",
+      "displayName": "Junior Warlord",
+
+      "notes": ""
+    },
+
+    "5": {
+      "websiteId": "shingen-vs-kenshin",
+      "displayName": "Shingen vs. Kenshin",
+
+      "notes": ""
+    },
+
+    "6": {
+      "websiteId": "not-worth-fighting-over",
+      "displayName": "Not Worth Fighting Over",
+
+      "notes": ""
+    },
+
+    "7": {
+      "websiteId": "ranseis-greatest-beauty",
+      "displayName": "Ransei's Greatest Beauty",
+
+      "notes": ""
+    },
+
+    "8": {
+      "websiteId": "defeat-nobunaga",
+      "displayName": "Defeat Nobunaga",
+
+      "notes": ""
+    },
+
+    "9": {
+      "websiteId": "recruit-40-warriors",
+      "displayName": "Recruit 40 Warriors",
+
+      "notes": ""
+    },
+
+    "10": {
+      "websiteId": "two-heroes",
+      "displayName": "Two Heroes",
+
+      "notes": ""
+    }
+  }
+}
