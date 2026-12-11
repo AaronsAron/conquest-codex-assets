@@ -60,7 +60,7 @@
     "skillName": "Soft Light",
 
     "shortDescription": "All allies: restores 50 HP, cures status conditions, restore 12.5% HP start of next turn.",
-    "longDescription": "All allied Pokemon Immediately restore 100 HP, are cured of all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep), and restore 12.5% of max HP at the start of the user's next turn."
+    "longDescription": "All allied Pokemon Immediately restore 100 HP, are cured of all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion), and restore 12.5% of max HP at the start of the user's next turn."
   },
 
   {
@@ -364,7 +364,7 @@
     "skillName": "Salve",
 
     "shortDescription": "Self and adjacent allies: cures status conditions.",
-    "longDescription": "This turn, cures all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep) of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
+    "longDescription": "This turn, cures all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, sleep, or confusion) of this Pokemon and allies adjacent to this Pokemon when the skill was activated."
   },
 
   {

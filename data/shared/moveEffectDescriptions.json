@@ -34,8 +34,8 @@
     "shortDescription": "Double damage if target statused.",
     "guaranteedShortDescription": "Double damage if target statused.",
 
-    "longDescription": "This move inflicts double the damage against targets with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, or sleep).",
-    "guaranteedLongDescription": "This move inflicts double the damage against targets with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, or sleep)."
+    "longDescription": "This move inflicts double the damage against targets with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, sleep, or confusion).",
+    "guaranteedLongDescription": "This move inflicts double the damage against targets with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, sleep, or confusion)."
   },
 
   {

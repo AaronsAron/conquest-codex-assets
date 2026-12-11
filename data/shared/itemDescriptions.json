@@ -108,7 +108,7 @@
     "itemName": "Antidote",
 
     "shortDescription": "Single-use: Cures this Pokemon of poison.",
-    "longDescription": "For a single use, immediately cure this Pokemon of poison."
+    "longDescription": "For a single use, immediately cure this Pokemon of poison or badly poison."
   },
 
   {

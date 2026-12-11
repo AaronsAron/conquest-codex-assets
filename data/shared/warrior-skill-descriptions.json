@@ -148,7 +148,7 @@
     "skillName": "Salve",
 
     "shortDescription": "Self and adjacent allies: cures status conditions.",
-    "longDescription": "Immediately cures this Pokemon and adjacent allies of non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep)."
+    "longDescription": "Immediately cures this Pokemon and adjacent allies of non-volatile status conditions (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion)."
   },
 
   {
@@ -156,7 +156,7 @@
     "skillName": "Detox",
 
     "shortDescription": "All allies: cures poison and paralysis.",
-    "longDescription": "Immediately cures all allies of poison and paralysis."
+    "longDescription": "Immediately cures all allies of poison, badly poison, and paralysis."
   },
 
   {
@@ -220,7 +220,7 @@
     "skillName": "Soft Light",
 
     "shortDescription": "All allies: restores 100 HP and cures status conditions.",
-    "longDescription": "All allied Pokemon Immediately restore 100 HP and are cured of all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, or sleep)."
+    "longDescription": "All allied Pokemon Immediately restore 100 HP and are cured of all non-volatile status conditions (burn, freeze, paralysis, poison, badly poison, sleep, or confusion)."
   },
 
   {

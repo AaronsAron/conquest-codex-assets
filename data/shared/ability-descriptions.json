@@ -406,7 +406,7 @@
     "usesValue": true,
 
     "shortDescription": "While inflicted with non-volatile status condition, +{value:increase-user-attack} Attack.",
-    "longDescription": "While the Pokemon is inflicted with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, or sleep), it's Attack stage is increased by {value:increase-user-attack}."
+    "longDescription": "While the Pokemon is inflicted with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion), it's Attack stage is increased by {value:increase-user-attack}."
   },
 
   {
@@ -416,7 +416,7 @@
     "usesValue": true,
 
     "shortDescription": "While inflicted with non-volatile status condition, +{value:increase-user-attack} Attack and +{value:increase-user-defence} Defense.",
-    "longDescription": "While the Pokemon is inflicted with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, or sleep), it's Attack stage is increased by {value:increase-user-attack} and its Defense stage is increased by {value:increase-user-defence}."
+    "longDescription": "While the Pokemon is inflicted with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion), it's Attack stage is increased by {value:increase-user-attack} and its Defense stage is increased by {value:increase-user-defence}."
   },
 
   {
@@ -546,7 +546,7 @@
     "usesValue": false,
 
     "shortDescription": "33.33% chance to cure its non-volatile status condition at the start of its turn.",
-    "longDescription": "At the start of this Pokemon's turn, it has a 33.33% chance to cure itself of a non-volatile status condition (burn, freeze, paralysis, poison, badly poison, or sleep)."
+    "longDescription": "At the start of this Pokemon's turn, it has a 33.33% chance to cure itself of a non-volatile status condition (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion)."
   },
 
   {
