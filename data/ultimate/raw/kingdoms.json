@@ -52,7 +52,7 @@
 
     "battleConfig": { "battleConfigIndex": 1, "battleConfigName": "Ignis" },
 
-    "swarmPokemon": { "pokemonIndex": 137, "pokemonName": "Turtonator" }
+    "swarmPokemon": { "pokemonIndex": 3, "pokemonName": "Flareon" }
   },
 
   {
@@ -80,7 +80,7 @@
 
     "battleConfig": { "battleConfigIndex": 2, "battleConfigName": "Fontaine" },
 
-    "swarmPokemon": { "pokemonIndex": 139, "pokemonName": "Kommo-o" }
+    "swarmPokemon": { "pokemonIndex": 1, "pokemonName": "Vaporeon" }
   },
 
   {
@@ -108,7 +108,7 @@
 
     "battleConfig": { "battleConfigIndex": 3, "battleConfigName": "Violight" },
 
-    "swarmPokemon": { "pokemonIndex": 179, "pokemonName": "Virizion" }
+    "swarmPokemon": { "pokemonIndex": 2, "pokemonName": "Jolteon" }
   },
 
   {
@@ -136,7 +136,7 @@
 
     "battleConfig": { "battleConfigIndex": 4, "battleConfigName": "Greenleaf" },
 
-    "swarmPokemon": { "pokemonIndex": 135, "pokemonName": "Bewear" }
+    "swarmPokemon": { "pokemonIndex": 6, "pokemonName": "Leafeon" }
   },
 
   {
@@ -164,7 +164,7 @@
 
     "battleConfig": { "battleConfigIndex": 5, "battleConfigName": "Nixtorm" },
 
-    "swarmPokemon": { "pokemonIndex": 180, "pokemonName": "Tornadus" }
+    "swarmPokemon": { "pokemonIndex": 7, "pokemonName": "Glaceon" }
   },
 
   {
@@ -192,7 +192,7 @@
 
     "battleConfig": { "battleConfigIndex": 6, "battleConfigName": "Pugilis" },
 
-    "swarmPokemon": { "pokemonIndex": 87, "pokemonName": "Spiritomb" }
+    "swarmPokemon": { "pokemonIndex": 135, "pokemonName": "Bewear" }
   },
 
   {
@@ -220,7 +220,7 @@
 
     "battleConfig": { "battleConfigIndex": 7, "battleConfigName": "Viperia" },
 
-    "swarmPokemon": { "pokemonIndex": 87, "pokemonName": "Spiritomb" }
+    "swarmPokemon": { "pokemonIndex": 190, "pokemonName": "Naganadel" }
   },
 
   {
@@ -248,7 +248,7 @@
 
     "battleConfig": { "battleConfigIndex": 8, "battleConfigName": "Terrera" },
 
-    "swarmPokemon": { "pokemonIndex": 84, "pokemonName": "Gastrodon" }
+    "swarmPokemon": { "pokemonIndex": 193, "pokemonName": "Great Tusk" }
   },
 
   {
@@ -276,7 +276,7 @@
 
     "battleConfig": { "battleConfigIndex": 9, "battleConfigName": "Avia" },
 
-    "swarmPokemon": { "pokemonIndex": 166, "pokemonName": "Zapdos" }
+    "swarmPokemon": { "pokemonIndex": 173, "pokemonName": "Shaymin" }
   },
 
   {
@@ -304,7 +304,7 @@
 
     "battleConfig": { "battleConfigIndex": 10, "battleConfigName": "Illusio" },
 
-    "swarmPokemon": { "pokemonIndex": 81, "pokemonName": "Kricketune" }
+    "swarmPokemon": { "pokemonIndex": 4, "pokemonName": "Espeon" }
   },
 
   {
@@ -360,7 +360,7 @@
 
     "battleConfig": { "battleConfigIndex": 12, "battleConfigName": "Cragspur" },
 
-    "swarmPokemon": { "pokemonIndex": 170, "pokemonName": "Deoxys" }
+    "swarmPokemon": { "pokemonIndex": 35, "pokemonName": "Aerodactyl" }
   },
 
   {
@@ -388,7 +388,7 @@
 
     "battleConfig": { "battleConfigIndex": 13, "battleConfigName": "Spectra" },
 
-    "swarmPokemon": { "pokemonIndex": 166, "pokemonName": "Zapdos" }
+    "swarmPokemon": { "pokemonIndex": 93, "pokemonName": "Rotom" }
   },
 
   {
@@ -416,7 +416,7 @@
 
     "battleConfig": { "battleConfigIndex": 14, "battleConfigName": "Dragnor" },
 
-    "swarmPokemon": { "pokemonIndex": 84, "pokemonName": "Gastrodon" }
+    "swarmPokemon": { "pokemonIndex": 128, "pokemonName": "Noivern" }
   },
 
   {
@@ -444,7 +444,7 @@
 
     "battleConfig": { "battleConfigIndex": 15, "battleConfigName": "Yakasha" },
 
-    "swarmPokemon": { "pokemonIndex": 180, "pokemonName": "Tornadus" }
+    "swarmPokemon": { "pokemonIndex": 120, "pokemonName": "Malamar" }
   },
 
   {
@@ -472,6 +472,6 @@
 
     "battleConfig": { "battleConfigIndex": 16, "battleConfigName": "Valora" },
 
-    "swarmPokemon": { "pokemonIndex": 81, "pokemonName": "Kricketune" }
+    "swarmPokemon": { "pokemonIndex": 184, "pokemonName": "Genesect" }
   }
 ]
