@@ -384,7 +384,7 @@
       "displayName": "Shinx-Ransei",
 
       "pokemonId": "shinx",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
@@ -395,7 +395,7 @@
       "displayName": "Luxio-Ransei",
 
       "pokemonId": "luxio",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
@@ -406,7 +406,7 @@
       "displayName": "Luxray-Ransei",
 
       "pokemonId": "luxray",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
@@ -703,7 +703,7 @@
       "displayName": "Gothita-Ransei",
 
       "pokemonId": "gothita",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
@@ -714,7 +714,7 @@
       "displayName": "Gothorita-Ransei",
 
       "pokemonId": "gothorita",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
@@ -725,7 +725,7 @@
       "displayName": "Gothitelle-Ransei",
 
       "pokemonId": "gothitelle",
-      "variantId": "reconquered",
+      "variantId": "default",
       "alternateSprites": {},
 
       "notes": ""
