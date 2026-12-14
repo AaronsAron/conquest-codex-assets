@@ -1,0 +1,11 @@
+[
+  {
+    "abilityIndex": 80,
+    "abilityName": "Deadeye",
+
+    "usesValue": true,
+
+    "shortDescription": "Start of its turn: +{value:increase-user-accuracy} Accuracy to allies within two tiles until they act.",
+    "longDescription": "At the start of this Pokemon's turn, any allied Pokemon within two tiles has its Accuracy stage increased by {value:increase-user-accuracy} until it acts this turn or its turn ends."
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "pokemonId": "zebstrika",
+  "variantId": "reconquered",
+  "displayName": "Zebstrika-Reconquered",
+  "tags": ["reconquered", "fully-evolved"],
+
+  "nationalDexNumber": 523,
+  "types": ["electric", "fire"],
+  "baseStats": {
+    "hp": 75,
+    "atk": 100,
+    "def": 63,
+    "spa": 80,
+    "spd": 63,
+    "spe": 116
+  },
+  "stats": {
+    "hp": 260,
+    "attack": 165,
+    "defense": 131,
+    "speed": 237,
+    "bst": 793
+  },
+
+  "inheritsFrom": null,
+
+  "animationFlags": {"asymmetric": false, "longAttack": false},
+
+  "idleMotion": "grounded",
+
+  "portraitEmotions": [],
+
+  "credits": {
+    "animation": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "icons": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "portraits": {
+      "profile": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "intro": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "animation": "2026-04-01",
+    "icons": "2026-04-01",
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

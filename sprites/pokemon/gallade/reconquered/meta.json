@@ -1,0 +1,79 @@
+{
+  "pokemonId": "gallade",
+  "variantId": "reconquered",
+  "displayName": "Gallade-Reconquered",
+  "tags": ["reconquered", "fully-evolved"],
+
+  "nationalDexNumber": 475,
+  "types": ["psychic", "steel"],
+  "baseStats": {
+    "hp": 68,
+    "atk": 125,
+    "def": 65,
+    "spa": 65,
+    "spd": 115,
+    "spe": 80
+  },
+  "stats": {
+    "hp": 236,
+    "attack": 255,
+    "defense": 205,
+    "speed": 155,
+    "bst": 851
+  },
+
+  "inheritsFrom": null,
+
+  "animationFlags": {"asymmetric": false, "longAttack": false},
+
+  "idleMotion": "grounded",
+
+  "portraitEmotions": ["default", "fierce"],
+
+  "credits": {
+    "animation": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "icons": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "portraits": {
+      "profile": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "intro": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ]
+    },
+    "emotions": {
+      "default": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "fierce": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "animation": "2026-04-01",
+    "icons": "2026-04-01",
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    },
+    "emotions": {
+      "default": "2026-04-01",
+      "fierce": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

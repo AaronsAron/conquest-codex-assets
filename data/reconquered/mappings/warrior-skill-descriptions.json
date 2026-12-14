@@ -1,0 +1,81 @@
+[
+  {
+    "skillIndex": 2,
+    "skillName": "Top Speed",
+
+    "shortDescription": "Self: +2 Range for two turns.",
+    "longDescription": "This Pokemon's Range is raised by two until the end of its second turn after activation."
+  },
+
+  {
+    "skillIndex": 4,
+    "skillName": "Bustle",
+
+    "shortDescription": "Self and adjacent allies: +1 Range for two turns.",
+    "longDescription": "Raises the Range by one of this Pokemon and allies adjacent to this Pokemon when the skill was activated. This lasts until the end of its second turn after activation."
+  },
+
+  {
+    "skillIndex": 28,
+    "skillName": "Grand Dream",
+
+    "shortDescription": "Self: +1 Energy and +1 Attack for three turns.",
+    "longDescription": "This Pokemon's Energy is raised by one and Attack stat is raised by one stage until the end of its third turn after activation."
+  },
+
+  {
+    "skillIndex": 29,
+    "skillName": "Great Uniter",
+
+    "shortDescription": "Self: +1 Energy, +2 Attack, defeated enemies drop two treasure boxes for three turns.",
+    "longDescription": "This Pokemon's Energy is raised by one and its Attack stat is raised by two stages. When this Pokemon defeats an enemy Pokemon, it drops drop two treasure boxes instead of the usual one. These effects last until the end of its third turn after activation."
+  },
+
+  {
+    "skillIndex": 30,
+    "skillName": "Rebellion",
+
+    "shortDescription": "Self and adjacent allies: +1 Speed and boosted crit-rate this turn.",
+    "longDescription": "This turn, the Speed stat is raised by one stage and the Critical Hit rate is raised by four stages for this Pokemon and adjacent allies when the skill was activated."
+  },
+
+  {
+    "skillIndex": 35,
+    "skillName": "Nene Ninpo",
+
+    "shortDescription": "Self: dodges all attacks and +50% move secondary effect chance for one turn.",
+    "longDescription": "This Pokemon dodges all attacks from allies and enemies until the start of its next turn. This Pokemon's moves have a 50% increased chance of it's secondary effects triggering until the end of its turn."
+  },
+
+  {
+    "skillIndex": 39,
+    "skillName": "Grace",
+
+    "shortDescription": "Self: fully restore HP and 30% chance to flinch targets for two turns.",
+    "longDescription": "Immediately restores this Pokemon to full HP. This Pokemon's moves have a 30% chance to make the target flinch. This lasts until the end of its second turn after activation."
+  },
+
+  {
+    "skillIndex": 40,
+    "skillName": "Father Figure",
+
+    "shortDescription": "All allies: +1 Energy, +2 Defense, and blocks critical hits for three turns.",
+    "longDescription": "All allied Pokemon's Energy is raised by one, Defense stat is raised by two stages, and blocks enemies from landing critical hits on allied Pokemon. These effects last until the end of its third turn after activation."
+  },
+
+  {
+    "skillIndex": 45,
+    "skillName": "Extinguish",
+
+    "shortDescription": "Self and adjacent allies: cures status conditions and 50% chance to flinch targets this turn.",
+    "longDescription": "Immediately cures this Pokemon and adjacent allies of non-volatile status conditions (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion). This turn, this Pokemon's moves have a 50% chance to flinch the target."
+  },
+
+  {
+    "skillIndex": 62,
+    "skillName": "Sacrifice",
+
+    "shortDescription": "Self: +2 Attack and +2 Range for two turns; HP reduced to 1.",
+    "longDescription": "This Pokemon's Attack stat is raised by two stages and this Pokemon's Range is raised by two until the end of its second turn after activation. This Pokemon's HP is reduced to one."
+  }
+]

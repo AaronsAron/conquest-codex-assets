@@ -1,0 +1,84 @@
+{
+  "pokemonId": "rhyperior",
+  "variantId": "reconquered",
+  "displayName": "Rhyperior-Reconquered",
+  "tags": ["reconquered", "fully-evolved"],
+
+  "nationalDexNumber": 464,
+  "types": ["ground", "fire"],
+  "baseStats": {
+    "hp": 115,
+    "atk": 140,
+    "def": 130,
+    "spa": 55,
+    "spd": 55,
+    "spe": 40
+  },
+  "stats": {
+    "hp": 330,
+    "attack": 295,
+    "defense": 175,
+    "speed": 100,
+    "bst": 900
+  },
+
+  "inheritsFrom": null,
+
+  "animationFlags": {"asymmetric": false, "longAttack": false},
+
+  "idleMotion": "grounded",
+
+  "portraitEmotions": ["default", "joyful", "fierce"],
+
+  "credits": {
+    "animation": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "icons": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+    ],
+    "portraits": {
+      "profile": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "intro": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ]
+    },
+    "emotions": {
+      "default": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "joyful": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ],
+      "fierce": [
+      { "name": "Koei Tecmo", "role": "draw" },
+      { "name": "WhatAUsernameIHave", "role": "recolor" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "animation": "2026-04-01",
+    "icons": "2026-04-01",
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    },
+    "emotions": {
+      "default": "2026-04-01",
+      "joyful": "2026-04-01",
+      "fierce": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

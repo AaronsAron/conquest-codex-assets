@@ -6,6 +6,7 @@
       "id": "vanilla",
       "name": "Vanilla",
       "fullName": "Pokémon Conquest",
+      "version": "",
       "dataPath": "data/vanilla",
       "assetNamespace": "vanilla",
       "isDefault": true,
@@ -16,8 +17,20 @@
       "id": "ultimate",
       "name": "Ultimate",
       "fullName": "Pokémon Conquest: Ultimate",
+      "version": "4.0.5",
       "dataPath": "data/ultimate",
       "assetNamespace": "ultimate",
+      "isDefault": false,
+      "isAvailable": true
+    },
+
+    {
+      "id": "reconquered",
+      "name": "Reconquered",
+      "fullName": "Pokémon Conquest: Reconquered",
+      "version": "3.2",
+      "dataPath": "data/reconquered",
+      "assetNamespace": "reconquered",
       "isDefault": false,
       "isAvailable": true
     }
