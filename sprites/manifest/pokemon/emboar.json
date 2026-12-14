@@ -36,6 +36,40 @@
             "alternates": {}
           },
   
+      "reconquered": {
+            "displayName": "Emboar-Reconquered",
+            "types": ["fire", "ground"],
+            "tags": ["reconquered", "fully-evolved", "starter"],
+            "stats": {
+                    "hp": 330,
+                    "attack": 251,
+                    "defense": 135,
+                    "speed": 135,
+                    "bst": 851
+                  },
+            "animationFlags": {"asymmetric": true, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": [],
+            "paths": {
+                    "meta": "pokemon/emboar/reconquered/meta.json",
+                    "battle": {
+                              "animation": "pokemon/emboar/reconquered/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/emboar/reconquered/icons/full-left.png",
+                              "fullRight": "pokemon/emboar/reconquered/icons/full-right.png",
+                              "croppedLeft": "pokemon/emboar/reconquered/icons/cropped-left.png",
+                              "croppedRight": "pokemon/emboar/reconquered/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/emboar/reconquered/portraits/profile.png",
+                              "intro": "pokemon/emboar/reconquered/portraits/intro.png",
+                              "emotions": {}
+                            }
+                  },
+            "alternates": {}
+          },
+  
       "shiny": {
             "displayName": "Emboar-Shiny",
             "types": ["fire", "fighting"],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:48:27-05:00",
+  "generatedAt": "2026-12-13T21:59:58-05:00",
   "assetBase": "https://raw.githubusercontent.com/AaronsAron/conquest-codex-assets/main/sprites/",
   "rows": [
       {
@@ -9343,6 +9343,46 @@
   
       {
             "pokemonId": "glalie",
+            "variantId": "reconquered",
+            "displayName": "Glalie-Reconquered",
+            "nationalDexNumber": 362,
+            "types": ["ice", "rock"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/glalie/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 270,
+                    "attack": 165,
+                    "defense": 205,
+                    "speed": 125,
+                    "bst": 765
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/glalie.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "glalie",
             "variantId": "shiny",
             "displayName": "Glalie-Shiny",
             "nationalDexNumber": 362,
@@ -11848,6 +11888,47 @@
   
       {
             "pokemonId": "bastiodon",
+            "variantId": "reconquered",
+            "displayName": "Bastiodon-Reconquered",
+            "nationalDexNumber": 411,
+            "types": ["rock", "flying"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/bastiodon/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 230,
+                    "attack": 281,
+                    "defense": 225,
+                    "speed": 65,
+                    "bst": 801
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/bastiodon.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "bastiodon",
             "variantId": "shiny",
             "displayName": "Bastiodon-Shiny",
             "nationalDexNumber": 411,
@@ -13538,6 +13619,47 @@
   
       {
             "pokemonId": "rhyperior",
+            "variantId": "reconquered",
+            "displayName": "Rhyperior-Reconquered",
+            "nationalDexNumber": 464,
+            "types": ["ground", "fire"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/rhyperior/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": false,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 330,
+                    "attack": 295,
+                    "defense": 175,
+                    "speed": 100,
+                    "bst": 900
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/rhyperior.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "rhyperior",
             "variantId": "shiny",
             "displayName": "Rhyperior-Shiny",
             "nationalDexNumber": 464,
@@ -13940,6 +14062,47 @@
                     "artistsEmotions": ["Koei Tecmo"]
                   },
             "detail": "manifest/pokemon/gallade.json#default"
+          },
+  
+      {
+            "pokemonId": "gallade",
+            "variantId": "reconquered",
+            "displayName": "Gallade-Reconquered",
+            "nationalDexNumber": 475,
+            "types": ["psychic", "steel"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/gallade/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 236,
+                    "attack": 255,
+                    "defense": 205,
+                    "speed": 155,
+                    "bst": 851
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/gallade.json#reconquered"
           },
   
       {
@@ -14791,6 +14954,46 @@
   
       {
             "pokemonId": "snivy",
+            "variantId": "reconquered",
+            "displayName": "Snivy-Reconquered",
+            "nationalDexNumber": 495,
+            "types": ["grass", "dragon"],
+            "tags": ["reconquered", "unevolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/snivy/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 200,
+                    "attack": 95,
+                    "defense": 115,
+                    "speed": 131,
+                    "bst": 541
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/snivy.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "snivy",
             "variantId": "shiny",
             "displayName": "Snivy-Shiny",
             "nationalDexNumber": 495,
@@ -14868,6 +15071,47 @@
                     "artistsEmotions": ["Koei Tecmo"]
                   },
             "detail": "manifest/pokemon/servine.json#default"
+          },
+  
+      {
+            "pokemonId": "servine",
+            "variantId": "reconquered",
+            "displayName": "Servine-Reconquered",
+            "nationalDexNumber": 496,
+            "types": ["grass", "dragon"],
+            "tags": ["reconquered", "not-fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/servine/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 230,
+                    "attack": 125,
+                    "defense": 155,
+                    "speed": 171,
+                    "bst": 681
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/servine.json#reconquered"
           },
   
       {
@@ -14954,6 +15198,47 @@
   
       {
             "pokemonId": "serperior",
+            "variantId": "reconquered",
+            "displayName": "Serperior-Reconquered",
+            "nationalDexNumber": 497,
+            "types": ["grass", "dragon"],
+            "tags": ["reconquered", "fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/serperior/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 260,
+                    "attack": 155,
+                    "defense": 195,
+                    "speed": 231,
+                    "bst": 841
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/serperior.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "serperior",
             "variantId": "shiny",
             "displayName": "Serperior-Shiny",
             "nationalDexNumber": 497,
@@ -15031,6 +15316,46 @@
                     "artistsEmotions": []
                   },
             "detail": "manifest/pokemon/tepig.json#default"
+          },
+  
+      {
+            "pokemonId": "tepig",
+            "variantId": "reconquered",
+            "displayName": "Tepig-Reconquered",
+            "nationalDexNumber": 498,
+            "types": ["fire", "ground"],
+            "tags": ["reconquered", "unevolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/tepig/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 240,
+                    "attack": 131,
+                    "defense": 95,
+                    "speed": 95,
+                    "bst": 561
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/tepig.json#reconquered"
           },
   
       {
@@ -15115,6 +15440,46 @@
   
       {
             "pokemonId": "pignite",
+            "variantId": "reconquered",
+            "displayName": "Pignite-Reconquered",
+            "nationalDexNumber": 499,
+            "types": ["fire", "ground"],
+            "tags": ["reconquered", "not-fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/pignite/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 290,
+                    "attack": 191,
+                    "defense": 115,
+                    "speed": 115,
+                    "bst": 711
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/pignite.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "pignite",
             "variantId": "shiny",
             "displayName": "Pignite-Shiny",
             "nationalDexNumber": 499,
@@ -15191,6 +15556,46 @@
                     "artistsEmotions": []
                   },
             "detail": "manifest/pokemon/emboar.json#default"
+          },
+  
+      {
+            "pokemonId": "emboar",
+            "variantId": "reconquered",
+            "displayName": "Emboar-Reconquered",
+            "nationalDexNumber": 500,
+            "types": ["fire", "ground"],
+            "tags": ["reconquered", "fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/emboar/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 330,
+                    "attack": 251,
+                    "defense": 135,
+                    "speed": 135,
+                    "bst": 851
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/emboar.json#reconquered"
           },
   
       {
@@ -15275,6 +15680,46 @@
   
       {
             "pokemonId": "oshawott",
+            "variantId": "reconquered",
+            "displayName": "Oshawott-Reconquered",
+            "nationalDexNumber": 501,
+            "types": ["water", "steel"],
+            "tags": ["reconquered", "unevolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/oshawott/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 220,
+                    "attack": 131,
+                    "defense": 95,
+                    "speed": 95,
+                    "bst": 541
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/oshawott.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "oshawott",
             "variantId": "shiny",
             "displayName": "Oshawott-Shiny",
             "nationalDexNumber": 501,
@@ -15352,6 +15797,47 @@
                     "artistsEmotions": ["Koei Tecmo"]
                   },
             "detail": "manifest/pokemon/dewott.json#default"
+          },
+  
+      {
+            "pokemonId": "dewott",
+            "variantId": "reconquered",
+            "displayName": "Dewott-Reconquered",
+            "nationalDexNumber": 502,
+            "types": ["water", "steel"],
+            "tags": ["reconquered", "not-fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/dewott/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 260,
+                    "attack": 171,
+                    "defense": 125,
+                    "speed": 125,
+                    "bst": 681
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/dewott.json#reconquered"
           },
   
       {
@@ -15474,6 +15960,47 @@
                     "artistsEmotions": []
                   },
             "detail": "manifest/pokemon/samurott.json#hisui"
+          },
+  
+      {
+            "pokemonId": "samurott",
+            "variantId": "reconquered",
+            "displayName": "Samurott-Reconquered",
+            "nationalDexNumber": 503,
+            "types": ["water", "steel"],
+            "tags": ["reconquered", "fully-evolved", "starter"],
+            "thumb": {
+                    "icon": "pokemon/samurott/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 300,
+                    "attack": 221,
+                    "defense": 160,
+                    "speed": 145,
+                    "bst": 826
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/samurott.json#reconquered"
           },
   
       {
@@ -16359,6 +16886,46 @@
   
       {
             "pokemonId": "zebstrika",
+            "variantId": "reconquered",
+            "displayName": "Zebstrika-Reconquered",
+            "nationalDexNumber": 523,
+            "types": ["electric", "fire"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/zebstrika/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 260,
+                    "attack": 165,
+                    "defense": 131,
+                    "speed": 237,
+                    "bst": 793
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/zebstrika.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "zebstrika",
             "variantId": "shiny",
             "displayName": "Zebstrika-Shiny",
             "nationalDexNumber": 523,
@@ -16839,6 +17406,46 @@
                     "artistsEmotions": []
                   },
             "detail": "manifest/pokemon/audino.json#default"
+          },
+  
+      {
+            "pokemonId": "audino",
+            "variantId": "reconquered",
+            "displayName": "Audino-Reconquered",
+            "nationalDexNumber": 531,
+            "types": ["normal", "ghost"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/audino/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 316,
+                    "attack": 145,
+                    "defense": 177,
+                    "speed": 105,
+                    "bst": 743
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/audino.json#reconquered"
           },
   
       {

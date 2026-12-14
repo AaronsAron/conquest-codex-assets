@@ -41,6 +41,45 @@
             "alternates": {}
           },
   
+      "reconquered": {
+            "displayName": "Bastiodon-Reconquered",
+            "types": ["rock", "flying"],
+            "tags": ["reconquered", "fully-evolved"],
+            "stats": {
+                    "hp": 230,
+                    "attack": 281,
+                    "defense": 225,
+                    "speed": 65,
+                    "bst": 801
+                  },
+            "animationFlags": {"asymmetric": false, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": ["default", "joyful", "fierce", "shocked"],
+            "paths": {
+                    "meta": "pokemon/bastiodon/reconquered/meta.json",
+                    "battle": {
+                              "animation": "pokemon/bastiodon/reconquered/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/bastiodon/reconquered/icons/full-left.png",
+                              "fullRight": "pokemon/bastiodon/reconquered/icons/full-right.png",
+                              "croppedLeft": "pokemon/bastiodon/reconquered/icons/cropped-left.png",
+                              "croppedRight": "pokemon/bastiodon/reconquered/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/bastiodon/reconquered/portraits/profile.png",
+                              "intro": "pokemon/bastiodon/reconquered/portraits/intro.png",
+                              "emotions": {
+                                          "default": "pokemon/bastiodon/reconquered/portraits/default.png",
+                                          "joyful": "pokemon/bastiodon/reconquered/portraits/joyful.png",
+                                          "fierce": "pokemon/bastiodon/reconquered/portraits/fierce.png",
+                                          "shocked": "pokemon/bastiodon/reconquered/portraits/shocked.png"
+                                        }
+                            }
+                  },
+            "alternates": {}
+          },
+  
       "shiny": {
             "displayName": "Bastiodon-Shiny",
             "types": ["rock", "steel"],

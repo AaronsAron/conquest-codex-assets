@@ -36,6 +36,40 @@
             "alternates": {}
           },
   
+      "reconquered": {
+            "displayName": "Zebstrika-Reconquered",
+            "types": ["electric", "fire"],
+            "tags": ["reconquered", "fully-evolved"],
+            "stats": {
+                    "hp": 260,
+                    "attack": 165,
+                    "defense": 131,
+                    "speed": 237,
+                    "bst": 793
+                  },
+            "animationFlags": {"asymmetric": false, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": [],
+            "paths": {
+                    "meta": "pokemon/zebstrika/reconquered/meta.json",
+                    "battle": {
+                              "animation": "pokemon/zebstrika/reconquered/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/zebstrika/reconquered/icons/full-left.png",
+                              "fullRight": "pokemon/zebstrika/reconquered/icons/full-right.png",
+                              "croppedLeft": "pokemon/zebstrika/reconquered/icons/cropped-left.png",
+                              "croppedRight": "pokemon/zebstrika/reconquered/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/zebstrika/reconquered/portraits/profile.png",
+                              "intro": "pokemon/zebstrika/reconquered/portraits/intro.png",
+                              "emotions": {}
+                            }
+                  },
+            "alternates": {}
+          },
+  
       "shiny": {
             "displayName": "Zebstrika-Shiny",
             "types": ["electric"],

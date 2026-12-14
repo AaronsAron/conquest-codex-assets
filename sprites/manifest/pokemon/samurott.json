@@ -84,6 +84,44 @@
                   }
           },
   
+      "reconquered": {
+            "displayName": "Samurott-Reconquered",
+            "types": ["water", "steel"],
+            "tags": ["reconquered", "fully-evolved", "starter"],
+            "stats": {
+                    "hp": 300,
+                    "attack": 221,
+                    "defense": 160,
+                    "speed": 145,
+                    "bst": 826
+                  },
+            "animationFlags": {"asymmetric": false, "longAttack": true},
+            "idleMotion": "grounded",
+            "portraitEmotions": ["default", "joyful", "fierce"],
+            "paths": {
+                    "meta": "pokemon/samurott/reconquered/meta.json",
+                    "battle": {
+                              "animation": "pokemon/samurott/reconquered/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/samurott/reconquered/icons/full-left.png",
+                              "fullRight": "pokemon/samurott/reconquered/icons/full-right.png",
+                              "croppedLeft": "pokemon/samurott/reconquered/icons/cropped-left.png",
+                              "croppedRight": "pokemon/samurott/reconquered/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/samurott/reconquered/portraits/profile.png",
+                              "intro": "pokemon/samurott/reconquered/portraits/intro.png",
+                              "emotions": {
+                                          "default": "pokemon/samurott/reconquered/portraits/default.png",
+                                          "joyful": "pokemon/samurott/reconquered/portraits/joyful.png",
+                                          "fierce": "pokemon/samurott/reconquered/portraits/fierce.png"
+                                        }
+                            }
+                  },
+            "alternates": {}
+          },
+  
       "shiny": {
             "displayName": "Samurott-Shiny",
             "types": ["water"],
