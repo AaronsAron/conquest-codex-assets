@@ -189,8 +189,6 @@
 
     "shortDescription": "Self and adjacent allies: +3 Defense, blocks critical hits and status conditions this turn.",
     "longDescription": "This turn, raises the Defense stat by three stages and blocks enemies from landing critical hits or inflicting status conditions on this Pokemon and allies adjacent to this Pokemon when the skill was activated."
-    "shortDescription": "Self: dodges all attacks and +50% move secondary effect chance for one turn.",
-    "longDescription": "This Pokemon dodges all attacks from allies and enemies until the start of its next turn. This Pokemon's moves have a 50% increased chance of it's secondary effects triggering until the end of its turn."
   },
 
   {
