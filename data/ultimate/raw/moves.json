@@ -4624,7 +4624,7 @@
         { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
       ],
       "maxLink": [
-
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
       ]
     },
 
