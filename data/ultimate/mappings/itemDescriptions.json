@@ -68,7 +68,7 @@
     "itemName": "Staff of Purpose",
 
     "shortDescription": "Equipped: Restores 15% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 15% of its maximum HP."
+    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 15% of its maximum HP."
   },
 
   {
@@ -76,7 +76,7 @@
     "itemName": "Staff of Courage",
 
     "shortDescription": "Equipped: Restores 30% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 30% of its maximum HP."
+    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 30% of its maximum HP."
   },
 
    {
@@ -92,7 +92,7 @@
     "itemName": "Harmony Flute",
 
     "shortDescription": "Equipped: Increases Link growth by 20%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 20%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 20%."
   },
 
   {
@@ -100,7 +100,7 @@
     "itemName": "Harmony Harp",
 
     "shortDescription": "Equipped: Increases Link growth by 40%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 40%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 40%."
   },
 
   {
@@ -108,7 +108,15 @@
     "itemName": "Harmony Drum",
 
     "shortDescription": "Equipped: Increases Link growth by 60%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 60%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 60%."
+  },
+
+  {
+    "itemIndex": 72,
+    "itemName": "Guardian Charm",
+
+    "shortDescription": "Equipped: When last ally standing, +3 Attack, +3 Defense, +1 Range, x0 Link gain.",
+    "longDescription": "When the equipped Pokemon is the last remaining Pokemon in its army, raises its Attack and Defense stats by three stages, raises its movement Range by one, and reduces its Link gain to zero."
   },
 
   {

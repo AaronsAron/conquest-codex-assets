@@ -444,7 +444,7 @@
     "itemName": "Harmony Flute",
 
     "shortDescription": "Equipped: Increases Link growth by 10%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 10%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 10%."
   },
 
   {
@@ -452,7 +452,7 @@
     "itemName": "Harmony Harp",
 
     "shortDescription": "Equipped: Increases Link growth by 20%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 20%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 20%."
   },
 
   {
@@ -460,7 +460,7 @@
     "itemName": "Harmony Drum",
 
     "shortDescription": "Equipped: Increases Link growth by 30%.",
-    "longDescription": "Icreases the rate at which the equipped WarSrior and Pokemon gain Link by 30%."
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 30%."
   },
 
   {
@@ -571,8 +571,8 @@
     "itemIndex": 74,
     "itemName": "Lucky Coin",
 
-    "shortDescription": "Equipped: Increases gold obtained.",
-    "longDescription": "Increases the amount of gold obtained in battle and from kingdom locations."
+    "shortDescription": "Equipped: Increases gold obtained by 20%.",
+    "longDescription": "Increases the amount of gold obtained in battle and from kingdom locations by 20%."
   },
 
   {
@@ -580,7 +580,7 @@
     "itemName": "Large Sack",
 
     "shortDescription": "Equipped: Collects all items after battle; one use.",
-    "longDescription": "Collects all items available after battle. This item disappears after one use."
+    "longDescription": "After activation, collects all items available after battle. This item disappears after one use."
   },
 
   {

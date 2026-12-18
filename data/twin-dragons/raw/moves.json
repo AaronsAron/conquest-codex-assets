@@ -1,0 +1,5317 @@
+[
+  {
+    "moveIndex": 0,
+    "name": "Splash",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 19,
+    "accuracy": 70,
+
+    "range": { "rangeIndex": 4, "rangeName": "Diamond Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": ["Invert Movement Direction"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 11, "effectName": "Hits 2 Times", "chance": 0 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 12 }
+      ],
+      "maxLink": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 15 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 0, "animationName": "Splash" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 0, "animationName": "Water Droplet Splash" },
+      "projectileAnimation": { "animationIndex": 235, "animationName": "Quick Smokescreen" },
+      "impactAnimation": { "animationIndex": 103, "animationName": "Blue Stars" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 1,
+    "name": "Bouncy Bubble",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 20,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 8, "rangeName": "Chevron" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 120 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 5 }
+      ],
+      "maxLink": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 120 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 10 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 4, "animationName": "Body Slam" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 30, "animationName": "Small Blue Bubbles" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 28, "animationName": "Popping Blue Bubbles" },
+      "additionalAnimation": { "animationIndex": 110, "animationName": "Purple Stars" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 2,
+    "name": "Stuff Cheeks",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 20,
+    "accuracy": 101,
+
+    "range": { "rangeIndex": 28, "rangeName": "Unused 7" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 12 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 83 }
+      ],
+      "maxLink": [
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 18 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 83 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 1, "animationName": "Orange Orb Burst" },
+      "impactAnimation": { "animationIndex": 118, "animationName": "Green Splatter Rubble" },
+      "additionalAnimation": { "animationIndex": 53, "animationName": "Many Green Orb Drain" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 3,
+    "name": "Pinion Blitz",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 15,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 60 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 77, "animationName": "Blue White Projectile" },
+      "impactAnimation": { "animationIndex": 1, "animationName": "Orange Orb Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 4,
+    "name": "Fury Swipes",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 11,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 3, "animationName": "Orange Orb Scratch" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 5,
+    "name": "Quick Attack",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 23,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 60 }
+      ],
+      "maxLink": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 90 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 1, "animationName": "Orange Orb Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 6,
+    "name": "Headbutt",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 33,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 4, "animationName": "Yellow Star Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 7,
+    "name": "Tail Slap",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 12,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 1, "animationName": "Orange Orb Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 8,
+    "name": "Body Slam",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 41,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 14, "rangeName": "Ring 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 0, "timingName": "Before Startup" },
+      "startupAnimation": { "animationIndex": 4, "animationName": "Yellow Star Burst" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 5, "animationName": "Orange Orb Parabola Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 9,
+    "name": "Head Smash",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 60,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 75 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 156, "animationName": "Silver Star Shimmer" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 81, "animationName": "Orange Impact Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 10,
+    "name": "Fake Out",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 20,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 100 },
+        { "effectIndex": 25, "effectName": "Lower User Range And Defence For One Turn", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 131, "animationName": "Yellow Impact Bubbles" },
+      "additionalAnimation": { "animationIndex": 216, "animationName": "Star Fountain" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 11,
+    "name": "Boomburst",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 33,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 4, "rangeName": "Diamond Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 9, "animationName": "Orange Ripple" },
+      "projectileAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "impactAnimation": { "animationIndex": 10, "animationName": "Orange Triple Ripple" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 12,
+    "name": "Judgment",
+
+    "types": [
+      { "typeIndex": 0, "name": "Normal" }
+    ],
+    "power": 50,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+
+      ],
+      "maxLink": [
+
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 229, "animationName": "Yellow Rising Blobs" },
+      "projectileAnimation": { "animationIndex": 7, "animationName": "Orb Black Hole" },
+      "impactAnimation": { "animationIndex": 230, "animationName": "Yellow Falling Blobs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 13,
+    "name": "Ember",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 23,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 14, "animationName": "Red Bullet" },
+      "impactAnimation": { "animationIndex": 209, "animationName": "Small Flames" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 14,
+    "name": "Fire Fang",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 33,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 15 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 20 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 11, "animationName": "White Flaming Jaws" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 15,
+    "name": "Flame Charge",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 27,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 10 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 13 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 12, "animationName": "Neat Fire Spiral" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 13, "animationName": "Small Fire Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 16,
+    "name": "Fiery Wrath",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 54,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 27, "rangeName": "Unused 6" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 20, "animationName": "Fire Orb Nebula" },
+      "projectileAnimation": { "animationIndex": 140, "animationName": "Pink Speed Lines" },
+      "impactAnimation": { "animationIndex": 7, "animationName": "Orb Black Hole" },
+      "additionalAnimation": { "animationIndex": 152, "animationName": "Purple White Slashes" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 10
+  },
+
+  {
+    "moveIndex": 17,
+    "name": "Heat Crash",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 32,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 4, "animationName": "Body Slam" },
+      "movementTiming": { "timingIndex": 3, "timingName": "Same Time As Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 95, "animationName": "Big Smoke Rubble" },
+      "impactAnimation": { "animationIndex": 16, "animationName": "Flaming Rubble Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 18,
+    "name": "Fire Spin",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 11,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 8 }
+      ],
+      "maxLink": [
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 8 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 17, "animationName": "Giant Flame" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 19,
+    "name": "Heat Wave",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 39,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 16, "rangeName": "Two Rows 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 233, "animationName": "Terrera Wind 1" },
+      "impactAnimation": { "animationIndex": 19, "animationName": "Short Flamethrower" },
+      "additionalAnimation": { "animationIndex": 16, "animationName": "Flaming Rubble Burst" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 20,
+    "name": "Fiery Dance",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 45,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 67 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 0, "timingName": "Before Startup" },
+      "startupAnimation": { "animationIndex": 20, "animationName": "Fire Orb Nebula" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 19, "animationName": "Short Flamethrower" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 21,
+    "name": "Draco Meteor",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 58,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 9, "rangeName": "Plus" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 59, "effectName": "Chance To Lower User Attack And Defence", "chance": 100 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 59, "effectName": "Chance To Lower User Attack And Defence", "chance": 75 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 15 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 125, "animationName": "Falling Rocks" },
+      "impactAnimation": { "animationIndex": 16, "animationName": "Flaming Rubble Burst" },
+      "additionalAnimation": { "animationIndex": 110, "animationName": "Purple Stars" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 22,
+    "name": "Blue Flare",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 50,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 103, "animationName": "Blue Stars" },
+      "impactAnimation": { "animationIndex": 23, "animationName": "Blue Fire Supernova" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 23,
+    "name": "Incinerate",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 38,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 47, "effectName": "Destroys Targets Consumable Item", "chance": 0 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 47, "effectName": "Destroys Targets Consumable Item", "chance": 0 },
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 18, "animationName": "Long Flamethrower" },
+      "impactAnimation": { "animationIndex": 24, "animationName": "Fire Black Smoke" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 24,
+    "name": "Bubble",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 23,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 36, "animationName": "Slow Sparse Bubbles" },
+      "impactAnimation": { "animationIndex": 37, "animationName": "Small Popping Bubbles" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 25,
+    "name": "Mind's Eye",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 39,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 26, "rangeName": "Unused 5" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 50 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 67 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 67 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 7, "animationName": "Orb Black Hole" },
+      "projectileAnimation": { "animationIndex": 165, "animationName": "Shadow Spirit Blobs" },
+      "impactAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "additionalAnimation": { "animationIndex": 230, "animationName": "Yellow Falling Blobs" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 26,
+    "name": "Scald",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 42,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 24, "rangeName": "Unused 3" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 27, "animationName": "Blue Bubble Beam" },
+      "impactAnimation": { "animationIndex": 28, "animationName": "Popping Blue Bubbles" },
+      "additionalAnimation": { "animationIndex": 17, "animationName": "Giant Flame" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 27,
+    "name": "Brine",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 26,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 38, "animationName": "Pale Blue Waterfall" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 28,
+    "name": "Water Pulse",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 37,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 35 }
+      ],
+      "maxLink": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 48 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 30, "animationName": "Small Blue Bubbles" },
+      "projectileAnimation": { "animationIndex": 31, "animationName": "Blue Circle Beam" },
+      "impactAnimation": { "animationIndex": 32, "animationName": "Blue Bubbling Ripple" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 5
+  },
+
+  {
+    "moveIndex": 29,
+    "name": "Waterfall",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 41,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 27, "rangeName": "Unused 6" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 0, "timingName": "Before Startup" },
+      "startupAnimation": { "animationIndex": 34, "animationName": "Large Water Beam" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 38, "animationName": "Pale Blue Waterfall" },
+      "additionalAnimation": { "animationIndex": 33, "animationName": "Blue Crescent Cloud" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 30,
+    "name": "Hydro Pump",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 50,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+
+      ],
+      "maxLink": [
+
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 34, "animationName": "Large Water Beam" },
+      "impactAnimation": { "animationIndex": 35, "animationName": "White Cloud Explosion" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 31,
+    "name": "Luna Mirror",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 24,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 },
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 },
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 219, "animationName": "White Pulse" },
+      "projectileAnimation": { "animationIndex": 113, "animationName": "Purple Crescent Cut" },
+      "impactAnimation": { "animationIndex": 105, "animationName": "Colorful Rings" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 32,
+    "name": "Electro Ball",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 25,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 },
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 40, "animationName": "Hover Spark Ball" },
+      "projectileAnimation": { "animationIndex": 41, "animationName": "Fast Spark Ball" },
+      "impactAnimation": { "animationIndex": 42, "animationName": "Spark Ball Green Fade" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 33,
+    "name": "Spark",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 26,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 25 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 33 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 43, "animationName": "Small Expanding Spark Ball" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 42, "animationName": "Spark Ball Green Fade" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 34,
+    "name": "Electroweb",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 36,
+    "accuracy": 65,
+
+    "range": { "rangeIndex": 25, "rangeName": "Unused 4" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 118, "animationName": "Green Splatter Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 35,
+    "name": "Thunderbolt",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 36,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 45, "animationName": "Triple Lightning" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 36,
+    "name": "Volt Switch",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 45,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Invert Movement Direction"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 7, "animationName": "Volt Switch" },
+      "movementTiming": { "timingIndex": 4, "timingName": "After Impact" },
+      "startupAnimation": { "animationIndex": 43, "animationName": "Small Expanding Spark Ball" },
+      "projectileAnimation": { "animationIndex": 41, "animationName": "Fast Spark Ball" },
+      "impactAnimation": { "animationIndex": 42, "animationName": "Spark Ball Green Fade" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 37,
+    "name": "Supercell Slam",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 61,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 14, "rangeName": "Ring 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 26, "effectName": "Damages User If Misses", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 67 },
+        { "effectIndex": 26, "effectName": "Damages User If Misses", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 119, "animationName": "Yellow Slash Pink Orbs" },
+      "impactAnimation": { "animationIndex": 48, "animationName": "Flash Spark Ball" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 38,
+    "name": "Acrobatics",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 9,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 18, "rangeName": "Cross 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 },
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 },
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 7, "animationName": "Volt Switch" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 39,
+    "name": "Bolt Strike",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 51,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 49, "animationName": "Yellow Green Electricity" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 50, "animationName": "Giant Electricity Blast" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 40,
+    "name": "Absorb",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 25,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 70 }
+      ],
+      "maxLink": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 90 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 51, "animationName": "Green Orb Drain" },
+      "impactAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 8
+  },
+
+  {
+    "moveIndex": 41,
+    "name": "Vine Whip",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 24,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 52, "animationName": "Green Crescent Slash" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 42,
+    "name": "Laceration",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 11,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 7, "rangeName": "Two Little Unused Dots" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 60 }
+      ],
+      "maxLink": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 80 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 141, "animationName": "Black Claw Marks" },
+      "impactAnimation": { "animationIndex": 172, "animationName": "Fire Smudge" },
+      "additionalAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 8
+  },
+
+  {
+    "moveIndex": 43,
+    "name": "Leaf Blade",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 43,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 59, "animationName": "Green Impact Leaves" },
+      "impactAnimation": { "animationIndex": 57, "animationName": "Green Slash Leaves" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 44,
+    "name": "Razor Leaf",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 36,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 20, "rangeName": "T Shape" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 50 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 67 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 60, "animationName": "Leaf Parabola" },
+      "projectileAnimation": { "animationIndex": 61, "animationName": "Fast Leaves" },
+      "impactAnimation": { "animationIndex": 62, "animationName": "Many Yellow Crescents" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 45,
+    "name": "Petal Dance",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 21,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 29, "rangeName": "Unused 8" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 25 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 63, "animationName": "Pink Petal Whirlwind" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 217, "animationName": "Falling Sakura Petals" },
+      "additionalAnimation": { "animationIndex": 201, "animationName": "Yellow Blue Shine" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 46,
+    "name": "Magical Leaf",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 34,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 60, "animationName": "Leaf Parabola" },
+      "projectileAnimation": { "animationIndex": 61, "animationName": "Fast Leaves" },
+      "impactAnimation": { "animationIndex": 57, "animationName": "Green Slash Leaves" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 47,
+    "name": "Powder Snow",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 25,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 10 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 13 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 64, "animationName": "Whit Orb Blue Sparkle" },
+      "impactAnimation": { "animationIndex": 210, "animationName": "Ice Rock Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 48,
+    "name": "Icy Wind",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 31,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 7, "rangeName": "Two Little Unused Dots" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 65, "animationName": "Snow Whirlwind Ice" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 49,
+    "name": "Icicle Spear",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 10,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 3 },
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 5 },
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 72, "animationName": "Falling Icicles" },
+      "impactAnimation": { "animationIndex": 69, "animationName": "Ice Scratch Cross" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 50,
+    "name": "Chilling Water",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 10,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 8, "rangeName": "Chevron" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 31, "animationName": "Blue Circle Beam" },
+      "impactAnimation": { "animationIndex": 26, "animationName": "Blue Cloud Explosion" },
+      "additionalAnimation": { "animationIndex": 75, "animationName": "Cyan Impact Purple Stars" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 51,
+    "name": "Icicle Crash",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 45,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 17, "rangeName": "Column 2 Tiles 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 72, "animationName": "Falling Icicles" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 52,
+    "name": "Blizzard",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 43,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 27, "rangeName": "Unused 6" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 70, "animationName": "Snow Whirlwind Ice Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 53,
+    "name": "Parting Shot",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 23,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Invert Movement Direction"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 100 },
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 100 },
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 7, "animationName": "Volt Switch" },
+      "movementTiming": { "timingIndex": 4, "timingName": "After Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 171, "animationName": "Quick Pink Beam" },
+      "impactAnimation": { "animationIndex": 134, "animationName": "Black Splatter" },
+      "additionalAnimation": { "animationIndex": 218, "animationName": "Flinch Bubbles" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 54,
+    "name": "Force Palm",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 25,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 74, "animationName": "Pink Orb Impact" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 55,
+    "name": "Wake-Up Slap",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 32,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 46, "effectName": "Wakes Target If Sleep", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 46, "effectName": "Wakes Target If Sleep", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 75, "animationName": "Cyan Impact Purple Stars" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 56,
+    "name": "Hi Jump Kick",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 72,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 26, "effectName": "Damages User If Misses", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 26, "effectName": "Damages User If Misses", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 4, "animationName": "Body Slam" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 4, "animationName": "Yellow Star Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 57,
+    "name": "Aura Sphere",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 47,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 76, "animationName": "Blue Vortex Ripple" },
+      "projectileAnimation": { "animationIndex": 77, "animationName": "Blue White Projectile" },
+      "impactAnimation": { "animationIndex": 78, "animationName": "Blue Orb Ripple Slash" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 58,
+    "name": "Submission",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 46,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 80, "animationName": "Red Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 79, "animationName": "Yellow Impact Orange Orbs" },
+      "additionalAnimation": { "animationIndex": 216, "animationName": "Star Fountain" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 12
+  },
+
+  {
+    "moveIndex": 59,
+    "name": "Superpower",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 60,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 29, "effectName": "Chance To Lower User Attack", "chance": 85 },
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 85 }
+      ],
+      "maxLink": [
+        { "effectIndex": 59, "effectName": "Chance To Lower User Attack And Defence", "chance": 70 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 80, "animationName": "Red Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 81, "animationName": "Orange Impact Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 60,
+    "name": "Mighty Cleave",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 49,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 7, "rangeName": "Two Little Unused Dots" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 82, "animationName": "Blue Crescent Slash" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 61,
+    "name": "Poison Sting",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 21,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 20 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 27 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 83, "animationName": "Purple Line" },
+      "impactAnimation": { "animationIndex": 84, "animationName": "Purple Impact Bubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 62,
+    "name": "Poison Tail",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 35,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 30 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 40 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 85, "animationName": "Purple Crescent Bubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 63,
+    "name": "Poison Fang",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 37,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 50 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 67 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 86, "animationName": "Purple Bite Bubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 64,
+    "name": "Cross Poison",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 46,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 10, "rangeName": "Cross" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 10 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 13 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 87, "animationName": "White Impact Bubble" },
+      "additionalAnimation": { "animationIndex": 169, "animationName": "Quick Purple Beam" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 12
+  },
+
+  {
+    "moveIndex": 65,
+    "name": "Sludge Bomb",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 40,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 18, "rangeName": "Cross 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 20 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 27 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 88, "animationName": "Purple Orb Line" },
+      "impactAnimation": { "animationIndex": 89, "animationName": "Purple Bubble Explosion" },
+      "additionalAnimation": { "animationIndex": 170, "animationName": "Purple Gas Line" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 10
+  },
+
+  {
+    "moveIndex": 66,
+    "name": "Poison Jab",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 30,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 25 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 33 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 90, "animationName": "Purple Meteors" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 67,
+    "name": "Venoshock",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 22,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 67 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 91, "animationName": "Purple Galaxy Orbs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 68,
+    "name": "Mud-Slap",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 30,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 36, "effectName": "Chance Lower Target Accuracy", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 36, "effectName": "Chance Lower Target Accuracy", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 97, "animationName": "C 4 Rubble" },
+      "impactAnimation": { "animationIndex": 93, "animationName": "Brown Splatter Shot" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 69,
+    "name": "Earthquake",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 40,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 35 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 50 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 97, "animationName": "C 4 Rubble" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 1, "animationName": "Orange Orb Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 70,
+    "name": "Mud Bomb",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 47,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 18, "rangeName": "Cross 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 36, "effectName": "Chance Lower Target Accuracy", "chance": 30 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 36, "effectName": "Chance Lower Target Accuracy", "chance": 40 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 94, "animationName": "Mud Ball Rising" },
+      "impactAnimation": { "animationIndex": 227, "animationName": "Brown Circle Explosion" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 71,
+    "name": "Dive",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 43,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 16, "effectName": "Vanishes And Hits Start Of Next Turn", "chance": 0 },
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 16, "effectName": "Vanishes And Hits Start Of Next Turn", "chance": 0 },
+        { "effectIndex": 5, "effectName": "Stronger The Faster User Is Than Target", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 9, "animationName": "Dig" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 35, "animationName": "White Cloud Explosion" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 33, "animationName": "Blue Crescent Cloud" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 72,
+    "name": "Drill Run",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 51,
+    "accuracy": 70,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 98, "animationName": "Spinning Impact Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 73,
+    "name": "Earth Power",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 41,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 25, "rangeName": "Unused 4" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 97, "animationName": "C 4 Rubble" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 99, "animationName": "Volcanic Fire Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 74,
+    "name": "Air Slash",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 40,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 17, "rangeName": "Column 2 Tiles 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 82, "animationName": "Blue Crescent Slash" },
+      "impactAnimation": { "animationIndex": 119, "animationName": "Yellow Slash Pink Orbs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 5
+  },
+
+  {
+    "moveIndex": 75,
+    "name": "Sky Drop",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 35,
+    "accuracy": 75,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 60 },
+        { "effectIndex": 17, "effectName": "Vanishes With Target And Hits Start Of Next Turn", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 80 },
+        { "effectIndex": 17, "effectName": "Vanishes With Target And Hits Start Of Next Turn", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 102, "animationName": "Starry Red Glow" },
+      "impactAnimation": { "animationIndex": 97, "animationName": "C 4 Rubble" },
+      "additionalAnimation": { "animationIndex": 95, "animationName": "Big Smoke Rubble" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 76,
+    "name": "Brave Bird",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 60,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 8, "rangeName": "Chevron" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 26, "effectName": "Damages User If Misses", "chance": 100 }
+      ],
+      "maxLink": [
+
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 101, "animationName": "Yellow Impact White Splatter" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 102, "animationName": "Starry Red Glow" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 77,
+    "name": "Confusion",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 25,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 27, "rangeName": "Unused 6" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 40 },
+        { "effectIndex": 20, "effectName": "Switch Target With Pokemon Behind It", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 53 },
+        { "effectIndex": 20, "effectName": "Switch Target With Pokemon Behind It", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 226, "animationName": "Confusion SFX" },
+      "projectileAnimation": { "animationIndex": 83, "animationName": "Purple Line" },
+      "impactAnimation": { "animationIndex": 104, "animationName": "Purple Ring Warp" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 78,
+    "name": "Teleport",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 1,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 22, "effectName": "User Teleports Randomly", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 22, "effectName": "User Teleports Randomly", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 8, "animationName": "Teleport" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 103, "animationName": "Blue Stars" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 103, "animationName": "Blue Stars" },
+      "additionalAnimation": { "animationIndex": 154, "animationName": "Purple Orb Splatter" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 79,
+    "name": "Psybeam",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 40,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 105, "animationName": "Colorful Rings" },
+      "impactAnimation": { "animationIndex": 106, "animationName": "Ring Impact" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 80,
+    "name": "Hypnosis",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 1,
+    "accuracy": 75,
+
+    "range": { "rangeIndex": 17, "rangeName": "Column 2 Tiles 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 38, "effectName": "Chance To Sleep Target", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 38, "effectName": "Chance To Sleep Target", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 107, "animationName": "Pink Rings" },
+      "impactAnimation": { "animationIndex": 108, "animationName": "Sleepy Rings" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 81,
+    "name": "Dream Eater",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 35,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 60 }
+      ],
+      "maxLink": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 0 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 80 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 109, "animationName": "Purple Yellow Orbs" },
+      "impactAnimation": { "animationIndex": 110, "animationName": "Purple Stars" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 82,
+    "name": "Strength Sap",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 29,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 28, "rangeName": "Unused 7" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 60 },
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 80 },
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 53, "animationName": "Many Green Orb Drain" },
+      "impactAnimation": { "animationIndex": 58, "animationName": "Leaf Orb Vortex" },
+      "additionalAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 83,
+    "name": "Close Combat",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 13,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 113, "animationName": "Purple Crescent Cut" },
+      "impactAnimation": { "animationIndex": 81, "animationName": "Orange Impact Burst" },
+      "additionalAnimation": { "animationIndex": 102, "animationName": "Starry Red Glow" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 84,
+    "name": "Extrasensory",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 57,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 12, "rangeName": "Ahead 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 115, "animationName": "Purple Pink Spaghetti" },
+      "additionalAnimation": { "animationIndex": 216, "animationName": "Star Fountain" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 85,
+    "name": "Future Sight",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 95,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 16, "rangeName": "Two Rows 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 18, "effectName": "Hits Start Of Turn After Next", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 18, "effectName": "Hits Start Of Turn After Next", "chance": 0 },
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 231, "animationName": "Future Sight Shadow Sneak SFX" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 232, "animationName": "Heavy White Pulse" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 86,
+    "name": "Psystrike",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 43,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 25, "rangeName": "Unused 4" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 116, "animationName": "Purple Galaxy" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 117, "animationName": "Purple Bloom" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 87,
+    "name": "Signal Beam",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 30,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 25 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 43, "effectName": "Chance To Confuse Target", "chance": 33 },
+        { "effectIndex": 21, "effectName": "Heals User By Percentage Of Damage Dealt", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 168, "animationName": "Quick Yellow Beam" },
+      "impactAnimation": { "animationIndex": 164, "animationName": "Red Aura Blue Ball Explosion" },
+      "additionalAnimation": { "animationIndex": 140, "animationName": "Pink Speed Lines" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 88,
+    "name": "Fury Cutter",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 12,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 119, "animationName": "Yellow Slash Pink Orbs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 89,
+    "name": "X-Scissor",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 43,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 18, "rangeName": "Cross 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 3, "timingName": "Same Time As Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "additionalAnimation": { "animationIndex": 171, "animationName": "Quick Pink Beam" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 13
+  },
+
+  {
+    "moveIndex": 90,
+    "name": "Twineedle",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 15,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 39, "effectName": "Chance To Poison Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 121, "animationName": "Double Purple Lines" },
+      "impactAnimation": { "animationIndex": 122, "animationName": "Purple Splatter" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 91,
+    "name": "Rock Blast",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 11,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 15, "effectName": "Hits 4 To 5 Times", "chance": 0 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 4, "animationName": "Body Slam" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 123, "animationName": "Rock Projectile" },
+      "impactAnimation": { "animationIndex": 124, "animationName": "Rock Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 92,
+    "name": "Rock Tomb",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 30,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 125, "animationName": "Falling Rocks" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 93,
+    "name": "Rock Slide",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 34,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 3, "rangeName": "Column 3 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 126, "animationName": "Falling Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 94,
+    "name": "Stone Edge",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 51,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 127, "animationName": "Rising Rocks" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 95,
+    "name": "Rock Wrecker",
+
+    "types": [
+      { "typeIndex": 12, "name": "Rock" }
+    ],
+    "power": 28,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 18, "rangeName": "Cross 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 30 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 40 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 127, "animationName": "Rising Rocks" },
+      "projectileAnimation": { "animationIndex": 129, "animationName": "Falling Boulder" },
+      "impactAnimation": { "animationIndex": 16, "animationName": "Flaming Rubble Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 96,
+    "name": "Destiny Bond",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 75,
+    "accuracy": 125,
+
+    "range": { "rangeIndex": 19, "rangeName": "Dai" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 12, "effectName": "Hits 5 Times", "chance": 0 },
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 75 }
+      ],
+      "maxLink": [
+        { "effectIndex": 12, "effectName": "Hits 5 Times", "chance": 0 },
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 95 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 165, "animationName": "Shadow Spirit Blobs" },
+      "impactAnimation": { "animationIndex": 7, "animationName": "Orb Black Hole" },
+      "additionalAnimation": { "animationIndex": 110, "animationName": "Purple Stars" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 97,
+    "name": "Astonish",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 26,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 131, "animationName": "Yellow Impact Bubbles" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 98,
+    "name": "Hex",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 30,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 99,
+    "name": "Shadow Sneak",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 36,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 23, "rangeName": "Unused 2" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 52, "effectName": "Never Misses", "chance": 0 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 231, "animationName": "Future Sight Shadow Sneak SFX" },
+      "impactAnimation": { "animationIndex": 134, "animationName": "Black Splatter" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 100,
+    "name": "Sludge Wave",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 18,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 21, "rangeName": "Two Rows" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 11, "effectName": "Hits 2 Times", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 91, "animationName": "Purple Galaxy Orbs" },
+      "impactAnimation": { "animationIndex": 137, "animationName": "Purple Ball Explosion" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 101,
+    "name": "Dragon Breath",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 25,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 138, "animationName": "Dark Blue Yellow Beam" },
+      "impactAnimation": { "animationIndex": 139, "animationName": "Purple Fog Ball" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 102,
+    "name": "Dragon Claw",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 39,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 80 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 140, "animationName": "Pink Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 141, "animationName": "Black Claw Marks" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 103,
+    "name": "Tailwind",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 15,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 15 },
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 0, "effectName": "Inflicts Fixed Hp Damage", "chance": 30 },
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 234, "animationName": "Terrera Wind 2" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 1
+  },
+
+  {
+    "moveIndex": 104,
+    "name": "Dragon Ascent",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 67,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 12, "rangeName": "Ahead 3 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 100 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 32, "effectName": "Chance To Lower User Defence", "chance": 100 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 1, "timingName": "Same Time As Startup" },
+      "startupAnimation": { "animationIndex": 140, "animationName": "Pink Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 95, "animationName": "Big Smoke Rubble" },
+      "additionalAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 105,
+    "name": "Dragon Rush",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 54,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 142, "animationName": "Purple Crescent Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 106,
+    "name": "Roar of Time",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 46,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 21, "rangeName": "Two Rows" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 75 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 147, "animationName": "Blue Time Gear" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 148, "animationName": "Purple Gas Bursts" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 107,
+    "name": "Outrage",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 21,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 4, "rangeName": "Diamond Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 146, "animationName": "Expanding Atoms" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 81, "animationName": "Orange Impact Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 108,
+    "name": "Nightmare",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 26,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 38, "effectName": "Chance To Sleep Target", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 },
+        { "effectIndex": 38, "effectName": "Chance To Sleep Target", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 9, "animationName": "Orange Ripple" },
+      "additionalAnimation": { "animationIndex": 165, "animationName": "Shadow Spirit Blobs" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 109,
+    "name": "Assurance",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 24,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 228, "animationName": "Pink Quick Pulses" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 110,
+    "name": "Bite",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 27,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 150, "animationName": "Purple Ring Chomp" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 111,
+    "name": "Foul Play",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 37,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 8, "effectName": "Uses Targets Attack Stat", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 4, "animationName": "Yellow Star Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 112,
+    "name": "Brutal Swing",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 5,
+    "accuracy": 65,
+
+    "range": { "rangeIndex": 28, "rangeName": "Unused 7" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 3, "effectName": "Double Power With Consecutive Uses", "chance": 0 },
+        { "effectIndex": 48, "effectName": "Double Power If Target Under Half Hp", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 90, "animationName": "Purple Meteors" },
+      "impactAnimation": { "animationIndex": 152, "animationName": "Purple White Slashes" },
+      "additionalAnimation": { "animationIndex": 149, "animationName": "Purple Orb Ring" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 113,
+    "name": "Crunch",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 38,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 25 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 33 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 151, "animationName": "Purple Ring Rubble Chomp" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 114,
+    "name": "Psychic Noise",
+
+    "types": [
+      { "typeIndex": 10, "name": "Psychic" }
+    ],
+    "power": 46,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 100 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 100 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 9, "animationName": "Orange Ripple" },
+      "projectileAnimation": { "animationIndex": 254, "animationName": "Blank 48" },
+      "impactAnimation": { "animationIndex": 111, "animationName": "White Splatter Blue Orbs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 115,
+    "name": "Metal Claw",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 28,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 50 }
+      ],
+      "maxLink": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 67 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 141, "animationName": "Black Claw Marks" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 116,
+    "name": "Iron Head",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 40,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 155, "animationName": "Silver Rubble Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 117,
+    "name": "Metal Sound",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 41,
+    "accuracy": 120,
+
+    "range": { "rangeIndex": 20, "rangeName": "T Shape" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 10 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 1, "effectName": "Double Power If Target Sleep", "chance": 30 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 158, "animationName": "Silver Loading Ring" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 2
+  },
+
+  {
+    "moveIndex": 118,
+    "name": "Meteor Mash",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 55,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 30 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 30 }
+      ],
+      "maxLink": [
+        { "effectIndex": 28, "effectName": "Chance To Raise User Attack", "chance": 40 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 40 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 161, "animationName": "Yellow Star Shower" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 119,
+    "name": "Gyro Ball",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 41,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 6, "effectName": "Stronger The Slower User Is Than Target", "chance": 0 },
+        { "effectIndex": 35, "effectName": "Chance To Lower User Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 6, "effectName": "Stronger The Slower User Is Than Target", "chance": 0 },
+        { "effectIndex": 35, "effectName": "Chance To Lower User Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 158, "animationName": "Silver Loading Ring" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 159, "animationName": "Silver Ring Warp" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 120,
+    "name": "Temper Quake",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 32,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 7, "effectName": "Double Power If Target Damaged This Turn", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 2, "animationName": "Tackle" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 80, "animationName": "Red Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 97, "animationName": "C 4 Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 121,
+    "name": "Flash Cannon",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 48,
+    "accuracy": 100,
+
+    "range": { "rangeIndex": 25, "rangeName": "Unused 4" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 20 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 20 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 27 },
+        { "effectIndex": 33, "effectName": "Chance To Lower Target Speed", "chance": 27 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 162, "animationName": "Sparkly Expanding Atom" },
+      "projectileAnimation": { "animationIndex": 171, "animationName": "Quick Pink Beam" },
+      "impactAnimation": { "animationIndex": 164, "animationName": "Red Aura Blue Ball Explosion" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 122,
+    "name": "Spring Sever",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 52,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 12, "rangeName": "Ahead 3 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 47, "effectName": "Destroys Targets Consumable Item", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 80, "animationName": "Red Speed Lines" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 141, "animationName": "Black Claw Marks" },
+      "additionalAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 123,
+    "name": "Mystical Fire",
+
+    "types": [
+      { "typeIndex": 1, "name": "Fire" }
+    ],
+    "power": 42,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 10, "rangeName": "Cross" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 3, "timingName": "Same Time As Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 80, "animationName": "Red Speed Lines" },
+      "impactAnimation": { "animationIndex": 20, "animationName": "Fire Orb Nebula" },
+      "additionalAnimation": { "animationIndex": 140, "animationName": "Pink Speed Lines" },
+      "enableAdditional": true
+    },
+
+    "unknownOptionIndex": 3
+  },
+
+  {
+    "moveIndex": 124,
+    "name": "Corrosive Gas",
+
+    "types": [
+      { "typeIndex": 7, "name": "Poison" }
+    ],
+    "power": 47,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 47, "effectName": "Destroys Targets Consumable Item", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 35 }
+      ],
+      "maxLink": [
+        { "effectIndex": 47, "effectName": "Destroys Targets Consumable Item", "chance": 0 },
+        { "effectIndex": 40, "effectName": "Chance To Badly Poison Target", "chance": 47 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 170, "animationName": "Purple Gas Line" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 154, "animationName": "Purple Orb Splatter" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 125,
+    "name": "Air Cutter",
+
+    "types": [
+      { "typeIndex": 9, "name": "Flying" }
+    ],
+    "power": 30,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 20, "effectName": "Switch Target With Pokemon Behind It", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 20, "effectName": "Switch Target With Pokemon Behind It", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 234, "animationName": "Terrera Wind 2" },
+      "projectileAnimation": { "animationIndex": 77, "animationName": "Blue White Projectile" },
+      "impactAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "additionalAnimation": { "animationIndex": 33, "animationName": "Blue Crescent Cloud" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 126,
+    "name": "Scorching Sand",
+
+    "types": [
+      { "typeIndex": 8, "name": "Ground" }
+    ],
+    "power": 38,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 25 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 15 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 33 },
+        { "effectIndex": 44, "effectName": "Chance To Flinch Target", "chance": 20 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 233, "animationName": "Terrera Wind 1" },
+      "projectileAnimation": { "animationIndex": 24, "animationName": "Fire Black Smoke" },
+      "impactAnimation": { "animationIndex": 164, "animationName": "Red Aura Blue Ball Explosion" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 127,
+    "name": "Triple Axel",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 19,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 13, "effectName": "Hits 2 To 3 Times", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 14, "effectName": "Hits 2 To 5 Times", "chance": 0 },
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 69, "animationName": "Ice Scratch Cross" },
+      "impactAnimation": { "animationIndex": 75, "animationName": "Cyan Impact Purple Stars" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 128,
+    "name": "Skitter Smack",
+
+    "types": [
+      { "typeIndex": 11, "name": "Bug" }
+    ],
+    "power": 45,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 70 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 93 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 57, "animationName": "Green Slash Leaves" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 129,
+    "name": "Breaking Swipe",
+
+    "types": [
+      { "typeIndex": 14, "name": "Dragon" }
+    ],
+    "power": 36,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 28, "rangeName": "Unused 7" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Invert Movement Direction"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 50 },
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 67 },
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 7, "animationName": "Volt Switch" },
+      "movementTiming": { "timingIndex": 4, "timingName": "After Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 164, "animationName": "Red Aura Blue Ball Explosion" },
+      "impactAnimation": { "animationIndex": 142, "animationName": "Purple Crescent Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 130,
+    "name": "Trailblaze",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 48,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 11, "rangeName": "Ahead 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 34, "effectName": "Chance To Raise User Speed", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 3, "animationName": "Flame Wheel" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 102, "animationName": "Starry Red Glow" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 59, "animationName": "Green Impact Leaves" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 131,
+    "name": "Flip Turn",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 27,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Invert Movement Direction"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 19, "effectName": "Switch With Target If Its At Destination", "chance": 0 },
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 7, "animationName": "Volt Switch" },
+      "movementTiming": { "timingIndex": 4, "timingName": "After Impact" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 82, "animationName": "Blue Crescent Slash" },
+      "impactAnimation": { "animationIndex": 33, "animationName": "Blue Crescent Cloud" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 4
+  },
+
+  {
+    "moveIndex": 132,
+    "name": "Steel Spear",
+
+    "types": [
+      { "typeIndex": 16, "name": "Steel" }
+    ],
+    "power": 42,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 2, "rangeName": "Column 2 Tiles" },
+    "movement": { "movementIndex": 2, "movementName": "Knockback Target" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 40 },
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 53 },
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 157, "animationName": "Silver Crescent Rubble" },
+      "impactAnimation": { "animationIndex": 155, "animationName": "Silver Rubble Burst" },
+      "additionalAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 7
+  },
+
+  {
+    "moveIndex": 133,
+    "name": "Brick Break",
+
+    "types": [
+      { "typeIndex": 6, "name": "Fighting" }
+    ],
+    "power": 32,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 40 }
+      ],
+      "maxLink": [
+        { "effectIndex": 30, "effectName": "Chance To Lower Target Defence", "chance": 53 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 79, "animationName": "Yellow Impact Orange Orbs" },
+      "projectileAnimation": { "animationIndex": 202, "animationName": "Grey Smoke Yellow Stars" },
+      "impactAnimation": { "animationIndex": 126, "animationName": "Falling Rubble" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 134,
+    "name": "Spirit Shackle",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 38,
+    "accuracy": 95,
+
+    "range": { "rangeIndex": 24, "rangeName": "Unused 3" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 75 }
+      ],
+      "maxLink": [
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 169, "animationName": "Quick Purple Beam" },
+      "impactAnimation": { "animationIndex": 134, "animationName": "Black Splatter" },
+      "additionalAnimation": { "animationIndex": 165, "animationName": "Shadow Spirit Blobs" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 135,
+    "name": "Ice Burn",
+
+    "types": [
+      { "typeIndex": 5, "name": "Ice" }
+    ],
+    "power": 51,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": ["Movement Or Knockback"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 15 },
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 10 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 20 },
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 13 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 70, "animationName": "Snow Whirlwind Ice Burst" },
+      "impactAnimation": { "animationIndex": 99, "animationName": "Volcanic Fire Burst" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 136,
+    "name": "Nuzzle",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 9,
+    "accuracy": 80,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 60 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 80 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 39, "animationName": "Lightning Spark" },
+      "impactAnimation": { "animationIndex": 101, "animationName": "Yellow Impact White Splatter" },
+      "additionalAnimation": { "animationIndex": 49, "animationName": "Yellow Green Electricity" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 137,
+    "name": "Bitter Malice",
+
+    "types": [
+      { "typeIndex": 15, "name": "Dark" }
+    ],
+    "power": 29,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 5, "rangeName": "Ring Adjacent" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 6 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 42, "effectName": "Chance To Freeze Target", "chance": 8 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 69, "animationName": "Ice Scratch Cross" },
+      "additionalAnimation": { "animationIndex": 165, "animationName": "Shadow Spirit Blobs" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 138,
+    "name": "Rising Voltage",
+
+    "types": [
+      { "typeIndex": 3, "name": "Electric" }
+    ],
+    "power": 32,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 13, "rangeName": "Diamond 2 Ahead" },
+    "movement": { "movementIndex": 0, "movementName": "Move User" },
+    "movementFlags": ["Movement Or Knockback", "Double Movement Distance"],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 15 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 37, "effectName": "Chance To Paralyze Target", "chance": 20 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 5, "animationName": "Fiery Dance" },
+      "movementTiming": { "timingIndex": 2, "timingName": "Same Time As Projectile" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 39, "animationName": "Lightning Spark" },
+      "impactAnimation": { "animationIndex": 44, "animationName": "Blue Yellow Electricity" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 139,
+    "name": "Inferno Parade",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 29,
+    "accuracy": 85,
+
+    "range": { "rangeIndex": 15, "rangeName": "Row 2 Ahead" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 15 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 41, "effectName": "Chance To Burn Target", "chance": 20 },
+        { "effectIndex": 2, "effectName": "Double Power If Target Statused", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 24, "animationName": "Fire Black Smoke" },
+      "impactAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "additionalAnimation": { "animationIndex": 18, "animationName": "Long Flamethrower" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 140,
+    "name": "Aqua Tail",
+
+    "types": [
+      { "typeIndex": 2, "name": "Water" }
+    ],
+    "power": 48,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 6, "rangeName": "Row" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 33, "animationName": "Blue Crescent Cloud" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 120, "animationName": "White Slashes" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 6
+  },
+
+  {
+    "moveIndex": 141,
+    "name": "Ghastly Gambit",
+
+    "types": [
+      { "typeIndex": 13, "name": "Ghost" }
+    ],
+    "power": 77,
+    "accuracy": 65,
+
+    "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 0 }
+      ],
+      "maxLink": [
+        { "effectIndex": 9, "effectName": "High Critical Hit Chance", "chance": 0 },
+        { "effectIndex": 4, "effectName": "Ignore Target Stat Modifiers", "chance": 0 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "projectileAnimation": { "animationIndex": 132, "animationName": "Purple Fog" },
+      "impactAnimation": { "animationIndex": 230, "animationName": "Yellow Falling Blobs" },
+      "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  },
+
+  {
+    "moveIndex": 142,
+    "name": "Chloroblast",
+
+    "types": [
+      { "typeIndex": 4, "name": "Grass" }
+    ],
+    "power": 62,
+    "accuracy": 90,
+
+    "range": { "rangeIndex": 29, "rangeName": "Unused 8" },
+    "movement": { "movementIndex": 3, "movementName": "Default" },
+    "movementFlags": [],
+
+    "effects": {
+      "normal": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 50 },
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 100 }
+      ],
+      "maxLink": [
+        { "effectIndex": 27, "effectName": "Chance To Lower Target Attack", "chance": 67 },
+        { "effectIndex": 58, "effectName": "Chance To Lower Target Range", "chance": 67 }
+      ]
+    },
+
+    "animations": {
+      "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
+      "movementTiming": { "timingIndex": 8, "timingName": "Default" },
+      "startupAnimation": { "animationIndex": 239, "animationName": "Dragnor Node Green Light" },
+      "projectileAnimation": { "animationIndex": 255, "animationName": "Default" },
+      "impactAnimation": { "animationIndex": 8, "animationName": "Tsar Bomba" },
+      "additionalAnimation": { "animationIndex": 53, "animationName": "Many Green Orb Drain" },
+      "enableAdditional": false
+    },
+
+    "unknownOptionIndex": 0
+  }
+]

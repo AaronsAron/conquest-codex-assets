@@ -1,0 +1,41 @@
+[
+  {
+    "abilityIndex": 40,
+    "abilityName": "Guts",
+
+    "usesValue": true,
+
+    "shortDescription": "While inflicted with non-volatile status condition, +{value:increase-user-attack} Attack and +{value:increase-user-speed} Speed.",
+    "longDescription": "While the Pokemon is inflicted with a non-volatile status condition (burn, freeze, paralysis, poison, badly poison,  sleep, or confusion), it's Attack stage is increased by {value:increase-user-attack} and it's Speed stage is increased by {value:increase-user-speed}."
+  },
+
+  {
+    "abilityIndex": 46,
+    "abilityName": "Spirit",
+
+    "usesValue": true,
+
+    "shortDescription": "Once: when drops below 33.33% max HP, +{value:increase-user-accuracy} Accuracy for one turn and restore full HP.",
+    "longDescription": "Once per battle, when this Pokemon drops below 33.33% of its maximum HP, its Accuracy stage is increased by {value:increase-user-accuracy} until the end of its next turn and its HP is fully restored."
+  },
+
+  {
+    "abilityIndex": 80,
+    "abilityName": "Confidence",
+
+    "usesValue": true,
+
+    "shortDescription": "Start of its turn: +{value:increase-user-accuracy} Accuracy to allies within two tiles until they act.",
+    "longDescription": "At the start of this Pokemon's turn, any allied Pokemon within two tiles has its Accuracy stage increased by {value:increase-user-accuracy} until it acts this turn or its turn ends."
+  },
+
+  {
+    "abilityIndex": 105,
+    "abilityName": "Tight Embrace",
+
+    "usesValue": false,
+
+    "shortDescription": "Start of its turn: adjacent enemy Range to 1 for one turn.",
+    "longDescription": "At the start of this Pokemon's turn, any adjacent enemy Pokemon has its movement Range lowered to one until the end of its next turn."
+  }
+]

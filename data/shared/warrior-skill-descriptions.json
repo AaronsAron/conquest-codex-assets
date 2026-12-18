@@ -131,7 +131,7 @@
     "skillIndex": 16,
     "skillName": "Deep Breath",
 
-    "shortDescription": "Self: fully restore HP and Range to 0 for three turns.",
+    "shortDescription": "Self: fully restore HP; Range to 0 for three turns.",
     "longDescription": "Immediately restores this Pokemon to full HP and its Range is lowered to zero until the end of its third turn after activation."
   },
 
@@ -371,7 +371,7 @@
     "skillIndex": 46,
     "skillName": "Typhoon",
 
-    "shortDescription": "All allies: +1 Attack and +1 Range this turn.",
+    "shortDescription": "All allies: +1 Attack and +1 Range for one turn.",
     "longDescription": "This turn, raises the Attack stat by one stage and Range by one of all allied Pokemon."
   },
 
@@ -379,7 +379,7 @@
     "skillIndex": 47,
     "skillName": "Bewilder",
 
-    "shortDescription": "All allies: 80% chance to inflict confusion this turn.",
+    "shortDescription": "All allies: 80% chance to inflict confusion for one turn.",
     "longDescription": "This turn, moves from allied Pokemon have an 80% chance to inflict confusion."
   },
 

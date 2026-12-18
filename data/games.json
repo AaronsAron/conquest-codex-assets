@@ -3,8 +3,8 @@
 
   "games": [
     {
-      "id": "vanilla",
-      "name": "Vanilla",
+      "websiteId ": "vanilla",
+      "displayName": "Vanilla",
       "fullName": "Pokémon Conquest",
       "version": "",
       "dataPath": "data/vanilla",
@@ -14,8 +14,8 @@
     },
 
     {
-      "id": "ultimate",
-      "name": "Ultimate",
+      "websiteId ": "ultimate",
+      "displayName": "Ultimate",
       "fullName": "Pokémon Conquest: Ultimate",
       "version": "4.0.5",
       "dataPath": "data/ultimate",
@@ -25,12 +25,23 @@
     },
 
     {
-      "id": "reconquered",
-      "name": "Reconquered",
+      "websiteId ": "reconquered",
+      "displayName": "Reconquered",
       "fullName": "Pokémon Conquest: Reconquered",
       "version": "3.2",
       "dataPath": "data/reconquered",
       "assetNamespace": "reconquered",
+      "isDefault": false,
+      "isAvailable": true
+    },
+
+    {
+      "websiteId ": "twin-dragons",
+      "displayName": "Twin Dragons",
+      "fullName": "Pokémon Conquest: Twin Dragons",
+      "version": "3.0.2",
+      "dataPath": "data/twin-dragons",
+      "assetNamespace": "twin-dragons",
       "isDefault": false,
       "isAvailable": true
     }

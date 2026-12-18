@@ -1,0 +1,160 @@
+[
+  {
+    "itemIndex": 38,
+    "itemName": "Dumbbell",
+
+    "shortDescription": "Equipped: +10 Warrior Power (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Power by ten points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 39,
+    "itemName": "Strategy Tome",
+
+    "shortDescription": "Equipped: +10 Warrior Wisdom (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Wisdom by ten points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 40,
+    "itemName": "Magic Mirror",
+
+    "shortDescription": "Equipped: +10 Warrior Charisma (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Charisma by ten points, up to a maximum of 100."
+  },
+  {
+    "itemIndex": 41,
+    "itemName": "Staff of Purpose",
+
+    "shortDescription": "Equipped: Restores 12% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 12% of its maximum HP."
+  },
+
+  {
+    "itemIndex": 42,
+    "itemName": "Staff of Courage",
+
+    "shortDescription": "Equipped: Restores 24% of Pokemon's max HP at the start of its turn.",
+    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 24% of its maximum HP."
+  },
+
+  {
+    "itemIndex": 55,
+    "itemName": "Harmony Flute",
+
+    "shortDescription": "Equipped: Increases Link growth by 12%.",
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 12%."
+  },
+
+  {
+    "itemIndex": 56,
+    "itemName": "Harmony Harp",
+
+    "shortDescription": "Equipped: Increases Link growth by 25%.",
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 25%."
+  },
+
+  {
+    "itemIndex": 57,
+    "itemName": "Harmony Drum",
+
+    "shortDescription": "Equipped: Increases Link growth by 50%.",
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 50%."
+  },
+
+  {
+    "itemIndex": 59,
+    "itemName": "Nugget",
+
+    "shortDescription": "Sellable item: Moderate value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a moderate amount of gold."
+  },
+
+  {
+    "itemIndex": 60,
+    "itemName": "Big Nugget",
+
+    "shortDescription": "Sellable item: High value.",
+    "longDescription": "A valuable item that can be sold at a Shop for a high amount of gold."
+  },
+
+  {
+    "itemIndex": 72,
+    "itemName": "Everstone Crown",
+
+    "shortDescription": "Equipped: When last ally standing, +3 Attack, +3 Defense, +1 Range, x0.2 Link gain.",
+    "longDescription": "When the equipped Pokemon is the last remaining Pokemon in its army, raises its Attack and Defense stats by three stages, raises its movement Range by one, and reduces its Link gain to 20% of the normal value."
+  },
+
+  {
+    "itemIndex": 73,
+    "itemName": "Harmony Cymbal",
+
+    "shortDescription": "Equipped: Prevents taking critical hits and increases Link growth by 37%.",
+    "longDescription": "Prevents enemy attacks from landing critical hits on the equipped Pokemon, even if the attacker has an effect active that would guarantee a critical hit. Increases the rate at which the equipped Warrior and Pokemon gain Link by 37%."
+  },
+
+  {
+    "itemIndex": 74,
+    "itemName": "Lucky Coin",
+
+    "shortDescription": "Equipped: Increases gold obtained by 50%.",
+    "longDescription": "Increases the amount of gold obtained in battle and from kingdom locations by 50%."
+  },
+
+  {
+    "itemIndex": 75,
+    "itemName": "Large Sack",
+
+    "shortDescription": "Equipped: Collects all items after battle and raises Range by 1; one use.",
+    "longDescription": "After activation, raises the equipped Pokemon's range by one and collects all items available after battle. This item disappears after one use."
+  },
+
+{
+    "itemIndex": 93,
+    "itemName": "Devolution Spray",
+
+    "shortDescription": "Evolution item: Evolves a final evolution stage back into the base stage.",
+    "longDescription": "An evolution item used to evolve the Pokemon that are the final evolution stage in their evolution line back into the base stage (e.g. Staraptor into Starly). When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 95,
+    "itemName": "Ice Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0}, {pokemonIndex: 92}, and {pokemonIndex: 103}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 7}, {pokemonIndex: 92} into {pokemonIndex: 93}, and {pokemonIndex: 103} into {pokemonIndex: 104}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 100,
+    "itemName": "Leaf Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0} and {pokemonIndex: 135}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 6} and {pokemonIndex: 135} into {pokemonIndex: 136}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 103,
+    "itemName": "Dusk Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0}, {pokemonIndex: 37}, and {pokemonIndex: 182}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 5}, {pokemonIndex: 37} into {pokemonIndex: 38}, and {pokemonIndex: 182} into {pokemonIndex: 183}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 104,
+    "itemName": "Shiny Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 45} and {pokemonIndex: 95}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 45} into {pokemonIndex: 46} and {pokemonIndex: 95} into {pokemonIndex: 96}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 105,
+    "itemName": "Dawn Stone",
+
+    "shortDescription": "Evolution item: Evolves {pokemonIndex: 0}, {pokemonIndex: 9}, and {pokemonIndex: 92}.",
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 4}, {pokemonIndex: 9} into {pokemonIndex: 11}, and {pokemonIndex: 92} into {pokemonIndex: 94}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  }
+]
