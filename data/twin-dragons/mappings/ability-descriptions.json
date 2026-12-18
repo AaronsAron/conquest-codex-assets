@@ -20,6 +20,16 @@
   },
 
   {
+    "abilityIndex": 77,
+    "abilityName": "Frighten",
+
+    "usesValue": true,
+
+    "shortDescription": "Start of its turn: -{value:decrease-opponent-movement-range} Range to enemies within two tiles for one turn.",
+    "longDescription": "At the start of this Pokemon's turn, any enemy Pokemon within two tiles has its movement Range lowered by {value:decrease-opponent-movement-range} (to a minimum of one before the snow movement penalty) until the end of its next turn."
+  },
+
+  {
     "abilityIndex": 80,
     "abilityName": "Confidence",
 
