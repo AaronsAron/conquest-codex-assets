@@ -136,7 +136,7 @@
     "usesValue": false,
 
     "shortDescription": "Ignores stat stage changes in other Pokemon.",
-    "longDescription": "This Pokemon ignores the stats changes of other Pokemon during accuracy checks and damage calculation. When this Pokémon attacks, the Defense stat stages of the target is ignored. When this Pokemon is targeted by an attack, the Accuracy and Attack stat stages of the attacking Pokémon are ignored."
+    "longDescription": "This Pokemon ignores the stats changes of other Pokemon during accuracy checks and damage calculation. When this Pokémon attacks, the Defense and Speed stat stages of the target are ignored. When this Pokemon is targeted by an attack, the Accuracy, Attack, and Speed stat stages of the attacking Pokémon are ignored."
   },
 
   {
