@@ -445,7 +445,7 @@
 
     "usesValue": false,
 
-    "shortDescription": "Once: when drops below 33.33% max HP: restores HP and sleeps.",
+    "shortDescription": "Once, when drops below 33.33% max HP: restores HP and sleeps.",
     "longDescription": "Once per battle, when the Pokemon drops below 33.33% of its max HP, its HP is restored and is put to sleep."
   },
 
