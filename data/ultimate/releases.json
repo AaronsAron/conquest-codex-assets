@@ -1,0 +1,732 @@
+{
+  "gameId": "ultimate",
+  "releases": [
+    {
+      "version": "4.0.4",
+      "date": "2026-03-31",
+      "changes": [
+        "Changed Pyroar from Male to Female.",
+        "Updated the battle animations for Pyroar-Female.",
+        "Updated all the icons for Pyroar-Female.",
+        "Corrected an icon for Charizard."
+      ]
+    },
+
+    {
+      "version": "4.0.3",
+      "date": "2025-08-02",
+      "changes": [
+        "Updated the battle animations for Nidoking and Swampert.",
+        "Added in-game text to the final battle in \"The Legend of Ransei\" to explain that it cannot currently be edited."
+      ]
+    },
+
+    {
+      "version": "4.0.2",
+      "date": "2025-06-27",
+      "changes": [
+        "Updated the battle animations for Basculegion-Male.",
+        "Updated all the icons for Basculegion-Male."
+      ]
+    },
+
+    {
+      "version": "4.0.1",
+      "date": "2025-06-22",
+      "changes": [
+        "Updated the battle animations for Slowking-Galar, Flapple, Garganacl, and Revavroom.",
+        "Updated all the icons for Slowking-Galar, Flapple, Garganacl, and Revavroom."
+      ]
+    },
+
+    {
+      "version": "4.0.0",
+      "date": "2025-06-01",
+      "changes": [
+        "Removed Rotom-Wash, Rotom-Frost, Rotom-Fan, and Rotom-Mow from the game.",
+        "Added Lanturn, Arctozolt, Kilowattrel, Electrode-Hisui to the game.",
+        "Removed Fire Spin, Leaf Storm, Surf, Volt Tackle, and Wood Hammer from the game.",
+        "Added Aerial Ace, Chloroblast, Dragon Claw, Fire Punch, and Grassy Glide to the game.",
+        "Raichu-Alola: Move changed from Volt Tackle to Thunderbolt.",
+        "Crobat: Move changed from Air Cutter to Aerial Ace.",
+        "Lapras: Move changed from Surf to Hydro Pump.",
+        "Kabtops: Move changed from Rock Slide to Stone Edge.",
+        "Aerodactyl: Move changed from Stone Edge to Rock Slide.",
+        "Delibird: Move changed from Air Slash to Aerial Ace.",
+        "Flygon: Move changed from Dragon Rush to Dragon Claw.",
+        "Salamence: Move changed from Dragon Rush to Dragon Claw.",
+        "Torterra: Move changed from Wood Hammer to Grassy Glide.",
+        "Bibarel: Move changed from Dive to Aqua Tail.",
+        "Darmanitan-Galar-Zen: Move changed from Fire Spin to Fire Punch.",
+        "Air Cutter: Range changed from Row to Two-tile column.",
+        "Aura Wheel: Range changed from Two ahead + Advance one tile to Chevron + Advance one tile.",
+        "Barb Barrage: Power changed from 32 to 40.",
+        "Ceaseless Edge: Effect changed from 50% chance to lower each target's Defense for one turn to If target is at or below half health, power is doubled.",
+        "Dragon Darts: Range changed from Row to Two-tile column two ahead.",
+        "Earthquake: Power changed from 46 to 42.",
+        "Electroweb: Range changed from Diamond two ahead to X-shape two ahead.",
+        "Dire Claw: Power changed from 40 to 46.",
+        "Drill Run: Accuracy changed from 100% to 95%.",
+        "Gunk Shot: Accuracy changed from 90% to 95%.",
+        "Head Smash: Accuracy changed from 95% to 90%.",
+        "Headlong Rush: Range changed from Chevron + Advance one tile to Two ahead + Advance one tile.",
+        "Hyperspace Hole: Range changed from Diamond two ahead + Advance two tiles to Two-tile column two ahead; Movement and startup animation changed.",
+        "Infestation: Power changed from 7 to 9.",
+        "Kowtow Cleave: Corrected attack range to adjacent chevron.",
+        "Last Respects: Power changed from 14 to 46; Range changed from Single tile to Adjacent diamond; Effect changed from Hits 2 to 5 times in one turn to No effect; Startup animation changed.",
+        "Mortal Spin: Power changed from 32 to 36.",
+        "Poltergeist: Power changed from 50 to 48.",
+        "Rage Fist: Power changed from 14 to 13.",
+        "Rock Slide: Accuracy changed from 95% to 90%.",
+        "Salt Cure: Power changed from 20 to 15; Effect changed from Hits twice in one turn + Has a 30% chance to lower each target's Defense for one turn to Hits twice in one turn + If target is at or below half health, power is doubled.",
+        "Shell Side Arm: Power changed from 44 to 46.",
+        "Sludge Bomb: Range changed from Column two ahead to X-shape two ahead.",
+        "Spectral Thief: Range changed from Diamond two ahead + Advance two tiles to Two-tile column; Projectile and impact animation changed.",
+        "Steel Wing: Animation: Movement animation changed.",
+        "Stone Edge: Accuracy changed from 85% to 80%.",
+        "Tri Attack: Power changed from 40 to 44.",
+        "Twineedle: Range changed from Two-tile column to Two-tile column two ahead.",
+        "Compassion: Effect changed from Restore 50 HP, cure status conditions, restore HP each turn to Cure status conditions, restore HP each turn.",
+        "Love & Honor: Duration changed from Four turns to One turn.",
+        "Motochika (Rank 1): Corrected Warrior Skill to Eagle Eye.",
+        "Gō: Warrior Skill changed from Convalesce to Fortify.",
+        "Tomonori: Warrior Skill changed from Fortify to Convalesce.",
+        "Ability of Kai's Arcanine in \"The Legend of Ransei\" changed from Hero to Intimidate.",
+        "Annihilape, Scyther, Aerodactyl, Heracross, Tyranitar, Slaking, Metagross, Rampardos, Basculegion, Darmanitan-Galar-Zen, Hydreigon, Tyrantrum, Goodra-Hisui, Kommo-o, and Gholdengo are now available in the wild in \"The Legend of Ransei.\"",
+        "Updated the in-game descriptions for Barb Barrage, Ceaseless Edge, and Infernal Parade.",
+        "Updated the Intro portrait for Slowking-Galar, Castform-Snowy, Rotom-Heat, Darmanitan-Galar-Zen, Zapdos-Galar, Regieleki, and Spectrier.",
+        "Updated the Default portrait for Slowking-Galar, Castform-Snowy, Rotom-Heat, Darmanitan-Galar-Zen, Zapdos-Galar, Regieleki, and Spectrier.",
+        "Updated the battle animations for Orbeetle and Deoxys-Normal.",
+        "Updated all the icons for Deoxys-Normal.",
+        "Added text at the start of the game alerting the player to not use passwords.",
+        "Corrected text during the tutorial which would sometimes reference the incorrect Pokémon and ability.",
+        "Corrected text during the tutorial in which Oichi would refer to Player's Pokémon as Bewear.",
+        "Corrected text during the Bandit event that would refer to Lilligant instead of Heracross.",
+        "Corrected text during the final battle in \"The Legend of Ransei\" in which Nobunaga would refer to Rayquaza instead of Zekrom.",
+        "Zekrom's picture now correctly appears instead of Rayquaza's during certain conversations with Nobunaga.",
+        "Corrected an issue that would sometimes cause the Gallery to freeze and unable to be exited."
+      ]
+    },
+
+    {
+      "version": "3.1.0",
+      "date": "2025-03-10",
+      "changes": [
+        "Muddy Water",
+        "Animation: Startup, projectile, and impact animation changed.",
+        "Convalesce: Duration changed from Three turns to One turn.",
+        "Soft Light: Duration changed from Three turns to One turn.",
+        "Terumoto: Warrior Skill changed from Added Bonus to Top Speed.",
+        "Updated all the icons for Armarouge.",
+        "Updated the battle animations for Armarouge."
+      ]
+    },
+
+    {
+      "version": "3.0.11",
+      "date": "2024-11-15",
+      "changes": [
+        "Updated the battle animations for Victini."
+      ]
+    },
+
+    {
+      "version": "3.0.10",
+      "date": "2024-08-28",
+      "changes": [
+        "Updated the battle animations for Pangoro and Chien-Pao."
+      ]
+    },
+
+    {
+      "version": "3.0.9",
+      "date": "2024-08-24",
+      "changes": [
+        "Updated all the icons for Meloetta-Aria.",
+        "Updated the battle animations for Raichu-Alola and Landorus-Therian."
+      ]
+    },
+
+    {
+      "version": "3.0.8",
+      "date": "2024-08-15",
+      "changes": [
+        "Updated all the icons for Chi-Yu.",
+        "Updated the battle animations for Obstagoon and Chi-Yu."
+      ]
+    },
+
+    {
+      "version": "3.0.7",
+      "date": "2024-05-21",
+      "changes": [
+        "Arbok now correctly has 165 Defense.",
+        "Urakusai is no longer present in \"The Legend of Ransei\". (Must start new game to take effect.)",
+        "Updated all the icons for Quaquaval.",
+        "Updated the battle animations for Annihilape, Slowking-Galar, and Quaquaval."
+      ]
+    },
+
+    {
+      "version": "3.0.6",
+      "date": "2024-03-28",
+      "changes": [
+        "Updated all the icons for Mudsdale.",
+        "Updated the battle animations for Mudsdale, Orbeetle, and Sandaconda."
+      ]
+    },
+
+    {
+      "version": "3.0.5",
+      "date": "2024-02-13",
+      "changes": [
+        "Updated the description of Ivory Grace.",
+        "Updated all the icons for Sneasler and Great Tusk.",
+        "Updated the battle animations for Sneasler and Great Tusk."
+      ]
+    },
+
+    {
+      "version": "3.0.4",
+      "date": "2024-02-05",
+      "changes": [
+        "Frosmoth now correctly has three Range.",
+        "Updated the battle animations for Annihilape and Morpeko-Full Belly."
+      ]
+    },
+
+    {
+      "version": "3.0.3",
+      "date": "2024-01-06",
+      "changes": [
+        "Updated all the icons for Sawsbuck-Spring and Accelgor.",
+        "Updated the battle animations for Accelgor."
+      ]
+    },
+
+    {
+      "version": "3.0.2",
+      "date": "2023-12-24",
+      "changes": [
+        "Masamune (Rank 1) can now correctly evolve outside of his own story.",
+        "Updated all the icons for Cyclizar and Glimmora.",
+        "Updated the battle animations for Cyclizar and Glimmora."
+      ]
+    },
+
+    {
+      "version": "3.0.1",
+      "date": "2023-12-04",
+      "changes": [
+        "Updated the battle animations for Trevenant and Gholdengo."
+      ]
+    },
+
+    {
+      "version": "3.0.0",
+      "date": "2023-12-01",
+      "changes": [
+        "Charizard: Ability 3 changed from Spirit to Last Bastion.",
+        "Raichu-Alola: HP changed from 230 to 250; Attack changed from 195 to 235; Defense changed from 155 to 160.",
+        "Tentacruel: Attack changed from 175 to 185.",
+        "Overqwil: Ability 3 changed from Wave Rider to Tenacity.",
+        "Ludicolo: Ability 3 changed from Gulp to Mood Maker.",
+        "Breloom: HP changed from 230 to 240.",
+        "Shedinja: Defense changed from 455 to 505.",
+        "Staraptor: Ability 3 changed from Run Up to Keen Eye.",
+        "Toxicroak: Attack changed from 217 to 237.",
+        "Dragalge: Ability 3 changed from Wave Rider to Shackle.",
+        "Heliolisk: Ability 3 changed from Sprint to Motor Drive.",
+        "Golisopod: Ability 2 changed from Vanguard to Tenacity.",
+        "Kommo-o: Ability 3 changed from Spirit to Thrust.",
+        "Sandaconda: Move changed from Sand Tomb to Scorching Sands.",
+        "Zapdos-Galar: Ability 1 changed from Spirit to Thrust.",
+        "Great Tusk: Ability 1 changed from Run Up to Thrust.",
+        "Bitter Blade: Power changed from 44 to 40.",
+        "Bleakwind Storm: Accuracy changed from 85% to 80%.",
+        "Dream Eater: Power changed from 42 to 44.",
+        "Gyro Ball: Power changed from 48 to 46.",
+        "Head Smash: Accuracy changed from 90% to 95%.",
+        "Horn Leech: Power changed from 40 to 44.",
+        "Hurricane: Accuracy changed from 85% to 80%.",
+        "Ice Ball: Power changed from 10 to 9.",
+        "Iron Head: Power changed from 40 to 44.",
+        "Leaf Storm: Accuracy changed from 90% to 100%.",
+        "Leech Life: Power changed from 40 to 44.",
+        "Make It Rain: Power changed from 52 to 54.",
+        "Meteor Mash: Accuracy changed from 90% to 100%.",
+        "Overheat: Accuracy changed from 90% to 100%.",
+        "Parabolic Charge: Power changed from 42 to 44.",
+        "Psycho Boost: Accuracy changed from 90% to 100%.",
+        "Sand Tomb: Accuracy changed from 90% to 85%.",
+        "Sandsear Storm: Accuracy changed from 85% to 80%.",
+        "Shadow Punch: Power changed from 40 to 44.",
+        "Sludge Bomb: Power changed from 44 to 46.",
+        "Steam Eruption: Accuracy changed from 95% to 90%.",
+        "Steel Wing: Accuracy changed from 95% to 100%.",
+        "Wildbolt Storm: Accuracy changed from 85% to 80%.",
+        "Zing Zap: Power changed from 40 to 44.",
+        "Blaze: Effect changed from Boosts Attack and Accuracy when HP is low to Boosts Attack when HP is low.",
+        "Frighten: Effect changed from Lowers Range and Speed of nearby enemies to Lowers Speed of nearby enemies.",
+        "Overgrow: Effect changed from Boosts Attack and Accuracy when HP is low to Boosts Attack when HP is low.",
+        "Swarm: Effect changed from Boosts Attack and Accuracy when HP is low to Boosts Attack when HP is low.",
+        "Torrent: Effect changed from Boosts Attack and Accuracy when HP is low to Boosts Attack when HP is low.",
+        "Updated the in-game descriptions for Barb Barrage, Infernal Parade, and Spirit.",
+        "Enemy Warriors have been updated to have their Pokémon have the new abilities when needed.",
+        "Urakusai has been moved from Aurora to Fontaine in \"The Legend of Ransei.\" (Must start new game to take effect.)",
+        "Crobat, Rhyperior, Porygon-Z, Weavile, Sneasler, Mamoswine, Infernape, Krookodile, Haxorus, Golisopod, and Meowscarada are now available in the wild in \"The Legend of Ransei.\"",
+        "Walrein is no longer available in the wild in \"The Legend of Ransei.\"",
+        "Updated all the icons for Trevenant and Gholdengo.",
+        "Updated the battle animations for Trevenant and Gholdengo."
+      ]
+    },
+
+    {
+      "version": "2.6.0",
+      "date": "2023-11-20",
+      "changes": [
+        "Dragalge: Attack changed from 235 to 255.",
+        "Goodra-Hisui: HP changed from 290 to 270; Speed changed from 135 to 125.",
+        "Armor Cannon: Power changed from 50 to 48.",
+        "Bleakwind Storm: Accuracy changed from 90% to 85%.",
+        "Blue Flare: Power changed from 54 to 48; Range changed from Three-tile column to Two-tile column.",
+        "Bolt Strike: Power changed from 54 to 48.",
+        "Brave Bird: Power changed from 52 to 50.",
+        "Clanging Scales: Power changed from 50 to 48.",
+        "Close Combat: Power changed from 50 to 48.",
+        "Flare Blitz: Power changed from 52 to 50.",
+        "Flying Press: Power changed from 48 to 46.",
+        "Glaive Rush: Power changed from 52 to 50.",
+        "Head Smash: Power changed from 52 to 50.",
+        "Headlong Rush: Power changed from 50 to 48.",
+        "Heavy Slam: Power changed from 48 to 46.",
+        "Hurricane: Power changed from 50 to 48.",
+        "Magma Storm: Accuracy changed from 90% to 85%.",
+        "Sandsear Storm: Accuracy changed from 90% to 85%.",
+        "Searing Shot: Power changed from 48 to 44.",
+        "Steam Eruption: Power changed from 50 to 48.",
+        "Volt Tackle: Power changed from 52 to 50.",
+        "Wave Crash: Power changed from 52 to 50.",
+        "Weather Ball: Power changed from 48 to 46.",
+        "Wildbolt Storm: Accuracy changed from 90% to 85%.",
+        "Wood Hammer: Power changed from 52 to 50."
+      ]
+    },
+
+    {
+      "version": "2.5.0",
+      "date": "2023-11-18",
+      "changes": [
+        "Honchkrow: Defense changed from 124 to 109.",
+        "Drifblim: Defense changed from 108 to 103.",
+        "Toxicroak: Defense changed from 135 to 140.",
+        "Zoroark-Hisui: HP changed from 230 to 220; Defense changed from 135 to 125.",
+        "Galvantula: Attack changed from 219 to 199; Defense changed from 145 to 135.",
+        "Salazzle: Defense changed from 130 to 125.",
+        "Togedemaru: Defense changed from 156 to 151.",
+        "Gunk Shot: Accuracy changed from 85% to 90%.",
+        "Magma Storm: Power changed from 8 to 7.",
+        "Relic Song: Power changed from 44 to 46.",
+        "X-Scissor: Power changed from 40 to 44."
+      ]
+    },
+
+    {
+      "version": "2.4.0",
+      "date": "2023-11-03",
+      "changes": [
+        "Sky Uppercut is removed from the game and replaced with Mach Punch.",
+        "Breloom: Move changed from Sky Uppercut to Mach Punch.",
+        "Honchkrow: Defense changed from 109 to 124.",
+        "Skarmory: Defense changed from 225 to 215.",
+        "Shedinja: Defense changed from 365 to 455; Speed changed from 105 to 85.",
+        "Drifblim: Defense changed from 103 to 108.",
+        "Zoroark-Hisui: Attack changed from 245 to 255; Defense changed from 125 to 135; Speed changed from 215 to 225.",
+        "Galvantula: Attack changed from 199 to 219; Defense changed from 135 to 145.",
+        "Salazzle: Defense changed from 125 to 130.",
+        "Togedemaru: Defense changed from 151 to 156.",
+        "Bitter Malice: Power changed from 32 to 40; Effect changed from 30% chance to burn each target + Double power if target has major status ailment to Lowers each target's Attack for one turn.",
+        "Dragon Darts: Power changed from 22 to 20.",
+        "Fury Cutter: Power changed from 7 to 9.",
+        "Ice Ball: Power changed from 14 to 10.",
+        "Magma Storm: Power changed from 9 to 8.",
+        "Relic Song: Power changed from 48 to 44.",
+        "Effect Spore no longer gives the Pokémon's move the chance to poison or paralyze the target."
+      ]
+    },
+
+    {
+      "version": "2.3.0",
+      "date": "2023-10-25",
+      "changes": [
+        "Crobat, Arcanine-Hisui, Scyther, Weavile, Skarmory, Infernape, Staraptor, Garchomp, Lucario, Accelgor, Golurk, Greninja, Dragapult, Cyclizar, Zapdos-Galar, Dragonite, Latios, Deoxys-Normal, Cobalion, Virizion, Tornadus-Therian, Thundurus-Therian, Landorus-Therian, Keldeo-Ordinary, Genesect, and Arceus:\tRange: 4 → 3.",
+        "Skarmory: Defense changed from 215 to 225.",
+        "Tropius: HP changed from 328 to 348.",
+        "Marksman now also gives attacks a 20% flinch chance in addition to a boosted critical hit rate.",
+        "Salamence now correctly has three range.",
+        "Fixed a typo in Heliolisk's name.",
+        "Updated all the icons for Crabominable, Dragapult, and Lokix.",
+        "Updated the battle animations for Dragapult."
+      ]
+    },
+
+    {
+      "version": "2.2.0",
+      "date": "2023-10-23",
+      "changes": [
+        "Dream Eater: Power changed from 40 to 42.",
+        "Giga Drain: Power changed from 40 to 44.",
+        "Parabolic Charge: Power changed from 40 to 42.",
+        "Dark Pulse, Dragon Pulse, Flamethrower, Gunk Shot, Hydro Pump, Ice Beam, Stone Edge, and Twin Beam: Range changed from Three-tile column to Two-tile column.",
+        "Thunder Cage's accuracy is now correctly 90% instead of 85%.",
+        "Snarl's range is now correctly row two ahead instead of ring adjacent.",
+        "Giga Impact now properly triggers its secondary effects of making the user unable to move or attack the turn after successfully hitting.",
+        "Updated the battle animations for Crabominable and Lokix."
+      ]
+    },
+
+    {
+      "version": "2.1.0",
+      "date": "2023-10-10",
+      "changes": [
+        "Dragapult range decreased from 4 to 3.",
+        "The game has a new title card.",
+        "Pugilis map has been modified so that there is a path into the ring from all four sides, and the paths are now multiple tiles wide. There are also more steps around the outside to help return to the ring more quickly.",
+        "Spirit no longer boosts the Pokémon's Attack, and now only fully restores HP. The animation still shows the Pokémon's Attack being boosted, but this is purely aesthetic now.",
+        "Motonari now has a 5% max link with Greninja and Motochika now has a 5% max link with Darmanitan-Galar-Zen. This is to prevent the Warriors from becoming unusable under specific circumstances.",
+        "Updated all the icons for Gliscor, Skarmory, Cradily, and Greninja.",
+        "Updated the battle animations for Gliscor, Skarmory, Cradily, Greninja, and Virizion."
+      ]
+    },
+
+    {
+      "version": "2.0.3",
+      "date": "2023-10-07",
+      "changes": [
+        "Updated the battle animations for Manaphy."
+      ]
+    },
+
+    {
+      "version": "2.0.2",
+      "date": "2023-10-07",
+      "changes": [
+        "Changed the battle idle motion of Celebi from Float to Grounded. Changed the battle idle motion for Manaphy from Grounded to Float.",
+        "Updated the small overworld menu sprite for Ceruledge.",
+        "Updated all the icons for Deoxys-Normal, Heatran, and Manaphy.",
+        "Updated the battle animations for Meloetta-Aria, Kommo-o, Deoxys-Normal, Heatran, Manaphy, Shaymin-Sky, Victini, Cobalion, Virizion, Keldeo-Ordinary, Genesect, Hoopa-Confined, Buzzwole, Kartana, Marshadow, Naganadel, and Spectrier."
+      ]
+    },
+
+    {
+      "version": "2.0.1",
+      "date": "2023-10-02",
+      "changes": [
+        "Updated all the icons for Kommo-o, Darkrai, Ceruledge, and Celebi.",
+        "Updated the battle animations for Goodra-Hisui, Incineroar, Lycanroc-Midday, Turtonator, Togedemaru, Kommo-o, Flapple, Darkrai, Pawmot, Ceruledge, and Celebi."
+      ]
+    },
+
+    {
+      "version": "2.0.0",
+      "date": "2023-09-30",
+      "changes": [
+        "Avia map has been completely reworked to hopefully provide a better and more challenging experience. The AI shouldn't get absolutely destroyed when defending.",
+        "Cragspur map has the left boulder on the North hill removed. This fixes the issue in \"The Legend of Ransei\" where Kai's Arcanine-Hisui moves onto the same tile as the left boulder when attacking the middle boulder on the first turn due to the attack being scripted.",
+        "The Farm and Ravine in Aurora In \"The Legend of Ransei\" are now Level 1 instead of Level 3, but all of the correct Pokémon still spawn there. This fixes the issue with the Kingdra spawning out of bounds during the tutorial and making the battle unwinnable.",
+        "Updated the text at the start of the tutorial battle against the Kingdra in \"The Legend of Ransei\" now that it is no longer unwinnable.",
+        "Mitsunari, Kiyomasa, and Masanori added as Free Warriors in Yaksha in Defeat Nobunaga stories. (Must start new story to take effect.)",
+        "Muneshige now correctly has Tornadus-Therian instead of Scyther in \"Two Heroes of Ransei.\" (Must start new story to take effect.)",
+        "Removed Takeyoshi from \"Two Heroes of Ransei.\" (Must start new story to take effect.)",
+        "Kowtow Cleave range changed from Row to Chevron.",
+        "Darkest Lariat range changed from Adjacent ring to Chevron + Advance one tile.",
+        "Updated the catch rate of all Pokémon.",
+        "Updated the battle animations for Goodra-Hisui, Incineroar, and Lycanroc-Midday."
+      ]
+    },
+
+    {
+      "version": "1.2.0",
+      "date": "2023-09-18",
+      "changes": [
+        "A doorway has been added to the bottom-middle wall in Viperia to allow for more freedom of movement.",
+        "The starting spawns for the attacking army have been moved in Viperia, with three Pokémon now spawning on each side, to hopefully create more interesting gameplay."
+      ]
+    },
+
+    {
+      "version": "1.1.0",
+      "date": "2023-09-07",
+      "changes": [
+        "The banners in Viperia have been removed, and Viperia has been changed from a \"Claim All Banners\" map to a \"Defeat All Enemies\" map.",
+        "The number of turns in Viperia has been increased from 15 to 20.",
+        "The enemy warriors in \"Two Heroes of Ransei\" have been completely reworked to provide a more challenging experience. (Must start new story to take effect.)",
+        "Muneshige now correctly has Tornadus-Therian instead of Scyther in \"Two Heroes of Ransei.\" (Must start new story to take effect.)",
+        "Shigezane now correctly has Scyther instead of Tornadus-Therian in \"Two Heroes of Ransei.\" (Must start new story to take effect.)",
+        "Updated the small overworld menu sprite for Pawmot.",
+        "Updated all the icons for Greninja and Chi-Yu.",
+        "Updated the battle animations for Sandslash-Alola, Tentacruel, Magnezone, Exeggutor-Kanto, Kingdra, Porygon-Z, Kabutops, Aerodactyl, Typhlosion-Hisui, Ariados, Yanmega, Honchkrow, Gliscor, Cursola, Delibird, Skarmory, Ludicolo, Shiftry, Slaking, Shedinja, Aggron, Camerupt, Flygon, Lunatone, Solrock, Cradily, Castform-Snowy, Tropius, Torterra, Kricketune, Rampardos, Wormadam-Sandy, Gastrodon-East Sea, Bronzong, Abomasnow, Zoroark-Hisui, Sawsbuck-Spring, Stunfisk-Unova, Greninja, Malamar, Dragalge, Noivern, Decidueye-Alola, Turtonator, Pawmot, Kingambit, and Chi-Yu."
+      ]
+    },
+
+    {
+      "version": "1.0.27",
+      "date": "2023-08-29",
+      "changes": [
+        "Yoshiaki has been added as a Free Warrior in Unite Ransei stories to make him easier to obtain. (Must start new story to take effect.)",
+        "Removed the Reshiram event password from the description of \"Happily Ever After\" since Reshiram can be found normally in the wild anyways. The password still works if you want to use it, it is just no longer given to you in-game.",
+        "Updated all the icons for Annihilape, Quaquaval, Pawmot, Garganacl, Cyclizar, Gholdengo, Kingambit, Great Tusk, and Chien-Pao.",
+        "Updated the battle animations for Annihilape, Rampardos, Gastrodon-East Sea, Abomasnow, Pawmot, Garganacl, Gholdengo, Great Tusk, and Chien-Pao.",
+        "Added battle animations for Kingambit."
+      ]
+    },
+
+    {
+      "version": "1.0.26",
+      "date": "2023-08-25",
+      "changes": [
+        "Updated the battle animations for Castform-Snowy, Tropius, Torterra, Kricketune, Wormadam-Sandy, and Sawsbuck-Spring."
+      ]
+    },
+
+    {
+      "version": "1.0.25",
+      "date": "2023-08-21",
+      "changes": [
+        "Fixed a typo in Celebrate's description.",
+        "The names of Scorching Sands, Ceaseless Edge, Bleakwind Storm, and Hyperspace Hole have been shortened to fit within the text box and prevent the game from possibly softlocking when looking in the Gallery.",
+        "Updated all the icons for Samurott-Hisui.",
+        "Updated the battle animations for Camerupt, Flygon, Claydol, and Cradily."
+      ]
+    },
+
+    {
+      "version": "1.0.24",
+      "date": "2023-08-12",
+      "changes": [
+        "Updated all the icons for Gliscor and Shedinja.",
+        "Updated the battle animations for Gliscor, Delibird, Skarmory, Swampert, Shiftry, Slaking, Shedinja, Lunatone, and Solrock."
+      ]
+    },
+
+    {
+      "version": "1.0.23",
+      "date": "2023-08-11",
+      "changes": [
+        "Chi-Yu now spawns in Cragspur instead of Yaksha in Ninja stories.",
+        "Darkrai now spawns in Yaksha in Ninja stories.",
+        "Updated all the icons for Gliscor.",
+        "Updated the battle animations for Yanmega, Honchkrow, Gliscor, Shiftry, and Camerupt."
+      ]
+    },
+
+    {
+      "version": "1.0.22",
+      "date": "2023-08-08",
+      "changes": [
+        "Garganacl now correctly spawns in Cragspur in all stories.",
+        "Changed the battle idle motion for Gyarados, Porygon-Z, and Flygon from Float to Grounded.",
+        "Updated all the icons for Aerodactyl.",
+        "Updated the battle animations for Aerodactyl, Typhlosion-Hisui, Flygon, and Bronzong."
+      ]
+    },
+
+    {
+      "version": "1.0.21",
+      "date": "2023-08-06",
+      "changes": [
+        "Reshiram now correctly spawns in Ignis in Unite Ransei stories.",
+        "Zekrom now correctly spawns in Dragnor in Unite Ransei stories.",
+        "Hyperspace Hole now correctly moves the user forward two tiles.",
+        "The battle animations for Exeggutor-Kanto now face the correct direction.",
+        "Updated the battle animations for Porygon-Z, Kabutops, Ariados, Overqwil, and Ludicolo."
+      ]
+    },
+
+    {
+      "version": "1.0.20",
+      "date": "2023-08-03",
+      "changes": [
+        "Fixed an issue with the Illusio map that would cause Kanetsugu's Starmie to move out of bounds at the start of the battle the first time you invaded Illusio in \"The Legend of Ransei\".",
+        "Kanbei's Warrior Skill is changed from Extinguish to Strategist. Extinguish doesn't really work in vanilla Conquest, so I changed the effect for Ultimate to try and make it work. However, it still is not working, so it must coded strangely and cannot function properly.",
+        "Mitsuhide (Rank 1) now correctly ranks up into Mitsuhide (Rank 2) when at 60% link instead of 70% link.",
+        "Updated the battle animations for Sandslash-Alola, Magnezone, Exeggutor-Kanto, and Kingdra."
+      ]
+    },
+
+    {
+      "version": "1.0.19",
+      "date": "2023-07-31",
+      "changes": [
+        "Ginchiyo (Rank 1) now correctly ranks up into Ginchiyo (Rank 2) when partnered with Pawmot or Thunderus-Therian instead of Kabutops or Aerodactyl.",
+        "Updated the battle animations for Raichu-Alola, Sandslash-Alola, Nidoking, Tentacruel, and Dracozolt."
+      ]
+    },
+
+    {
+      "version": "1.0.18",
+      "date": "2023-07-28",
+      "changes": [
+        "Arceus now correctly spawns in Aurora in Collect 100 Pokémon stories. (This fixes the issue mentioned in the previous update. Turns out it wasn't hardcoded, but a separate issue!)",
+        "Updated the battle animations for Slowbro-Galar, Slowking-Galar, Samurott-Hisui, and Flapple.",
+        "Added battle animations for Dracozolt, Quaquaval, Cyclizar, Zapdos-Galar, Thundurus-Therian, Landorus-Therian, Volcanion, Kartana, Marshadow, Naganadel, Regieleki, and Chien-Pao."
+      ]
+    },
+
+    {
+      "version": "1.0.17",
+      "date": "2023-07-14",
+      "changes": [
+        "Fūrin Kazan has some hardcoded properties of which I was previously unaware, making its current effect incorrectly lower the Defense of your army instead of the enemy army. Because of this, its effect is being changed from \"lowers the Defense of all enemy Pokémon for one turn\" to \"boosts the Attack of all allied Pokémon for one turn\".",
+        "Arceus is seemingly hardcoded not to spawn as a normal Pokémon. Currently it is set to spawn in Aurora in Collect 100 Pokémon stories, and I will continue to leave it as such (so technically there has been no change to gameplay), but since it has yet to be found, I removing from the documentation that Arceus can be found this way. It can still be found the vanilla way in \"Two Heroes of Ransei\".",
+        "Fire Lash (Rank 5) now correctly lowers the target's Defense instead of the user's.",
+        "Naomasa now has the correct type specialty of Poison/Steel instead of Fire/Poison.",
+        "Naomasa now correctly has Dubwool instead of Blaziken in Kenshin vs Shingen stories. (Must start new story to take effect.)",
+        "Katsu now correctly has Roserade instead of Reshiram in Ninja stories. (Must start new story to take effect.)",
+        "Updated the battle animations for Basculegion-Male.",
+        "Added battle animations for Sawsbuck-Spring, Centiskorch, Garganacl, Armarouge, Revavroom, Glimmora, Gholdengo, Latios, and Tornadus-Therian."
+      ]
+    },
+
+    {
+      "version": "1.0.16",
+      "date": "2023-06-25",
+      "changes": [
+        "Added battle animations for Tropius, Goodra-Hisui, Mudsdale, Dubwool, Flapple, Sandaconda, Morpeko-Full Belly, Great Tusk, and Chi-Yu."
+      ]
+    },
+
+    {
+      "version": "1.0.15",
+      "date": "2023-06-14",
+      "changes": [
+        "Yukimasa now correctly has Glaceon instead of Nidoking in Junior Warlord stories. (Must start new story to take effect.)",
+        "A few tiles on Nixtorm, Floating Rock 2, Floating Rock 3, and Sky Garden 2 maps have been visually updated to correctly match their properties.",
+        "The back-facing battle animations for Ursaluna now face the correct direction.",
+        "Added battle animations for Annihilape, Mr. Rime, Sneasler, Obstagoon, Rotom-Heat, Rotom-Wash, Rotom-Frost, Rotom-Fan, Basculegion-Male (front sprites only), Darmanitan-Galar-Zen, Klinklang, Accelgor, Pyroar-Male, Pangoro, Dragalge, Trevenant, and Orbeetle."
+      ]
+    },
+
+    {
+      "version": "1.0.14",
+      "date": "2023-06-13",
+      "changes": [
+        "Added battle animations for Ursaluna."
+      ]
+    },
+
+    {
+      "version": "1.0.13",
+      "date": "2023-06-12",
+      "changes": [
+        "Nidoking's small overworld menu sprite is no longer one pixel too tall.",
+        "Changed the max link of all Perfect Links (excluding the Eeveelutions) from 99% to 100% because the repeating text bug should no longer apply in these cases."
+      ]
+    },
+
+    {
+      "version": "1.0.12",
+      "date": "2023-06-10",
+      "changes": [
+        "Added battle animations for Arcanine-Hisui, Bewear, Shaymin-Sky, and Victini."
+      ]
+    },
+
+    {
+      "version": "1.0.11",
+      "date": "2023-05-28",
+      "changes": [
+        "Giga Impact now correctly moves the user forward one tile."
+      ]
+    },
+
+    {
+      "version": "1.0.10",
+      "date": "2023-05-28",
+      "changes": [
+        "Kiyomasa and Masanori now correctly have Shiftry and Krookodile in \"Not Worth Fighting Over...\" stories. (Must start new story to take effect.)"
+      ]
+    },
+
+    {
+      "version": "1.0.9",
+      "date": "2023-05-28",
+      "changes": [
+        "Ability of Narimasa's Ursaluna in \"The Legend of Ransei\" changed from Guts to Perception. (Must start new game to take effect.)"
+      ]
+    },
+
+    {
+      "version": "1.0.8",
+      "date": "2023-05-28",
+      "changes": [
+        "Illusio map now functions correctly."
+      ]
+    },
+
+    {
+      "version": "1.0.7",
+      "date": "2023-05-28",
+      "changes": [
+        "Nobunaga Rank 2's max link with Garchomp is changed from 75% → 80%."
+      ]
+    },
+
+    {
+      "version": "1.0.6",
+      "date": "2023-05-28",
+      "changes": [
+        "Dawn Stone is no longer purchasable from Wandering Merchants."
+      ]
+    },
+
+    {
+      "version": "1.0.5",
+      "date": "2023-05-28",
+      "changes": [
+        "Drill Run no longer messes up the placement of the user (Rhyperior still seems to be a bit buggy?)."
+      ]
+    },
+
+    {
+      "version": "1.0.4",
+      "date": "2023-05-27",
+      "changes": [
+        "Darkest Lariat is now correctly Dark-type instead of Normal-type.",
+        "Froslass is now correctly Ice/Ghost instead of Ice/Water."
+      ]
+    },
+
+    {
+      "version": "1.0.3",
+      "date": "2023-05-27",
+      "changes": [
+        "Flying Press now correctly moves the user forward two tiles."
+      ]
+    },
+
+    {
+      "version": "1.0.2",
+      "date": "2023-05-27",
+      "changes": [
+        "Okuni, Ranmaru, and Keiji's story now unlock without needing a password after completing \"The Legend of Ransei\"."
+      ]
+    },
+
+    {
+      "version": "1.0.1",
+      "date": "2023-05-27",
+      "changes": [
+        "Increased starting link of Player's non-Vaporeon Eeveelutions from 16% to 17% so that you can immediately fight Ignis in \"The Legend of Ransei\" if you switch your starter."
+      ]
+    },
+
+    {
+      "version": "1.0.0",
+      "date": "2023-05-27",
+      "changes": [
+        "Initial Release"
+      ]
+    }
+  ]
+}

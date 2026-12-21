@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "_documentation": {
+    "description": "Shared installation guidance for supported Pokémon Conquest ROM hacks. The selected game supplies its own patch downloads, source-ROM requirements, and availability of installation methods.",
+    "usage": "Display methods as compact expandable sections. Show a method only when supported for the selected game. Do not substitute a different game’s patch or ROM requirements.",
+    "gameSpecificFields": "Store compatible source ROM identification/checksums, supported methods, release download links, and verified save compatibility separately in game-specific release metadata.",
+    "safety": "The website does not provide original or prepatched ROM files. Users must provide their own compatible game copy."
+  },
+  "introduction": "Choose an installation method below. Download the patch for the ROM hack and version you want, and use your own compatible Pokémon Conquest ROM. Keep an untouched backup of the original ROM before patching.",
+  "methods": [
+    {
+      "id": "ranseilink",
+      "name": "RanseiLink",
+      "subtitle": "Recommended for Windows users with an RLMOD patch.",
+      "requirements": [
+        "A Windows PC with RanseiLink installed.",
+        "The selected ROM hack’s .rlmod patch file.",
+        "An unchanged, compatible Pokémon Conquest ROM that you provide yourself."
+      ],
+      "steps": [
+        "Download the RLMOD patch for your selected game and release from Conquest Codex.",
+        "Install and open RanseiLink, then choose “Import Mod”.",
+        "Drag the .rlmod file into the import window or choose it with the file picker, then select “Import”.",
+        "If prompted or if the mod uses custom sprites, select “Populate Graphics Defaults” and provide an unchanged copy of the original ROM. This setup is normally needed only once.",
+        "Find the imported mod in RanseiLink, right-click it, and select “Patch rom with mod”.",
+        "Provide a compatible copy of your original ROM. Keep a separate untouched backup because RanseiLink modifies the file you select.",
+        "Enable “Include sprites in patch” to include the mod’s sprite changes, then select “Apply”.",
+        "After patching completes, open the patched ROM in your preferred compatible emulator or on supported hardware."
+      ],
+      "notes": [
+        "RanseiLink is the patching tool; the RLMOD contains the ROM hack changes, not a complete game ROM.",
+        "You can transfer the resulting patched ROM to another device you own, subject to applicable law and device compatibility.",
+        "Do not patch an already modified ROM unless the selected release explicitly instructs you to."
+      ],
+      "troubleshooting": [
+        "If custom sprites are missing or patching fails due to graphics resources, check that Graphics Defaults were populated using an unchanged ROM.",
+        "If the mod fails to import, confirm you downloaded the correct RLMOD and are using a compatible RanseiLink release."
+      ],
+      "resources": [
+        {
+          "label": "Official RanseiLink import and patching guide",
+          "url": "https://ransei.link/getting-started/mod-import/"
+        }
+      ]
+    },
+    {
+      "id": "xdelta",
+      "name": "xdelta",
+      "subtitle": "Apply an xdelta patch in a compatible browser-based patcher.",
+      "requirements": [
+        "The selected ROM hack’s .xdelta patch file.",
+        "An unchanged source ROM matching the requirements specified for that particular patch.",
+        "A compatible browser and enough available device memory/storage."
+      ],
+      "steps": [
+        "Download the xdelta patch for your selected game and release from Conquest Codex.",
+        "Open the browser-based xdelta patcher linked below.",
+        "Under “Source File”, choose your own unchanged Pokémon Conquest ROM that matches the selected release’s source requirements.",
+        "Under “Patch File”, choose the downloaded .xdelta patch.",
+        "Select “Apply Patch” and wait for processing to finish.",
+        "Save the resulting patched ROM and open it with a compatible emulator or supported device."
+      ],
+      "notes": [
+        "The original ROM is not provided by Conquest Codex.",
+        "The source ROM must match the patch’s required revision; a different region or revision may fail or produce an unusable result.",
+        "Browser compatibility and memory limits vary by device. If this method fails, try RanseiLink on Windows when available."
+      ],
+      "troubleshooting": [
+        "If patching fails, confirm that the selected ROM is unchanged and matches the game-specific source requirements.",
+        "Make sure the patch file belongs to the selected ROM hack and version; do not use an RLMOD in the xdelta patcher."
+      ],
+      "resources": [
+        {
+          "label": "Browser-based xdelta patcher",
+          "url": "https://kotcrab.github.io/xdelta-wasm/"
+        }
+      ]
+    },
+    {
+      "id": "hackdex",
+      "name": "HackDex",
+      "subtitle": "Browser-based installation for ROM hacks available on HackDex.",
+      "requirements": [
+        "A ROM hack that is explicitly supported on HackDex.",
+        "Your own compatible Pokémon Conquest ROM, matching HackDex’s stated requirements.",
+        "An internet connection and a supported browser."
+      ],
+      "steps": [
+        "Open the HackDex page linked for the selected ROM hack. Only use this method if that game is listed as supported.",
+        "Review the game’s patch requirements and any notices on HackDex.",
+        "Follow HackDex’s download/consent prompts and choose its patching option.",
+        "Provide your compatible original ROM when prompted.",
+        "Complete the patching process and save the resulting patched ROM."
+      ],
+      "notes": [
+        "HackDex availability is game-specific. Do not assume Ultimate, Reconquered, and Twin Dragons are all available there.",
+        "HackDex may use its own hosted patch version; confirm that it matches the version you intend to play."
+      ],
+      "troubleshooting": [
+        "If the game is not listed or the hosted version differs from Conquest Codex’s documented version, use the provided RLMOD or xdelta download instead."
+      ],
+      "resources": []
+    }
+  ],
+  "updating": {
+    "title": "Updating an installed ROM hack",
+    "steps": [
+      "Download the patch for the new version and review its release notes for compatibility or save-migration requirements.",
+      "Start with a fresh, unchanged compatible ROM and apply the new patch using one of the supported methods.",
+      "Back up your existing save file before switching versions. Transfer or import the save only if the ROM hack’s release notes confirm compatibility."
+    ],
+    "notes": [
+      "Do not assume that all updates preserve save compatibility.",
+      "Do not overwrite your only unchanged original ROM."
+    ]
+  },
+  "help": {
+    "text": "If you have trouble patching a ROM hack, ask for help in the Conquest Codex Discord. Include the ROM hack name, version, installation method, and exact error message. Do not upload or share copyrighted ROM files.",
+    "label": "Conquest Codex Discord",
+    "url": "https://discord.gg/hUcWA6YA22"
+  }
+}

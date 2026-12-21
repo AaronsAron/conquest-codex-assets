@@ -1,0 +1,1268 @@
+{
+  "gameId": "twin-dragons",
+  "releases": [
+    {
+      "version": "3.0.2",
+      "date": "2026-04-20",
+      "changes": [
+        "Shiny-ness has been reverted."
+      ],
+      "balanceChanges": [
+        "Chilling Water damage and accuracy slightly increased."
+      ]
+    },
+
+    {
+      "version": "3.0.1",
+      "date": "2026-04-01",
+      "changes": [
+        "Made everything “shinier”",
+        "Spawn points have been changed on Spectra to prevent an exploit certain opponent team compositions could make that would allow them to win on turn 1 at seemingly random chance",
+        "Spawn points have been changed on Valora to stop part of a visual glitch from occurring",
+        "Some members of Nobunaga's Army in The Legend of Ransei have become Rank II with their Pokemon now evolved if they weren't already, with link lowered significantly to compensate",
+        "Spectra is no longer a banner map."
+      ],
+      "balanceChanges": [
+        "Hex damage increased",
+        "Spirit Shackle damage increased",
+        "Blizzard damage greatly decreased",
+        "Weavile range changed to 3",
+        "Glaceon range changed to 4",
+        "Vaporeon range increased to 4",
+        "Leafeon range increased to 5",
+        "Trailblaze power decreased",
+        "litwick range changed to 4",
+        "Chandelure range changed to 5",
+        "Inferno Parade accuracy increased",
+        "Parting Shot power increased",
+        "Haxorus range changed to 4",
+        "Mismagius range changed to 4",
+        "Cubchoo and Beartic range changed to 5",
+        "Machoke range changed to 4",
+        "Dragon Ascent damage increased",
+        "Chloroblast damage increased",
+        "Darmanitan range changed to 5",
+        "Chevron range no longer hits the user",
+        "Brave Bird’s drawback has been changed from recoil to Hi Jump Kick styled recoil, and power and accuracy have risen",
+        "Bouncy Bubble now has a flinch chance for the non-100% version.",
+        "Dragon Ascent power lowered significantly, but accuracy raised, and move now lowers user and opponent Defense upon contact",
+        "Chloroblast power significantly lowered but accuracy increased, Defense drop has been changed to a Range drop, and Lilligant has been changed to 3 Range",
+        "Close Combat power slightly increased, and now hits 2-5 times rather than 2-3 (4-5 if 100%)",
+        "Nerfed Cunning to 2 turns, but crit chance raised"
+      ]
+    },
+
+    {
+      "version": "3.0.0",
+      "date": "2026-01-10",
+      "changes": [
+        "Eternal Haunt renamed to Destiny Bond",
+        "Blossom Shower renamed to Petal Dance",
+        "Storm Blow renamed to Submission",
+        "Whirling Surf renamed to Chilling Water",
+        "Equipment Items that raise Warrior Stats are higher than before",
+        "Story Dialogue in Pugilis and Violight slightly altered to fit the characters that reside there more",
+        "Neo Valora has been completely reworked functionally. It has been returned to a map that has a win condition of collecting and holding all banners, but the camera detection range has both changed to be the two spaces ahead of it but also have been moved to the middle, and now only move you to the electrical buttons. Lift locations and jump pad destinations have also been entirely reworked. As such, the map is back to 28 turns. Lightning now also strikes respective bottom layer sections.",
+        "Viperia spawns for the attacker are more spread out.",
+        "Nobunaga now gets the Eevee Line as a 99% link",
+        "Level 1 wild areas are 8 turns, and Level 3 wild areas are now 18 turns",
+        "All levels of wild areas can be found in The Legend of Ransei",
+        "Neo Sky Garden Lv. 3 has been added. It is a 15x15 map with pathways on all four sides that open and close every other turn, with jump pads allowing you to get from one side to the other with relative ease– but can easily be blocked off, as well. As it is a wild area, it has no special battle winning conditions.",
+        "Documentation of the Detailed Info Source has been completely overhauled from the ground up and has also had some welcome new additions."
+      ],
+      "balanceChanges": [
+        "Fake Out accuracy nerf",
+        "Judgment damage increase",
+        "Bouncy Bubble healing increase, damage decrease",
+        "Pinion Blitz damage decrease",
+        "Quick Attack damage increase",
+        "Boomburst damage and accuracy increase",
+        "Ember burn chance doubled",
+        "Volcarona Range increased",
+        "Incinerate burn chance doubled, power decreased",
+        "Burning Envy has changed to Mystical Fire, a Cross ranged move that moves the user two spaces forward and lowers the Attack stat of opponents.",
+        "Changed Spark into hitting two spaces ahead and moving the user one space forward, and may lower Speed",
+        "Electroweb can no longer lower Speed",
+        "Infestation has been changed to Luna Mirror, a move that uses the Attack stat of the opponent and deals double damage if the target has already been attacked. It is currently on Kirlia and Gothorita.",
+        "Lowered Power of Rock Wrecker",
+        "Fiery Wrath is now Row3Ahead (Unused_6) and power lowered significantly",
+        "Replaced low paralysis causing chance with decently high speed lowering chance on Supercell Slam",
+        "Flaaffy Electro Ball -> Thunderbolt, Joltik Infestation -> Electro Ball, Electro Ball Power and Accuracy lowered, but raises Speed on hit",
+        "Absorb healing% goes up significantly",
+        "Vine Whip damage goes up significantly",
+        "Strength Sap healing goes up a little",
+        "Healing and Defense Drop chance for Razor Leaf both go up a little",
+        "Powder Snow also lowering Speed (med. chance)",
+        "Raise power of Superpower, lower accuracy",
+        "Lower accuracy of Poison Sting, lower normal Poison chance significantly, raise Badly Poison chance",
+        "Poison Fang also has a chance to lower Defense",
+        "Instead of a small Poison chance, Cross Poison now ignores opponent stat modifiers",
+        "Mud-Slap damage increase",
+        "Earthquake now has a small chance to Flinch",
+        "Stone Edge damage increased significantly",
+        "Instead of flinching, Teleport now upon hit lands guaranteed Confusion",
+        "Psybeam damage raised significantly, Confusion rate raised",
+        "Hypnosis changed to Column2Tiles2Ahead, accuracy raised",
+        "Psychic changed to Extrasensory, which is a move that hits a tile 3 ahead that does massive damage and may lower Defense",
+        "X-Scissor is now Cross2Ahead and moves the user up one tile and lowers the targets Defense stats. Power was also increased",
+        "Hex now lowers opponent's Speed",
+        "Dragon Breath damage increased",
+        "Dragon Pulse changed to Dragon Ascent, which is a high power single target move with mediocre accuracy.",
+        "Brutal Swing damage increased",
+        "Psychic Noise damage decreased",
+        "Meteor Mash also has a chance to lower target Defense as well.",
+        "Iron Head damage decreased",
+        "Flash Cannon also has a chance to lower target Speed, and has a higher level.",
+        "Corrosive Gas damage increased significantly",
+        "Air Cutter damage increased",
+        "Scorching Sand damage increased",
+        "Rock Tomb damage increased",
+        "Rock Slide damage increased",
+        "Slightly nerfed HP healing from Stuff Cheeks",
+        "Froslass changed to 3 Range, Blizzard now hits Row3Ahead and has higher accuracy",
+        "Nightmare damage decreased",
+        "Leaf Blade changed back to Row range, Sceptile range increased to 4",
+        "Volcarona Sponge changed to Swarm",
+        "Starstriker renamed to Brave Bird with removed side effects and lowered power and raised accuracy",
+        "Whimsicott Mountaineer -> Thick Fat",
+        "Beartic Tenacity -> Thick Fat",
+        "Gible Line Spirit -> Ambush",
+        "Charizard Vanguard -> Mold Breaker",
+        "Igglybuff Confidence -> Immunity",
+        "Froslass Dodge -> Stealth",
+        "Scraggy Shed Skin -> Guts",
+        "Treecko Instinct -> Guts",
+        "Emboar Spirit -> Thick Fat",
+        "Kirlia Instinct -> Calming",
+        "Gothita Instinct -> Medic",
+        "Empoleon Pride -> Lightningrod",
+        "Registeel Bodyguard -> Motor Drive",
+        "Emolga Instinct -> Thick Fat",
+        "Dragonite Inner Focus -> Volt Absorb",
+        "Croagunk Line Melee -> Vanguard",
+        "Croagunk Range 4 -> 5",
+        "Zorua Parting Shot -> Momentum",
+        "Timburr Range 4 -> 5",
+        "Darumaka Spirit -> Unaware",
+        "Blitzle Lightningrod -> Mold Breaker",
+        "Raichu Instinct -> Lightweight",
+        "Ampharos Range 4 -> 5",
+        "Petilil Range 4 -> 5",
+        "Pansage and Pansear Range 4 -> 5",
+        "Carnivine Range 5 -> 4",
+        "Ralts Range 3 -> 4",
+        "Gigalith Range 4 -> 3",
+        "Staravia Range 4 -> 5",
+        "Mareep Range 4 -> 5",
+        "Duskull Range 4 -> 5, Prankster -> Lightweight",
+        "Aqua Tail damage increased",
+        "Petilil Own Tempo -> Exhilarate",
+        "Lilligant Exhilarate -> Life Force, Nurse -> Tight Embrace, Range 3 -> 2",
+        "Chloroblast no longer lowers only stats of the user, and instead lowers stats of those hit. Chloroblast still hits the user, and the percentages have all been properly changed to accommodate.",
+        "Ghastly Gambit damage up significantly, accuracy up slightly",
+        "Mud Bomb damage increased",
+        "Bisharp Range 3 -> 4",
+        "Lucario Guts -> Justified",
+        "Scizor Swarm -> Justified",
+        "Walrein No Guard -> Thick Fat",
+        "Whimsicott Range 3 -> 4",
+        "Head Smash Power and accuracy increased",
+        "Future Sight power significantly increased",
+        "Skitter Smack damage increased",
+        "Close Combat damage decreased",
+        "Air Cutter changed to Row2Ahead, damage slightly lowered",
+        "Staraptor Simple -> Perception",
+        "Adrenaline is now 1 turn",
+        "Quick Strike is now 1 turn, but raises range by 2",
+        "Fortify is now 4 turns",
+        "Impact now lowers user defense by 2 stages, but status affliction chance raised to 15%",
+        "Convalesce HP Gain changed from 20 to 60 HP over time, but duration changed to 3 turns and now lowers Defense by 2 stages",
+        "Empathy changed to 80 HP",
+        "First Aid now lasts 5 turns and heals 50 HP initially, and now heals 25 HP per turn instead of 20",
+        "Motivate Attack gain dropped to 2",
+        "Instead of two chests, Great Uniter now gives an attack boost, but nerfed to 2 turns",
+        "Guts and Glory lowers defense by 1 stage, but targets all allies",
+        "Viper's Bite weaken effect on men is even stronger but only lasts two turns",
+        "Trickster lasts 2 turns",
+        "Extinguish also lowers opponent's defenses by 2 stages",
+        "Bewilder now raises teams defenses by 1 stage and Guarantees Hits",
+        "Faith now lasts 1 turn and the Guaranteed Hit has changed to just raised accuracy, but also gives an additional move to all allies and raises their Range",
+        "Elegance now lasts 4 turns and raises Speed",
+        "Belief now gives +6 Defense for 5 turns, but sets user HP to 1. However, heals 30 HP every turn for 5 turns",
+        "Kabuki Dance now lasts 3 turns",
+        "Rebellion now lasts 2 turns",
+        "Sacrifice now targets all allies, lasts for 2 turns, and range upgrade has been taken out to make it so that HP is dropped to 30 instead of 1",
+        "Cunning completely reworked. Makes all allies dodge attacks for 3 turns and critical hit ratio is heightened, but all allies' HP is set to 1.",
+        "Carefree now lasts 2 turns",
+        "Courage now only gives 1 range",
+        "Cupid lasts 2 turns",
+        "Cold Eyes raises speed an additional stage (+3) and now has an additional 15% chance to afflict status",
+        "Father Figure now heals 30 HP per turn active",
+        "Love and Honor now heals allies for 80 HP instead of 60, and Compassion heals for 60 instead of 80 (originally a mistake)",
+        "Detox now lasts 2 turns, cures all statuses, blocks statuses, but then lowers defense",
+        "Shout now lasts 2 turns, cures all statuses, blocks crits, but then lowers defense",
+        "Salve now lasts 2 turns",
+        "Nene Ninpo lasts 2 turns, but the attack buff is now 1 instead of 2"
+      ]
+    },
+
+    {
+      "version": "2.1.3.2",
+      "date": "2025-10-05",
+      "changes": [
+        "Brutal Swing had a bug that caused it to function improperly. This has been fixed."
+      ],
+      "balanceChanges": [
+        "Forretress’ stats have been completely reworked as a form of nerf of its power."
+      ]
+    },
+
+    {
+      "version": "2.1.3.1",
+      "date": "2025-07-05",
+      "changes": [
+        "Viperia is no longer a banner map and has had its banners removed.",
+        "The positioning of Banners on Spectra has now made it become much harder to win as an attacker. On top of this, some enemy spawns have been repositioned, and the max amount of turns for the map has been lowered to 18.",
+        "Yaksha's turn cap has been lowered to 13.",
+        "While still having a banner, Infinite Tower is no longer a banner condition to win map.",
+        "While still having its banners, Valora is no longer a banner condition to win map. Turn count lowered to 23."
+      ],
+      "balanceChanges": [
+        "Momentum removed from Munna and knockback removed from Hypnosis, replaced with Sponge, Medic with Levitate, Instinct replaced with Healer, and Hypnosis now raises Munna's Speed stat for one turn",
+        "Musharna Dream Eater now heals an astronomically higher amount, and does more damage, but has slightly lowered accuracy",
+        "Lucario Parry -> Guts, slight Aura Sphere damage nerf, but now scales on Speed compared to target",
+        "Boomburst accuracy lowered",
+        "Spheal range changed to 5, Skater changed to Wave Rider",
+        "Mud Bomb additionally now has a chance to lower Defense, accuracy also raised",
+        "Rock Blast damage slightly increased",
+        "Tail Slap now increases speed guaranteed and move power increased, Minccino Limber -> Steadfast",
+        "Fury Swipes damage lowered, but High Crit Chance, Meowth Fortune -> Sniper",
+        "Forretress Jagged Edge -> Pressure",
+        "Bug Bite is now Signal Beam, which has a small chance to Confuse, yet keeps the bit of healing from Bug Bite. Stays on Pineco and Sewaddle, Pineco Sturdy -> Lightweight, Jagged Edge -> Life Force, Sewaddle Grass Cloak/Stealth/Herbivore -> Medic/Swarm/Herbivore",
+        "Swadloon Stealth -> Healer",
+        "Glaceon Stealth -> Thick Fat",
+        "Larvitar Sandpit/Guts/Stealth -> Shackle/Guts/Vanguard",
+        "Snorunt Inner Focus/Skater/Stealth -> Inner Focus/Tight Embrace/Mold Breaker",
+        "Cubchoo Stealth/Skater/Exhilarate -> Water Absorb/Confidence/Exhilarate, Beartic Stealth -> Water Absorb"
+      ]
+    },
+
+    {
+      "version": "2.1.3",
+      "date": "2025-06-30",
+      "changes": [
+        "Nerfed Ignis fight and readjusted warriors in the wild for The Legend of Ransei",
+        "Normal and Dragon types now appear in the level 2 areas of both Dragnor and Aurora respectively, and is also the case for Bug and Dark types in Yaksha and Chrysalia"
+      ],
+      "balanceChanges": [
+        "Litwick range up to 5",
+        "The Breaking Swipe (unused_7) range has been changed.",
+        "Breaking Swipe accuracy has been lowered. Now moves the user backwards.",
+        "Stuff Cheeks now does 12 damage (18 at 100% link), but now heals 75% of damage from the first hit.",
+        "Strength Sap Heal% lowered and accuracy lowered, but damage increased.",
+        "Justified boost now back to normal at +1",
+        "Close Combat Damage nerfed",
+        "Toxicroak Hero -> Conqueror",
+        "Hex power increased and changed to Row2Ahead",
+        "Leaf Blade power increased",
+        "Dewott Limber -> Sequence",
+        "Metagross Momentum -> Sequence",
+        "Scraggy Moxie -> Justified",
+        "Scrafty Moxie -> Conqueror, Shed Skin -> Tight Embrace",
+        "Sneasel Melee -> Frighten, Inner Focus -> Dodge, Feint Attack -> Brutal Swing",
+        "Bisharp Ambush -> Precision, Parry -> Momentum",
+        "Cease Edge -> Brutal Swing, a very low damage wide-range Fury Cutter-like Dark Type move that doubles in damage when the target is under half HP. Goes to Sneasel and Bisharp, and uses the Breaking Swipe range.",
+        "Staraptor Intimidate/Hero/Vanguard -> Justified/Simple/Celebrate, Starstriker chance to raise defense increased to guaranteed, healing slightly lowered, damage slightly increased, accuracy increased",
+        "Accuracy for Metal Sound raised significantly, Never Misses side effect changed to double damage on sleeping targets",
+        "Feint Attack changed to Nightmare, which does double damage to statused enemies, and may cause targets to fall Asleep. Goes to Mismagius, whose range is now 4, and its Momentum ability has been swapped out for Daze.",
+        "Hypnosis changed to TShape range, now has knockback, Munna Life Force -> Momentum, but accuracy dropped even further",
+        "Gothitelle Calming -> Daze",
+        "Fiery Wrath accuracy lowered",
+        "Venoshock damage lowered, chances to Badly Poison increased",
+        "Rhyhorn and Rhydon Jagged Edge -> Flash Fire",
+        "Gible Melee -> Conqueror",
+        "Deino and Zweilous Moxie -> Shackle, Deino Hero -> Tenacity",
+        "Aqua Tail power increased",
+        "Leafeon Parry -> Dodge",
+        "Confusion now makes the target Pokemon swap places with the Pokemon behind it.",
+        "Psychic Noise damage drastically increased",
+        "Meteor Mash damage drastically increased",
+        "Steel Spear damage increased",
+        "Nuzzle Paralysis% increased",
+        "Burnt Jealousy renamed to Burning Envy, power and Burn% slightly increased",
+        "Air Cutter now deals knockback and swaps targets with Pokemon behind them",
+        "Earthquake Power and Accuracy lowered, range now RingAdjacent, Range% decrease chance raised",
+        "Drill Run power increased, accuracy drastically lowered",
+        "Iron Head power increased",
+        "Metal Claw power increased, attack% increase chance increased",
+        "Aggron Line Moxie -> Conqueror, Bodyguard -> Solid Rock, Aron Sturdy -> Pressure (range down to 4), Lairon Sturdy -> Vanguard (range also lowered to 4), Aggron Sturdy -> Shackle",
+        "Bastiodon Line Perception/Pride -> Solid Rock, Shieldon range up to 4",
+        "Rhyperior Bodyguard -> Shield"
+      ]
+    },
+
+    {
+      "version": "2.1.2.3",
+      "date": "2025-06-16",
+      "changes": [
+        "Main story battles are re-overhauled once more, as fights have become much more difficult whilst giving the players even more options for Pokemon. Every non-legendary evolutionary line should be seen in some capacity in the main story now.",
+        "Bug issue with early game that caused a softlock has now been fixed"
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "2.1.2.2",
+      "date": "2025-03-28",
+      "changes": [
+        "Reworked the main story slightly to start off a bit more difficult",
+        "Some minimaps (not all) have been edited to reflect the new replaced maps better.",
+        "The ability Sprint's name has been changed to Lightweight.",
+        "Cease Edge returns to the name Aqua Tail."
+      ],
+      "balanceChanges": [
+        "Incinerate damage greatly increased",
+        "Flame Charge damage decreased",
+        "Pansear has now been given Fire Spin",
+        "Monferno has now been given Close Combat",
+        "Burnt Jealousy damage increased",
+        "Foul Play damage significantly increased",
+        "Starstriker now does a lot more damage and has higher accuracy.",
+        "Lick gets replaced with Eternal Haunt, which is given to Gastly. 5 hit multihit that does fixed 75/95 damage upon each hit.",
+        "Gastlys Abilities change from Levitate/Prankster/Daze to Explode/Lightweight/Daze. Range changed to 2.",
+        "Drifblims Abilities change from Perception to Tight Embrace, and given the formerly unused Sky Drop, now with a flinch chance.",
+        "The ability Sprint's name has been changed to Lightweight.",
+        "Cease Edge returns to the name Aqua Tail.",
+        "Flame Burst becomes Fiery Wrath, a 3x3 box range. Has a chance to lower defense and may flinch. Strongest part of the hit is in the middle for gigantic dark type damage, while the rest hits a little bit and only neutrally. This will be given to Hydreigon.",
+        "Night Slash becomes Cease Edge, a move that hits multiple times with the Brine effect. Availability unchanged.",
+        "Machop now gets Brick Break.",
+        "Karate Chop becomes Parting Shot, which hits in a column, lowers attack and moves the user away. Given to Zorua",
+        "Flip Turn now additionally lowers Defense.",
+        "Volt Switch damage nerfed, but additionally lowers Speed.",
+        "Heat Wave and Fiery Dance damage increased",
+        "ThunderShock changed to Infestation, hits 2-5 times for set 7/12 damage. Hits in a double row.",
+        "Supercell Slam Damage increased",
+        "Hydro Pump damage slightly lowered",
+        "Storm Blow damage increased",
+        "Poison Tail damage increased",
+        "Poison Fang damage slightly increased, chance to Badly Poison greatly increased, Poison side effect removed",
+        "Superpower damage slightly increased",
+        "Rock Wrecker damage increased",
+        "Brine now has 25%/33% chance to confuse",
+        "Shadow Sneak damage increased",
+        "Bite and Crunch damage increased, chances for side effects dropped to 25/33% instead of 40/53%",
+        "Spring Sever damage dropped",
+        "Triple Axel accuracy raised",
+        "Whirling Surf damage increased",
+        "Acrobatics damage slightly increased",
+        "Laceration damage slightly increased",
+        "Fury Cutter damage slightly increased",
+        "Fire Spin added chance to burn, 8% at all times",
+        "Slightly lower heat crash damage, but it now lowers range",
+        "Petal Dance changed to Blossom Shower, which has Chloroblast range and now has a chance to confuse targets upon each hit."
+      ]
+    },
+
+    {
+      "version": "2.1.2.1",
+      "date": "2025-03-07",
+      "changes": [
+      ],
+      "balanceChanges": [
+        "Excadrill, Zoroark, and Darmanitan base stats nerfed by 50 overall BST. On top of this, every single first stage three stage pokemon (Mareep, Pichu, Igglybuff, Charmander, etc.) have had their BST raise by 25.",
+        "Abra range up to 5",
+        "Anorith range up to 4",
+        "Cinccino range up to 4",
+        "Gastly range up to 5, Haunter range up to 4",
+        "Persian range up to 5",
+        "Drilbur range up to 4",
+        "Staravia range up to 4",
+        "Gallade range up to 4",
+        "Luxio range up to 4",
+        "Tyranitar range up to 4",
+        "Glalie range up to 5",
+        "Rhyhorn and Rhydon range up to 5",
+        "Beartic range up to 4",
+        "Petilil Range down to 4",
+        "Eevee range up to 5",
+        "Beldum range up to 4, Metang and Metagross range up to 5",
+        "Aron and Lairon range up to 5",
+        "Sealeo range down to 3",
+        "Mewtwo and Groudon range down to 3",
+        "Larvesta range up to 4",
+        "Darumaka range up to 4",
+        "Machoke range down to 3",
+        "Wigglytuff range down to 4",
+        "Pichu and Mareep range down to 4",
+        "Whimsicott range down to 3",
+        "Walrein range up to 4",
+        "Munchlax range down to 3",
+        "Whirlipede range up to 5",
+        "Sneasel range up to 5",
+        "Lampent range down to 4",
+        "Froslass range up to 5",
+        "Lilligant range down to 3",
+        "Corrosive Gas' chance to Badly Poison increased to 35% at base.",
+        "Forretress' BST has been shifted around, but not increased or decreased."
+      ]
+    },
+
+    {
+      "version": "2.1.2",
+      "date": "2025-02-13",
+      "changes": [
+        "Neo Spectra is now a Claim All Banners map."
+      ],
+      "balanceChanges": [
+        "Scald damage dramatically increased",
+        "Brine damage dramatically weakened",
+        "Chloroblast damage and accuracy weakened",
+        "Jolteon Volt Absorb -> Vanguard, Sprint -> Prankster",
+        "Espeon Share -> Medic, Range increased to 4",
+        "Gyro Ball power drastically increased",
+        "Dragon Rush power drastically increased, Dragonite range increased to 4",
+        "Glalie Inner Focus -> Pressure",
+        "Hydreigon Hero -> Nomad, Moxie -> Conqueror",
+        "Garchomp abilities -> Spirit/Tenacity/Celebrate",
+        "Deino, Garchomp, Hydreigon ranges increased to 4",
+        "Ice Burn damage increased dramatically",
+        "Fire Fang damage increased",
+        "Charizard Line Hero -> Vanguard, Charizard Last Bastion -> Conqueror",
+        "Darmanitan Hero -> Celebrate",
+        "Scizor Line Parry -> Sniper",
+        "Mighty Cleave damage increased",
+        "Blue Flare damage increased",
+        "Bolt Strike damage increased",
+        "Flash Cannon damage increased, now guaranteed hit",
+        "Earth Power damage drastically increased",
+        "Roar of Time damage increased",
+        "Psystrike damage increased",
+        "Judgment power increased",
+        "Dragon Pulse power increased",
+        "Eevee Hero -> Vanguard, Sprint -> Run Up, Quick Attack power lowered but added high chance to lower Defense.",
+        "Courage now lowers Defense by 3 stages instead of 2.",
+        "Motivate now raises Attack by 3 instead of 4."
+      ]
+    },
+
+    {
+      "version": "2.1.1.1",
+      "date": "2025-01-27",
+      "changes": [
+        "Some of the new dialogue had issues that were promptly fixed",
+        "Some free warriors moved around in Legend of Ransei"
+      ],
+      "balanceChanges": [
+        "Petilil Range reduced back down to 4",
+        "Petilil and Lilligant Life Force -> Overgrow, Lilligant Own Tempo -> Exhilarate"
+      ]
+    },
+
+    {
+      "version": "2.1.1",
+      "date": "2025-01-26",
+      "changes": [
+        "Teams for Main Story massively changed. Oichi now starts with Confidence Igglybuff.",
+        "About 175 instances of softlocks regarding abilities in stories have been fixed.",
+        "Text for Pugilis and Violight main story fights have been altered.",
+        "Title Screen promptly changed for 2.1.1.",
+        "Pokemon changed in a few side stories"
+      ],
+      "balanceChanges": [
+        "Ice Ball -> Whirling Surf, Walrein new abilities - Sponge/Pressure/No Guard",
+        "Hex damage increased",
+        "Mismagius Mind's Eye -> Hex",
+        "Dusclops Ghastly Gambit -> Shadow Sneak, Range increased, Levitate/Prankster/Celebrate",
+        "Duskull Astonish -> Ghastly Gambit, Levitate/Prankster/Sniper",
+        "Dusknoir Range increased",
+        "Mind's Eye accuracy and damage increased",
+        "Empoleon Waterfall -> Flip Turn, Flip Turn power increased",
+        "Prinplup Scald -> Brine, Panpour Bouncy Bubble -> Brine, Simipour Brine -> Scald",
+        "Pansage, Pansear, Panpour ranges increased by 1",
+        "Shinx and Blitzle range increased by 1",
+        "Water Pulse damage increased",
+        "Hydro Pump accuracy and power increased",
+        "Pichu and Raichu range increased by 1",
+        "Riolu range increased to 5",
+        "Gothita and Gothorita range increased to 4",
+        "Arbok and Toxicroak range increased to 4",
+        "Zweilous range increased to 4",
+        "Dragonair range increased to 5",
+        "Abra range increased to 5",
+        "Scraggy range increased to 4",
+        "Larvesta range increased to 4",
+        "Snorlax range decreased to 3",
+        "Carnivine range increased to 5",
+        "Scyther and Scizor range increased to 4",
+        "Axew range increased to 4",
+        "Zebstrika range increased to 4, Motor Drive -> Precision, Sprint -> Prankster",
+        "Pupitar range increased by 1",
+        "Piplup line range increased by 1",
+        "Rufflet range increased by 1",
+        "Jolteon range increased to 4",
+        "Crobat range increased by 1",
+        "Litwick and Lampent range increased by 1",
+        "Petilil and Cottonee range increased by 1",
+        "Mareep Line range increased by 1",
+        "Drapion range increased by 1",
+        "Sneasel range increased by 1",
+        "Beedrill range increased by 1",
+        "Pineco range increased by 2"
+      ]
+    },
+
+    {
+      "version": "2.1.0.1",
+      "date": "2025-01-07",
+      "changes": [
+        "Icicle Spear and Close Combat did not deal knockback. This has been fixed.",
+        "Neo Spectra has two spaces on the map that were unable to be entered for some apparent reason. This has been fixed."
+      ],
+      "balanceChanges": [
+        "Fake Out accuracy increased",
+        "Spring Sever damage decreased, but accuracy increased",
+        "Meteor Mash accuracy increased"
+      ]
+    },
+
+    {
+      "version": "2.1.0",
+      "date": "2025-01-06",
+      "changes": [
+        "Many teams in main story has been changed, alongside the Spectra team in Two Heroes. Link% of some opponents in main story tweaked. Other minor tweaks applied to stories for increased and more diverse difficulty.",
+        "Not Worth Fighting Over story teams changed once more according to tournament winners team choices.",
+        "Neo Spectra has been added. It is a haunted library with a few moving statues and wisps filled with books, carpets, and decrepit designs that would make house flippers die inside. It is tentative, but the map is a 23 turn hold banners for 5 turns map, and is heavily favored towards the defender, with a banner claimed for both teams nearest to them."
+      ],
+      "balanceChanges": [
+        "New ability called Tight Embrace, which is a downgrade from Pressure and makes nearby opposing Pokemon have 1 range. It is given to Serperior over Nurse, Arbok over Momentum, and the Steelix evolutionary line over Sturdy.",
+        "Psycho Cut changed to Close Combat. Move distribution remains the same.",
+        "Boomburst power and accuracy adjusted",
+        "Water Pulse confusion chance increased to 35%",
+        "Spiritomb Life Force -> Mold Breaker",
+        "Galvantula accuracy too high at base, Electroweb paralysis chance dropped and speed chance dropped, damage increased",
+        "Most moves that deal Paralysis (Body Slam, Spark, Bolt Strike, Nuzzle) will have paralysis rates cut",
+        "Pinion Blitz no longer moves user but always knocks targets back, now column2ahead",
+        "Body Slam and Shadow Sneak have been made contact (nerf)",
+        "Fake Out reworked to lower defense but lowered accuracy",
+        "Psycho Cut does more damage",
+        "Foul Play now normal Row range",
+        "Drifblim and Whimsicott range nerfs to 3 and 4 respectively",
+        "Fury Cutter, Laceration damage slightly increased",
+        "Astonish, Bite and Headbutt flinch chance increased to 40%",
+        "Ice Beam -> Icicle Spear, hits 2 to 5 times",
+        "Ice Ball damage raised",
+        "Breaking Swipe damage increased",
+        "Machop + Machoke Bodyguard -> Vanguard",
+        "Whirlipede Hero -> Run Up",
+        "Increase Fiery Dance damage",
+        "Umbreon Range decreased to 3",
+        "Pichu Range decreased to 4",
+        "Venipede Line range changed to 4",
+        "Low Kick -> Spring Sever for Armaldo, Timburr Low Kick -> Force Palm",
+        "Bullet Punch -> Temper Quake for Gabite and Pupitar, and Metang Meteor Mash -> Steel Spear",
+        "Sacred Sword -> Mighty Cleave",
+        "Fury Swipes and Tail Slap damage boosted",
+        "Armaldo Jagged Edge -> Sniper",
+        "Pupitar Shield -> Momentum",
+        "Bubble speed drop rate increased to being guaranteed",
+        "Petal Dance damage increased",
+        "Mud Slap damage increased",
+        "Cross Poison damage increased",
+        "Shadow Sneak damage nerfed",
+        "Sludge Wave is now TwoRows range.",
+        "Crunch defense drop chance increased",
+        "Metal Claw attack raise chance increased",
+        "Gyro Ball power and accuracy increased",
+        "Air Cutter damage increased",
+        "Spirit Shackle damage increased",
+        "Gardevoir Line Perception -> Life Force",
+        "Cottonee Melee, Mountaineer -> Sponge, Herbivore",
+        "Meowth Mountaineer -> Run Up",
+        "Gothitelle Line Perception -> Interference",
+        "Garchomp Stealth -> Disgust",
+        "Metang Shield -> Precision",
+        "Lapras Wave Rider -> Calming",
+        "Samurott Limber -> Sniper",
+        "Leavanny Nurse -> Life Force",
+        "Treecko Line Mountaineer -> Ambush",
+        "Pansear, Pansage, Panpour Melee -> Blaze, Overgrow, Torrent, Pansear + Panpour Mountaineer -> Exhilarate",
+        "Simisear + Simipour Melee -> Simple",
+        "Drilbur Sandpit -> Precision, Stealth -> Inner Focus",
+        "Rhyperior Line Lightningrod -> Unaware",
+        "Carnivine range increased to 4",
+        "Snorlax Deep Sleep -> Unaware",
+        "Rayquaza Moxie -> Conqueror",
+        "Aura Sphere damage boosted significantly"
+      ]
+    },
+
+    {
+      "version": "2.0.3.1",
+      "date": "2024-11-28",
+      "changes": [
+      ],
+      "balanceChanges": [
+        "Persian’s abilities are fully reworked to be able to function with their kit. Mountaineer/Limber/Celebrate -> Run Up/Simple/Conqueror",
+        "Oshawott evolution line’s Wave Rider -> Limber",
+        "Drifloon Decoy -> Flame Boost",
+        "Magikarp Decoy -> Aqua Boost",
+        "Minccino and Cinccino Perception -> Limber",
+        "Shieldon Sturdy -> Perception, Bastiodon Sturdy -> Pride",
+        "Anorith and Armaldo Battle Armor -> Precision",
+        "Pawniard and Bisharp Inner Focus -> Ambush",
+        "Guts now additionally raises Speed when the condition is met."
+      ]
+    },
+
+    {
+      "version": "2.0.3",
+      "date": "2024-11-23",
+      "changes": [
+        "Floating Rock Lv. 2 falling out of bounds bug fixed"
+      ],
+      "balanceChanges": [
+        "Vaporeon Wave Rider is now Momentum",
+        "Hydro Pump damage increased",
+        "Ice Ball slight buff (damage)",
+        "Blizzard slight nerf (damage)",
+        "Hi Jump Kick large buff (damage, big accuracy)",
+        "Slight nerfs to Earth Power and Psystrike (Power)",
+        "Bug Bite now heals 15% of HP dealt",
+        "Rollout renamed back to Rock Blast, Brine effect on hits, power slightly weakened to compensate",
+        "Dragon Claw damage increased, guaranteed defense drop",
+        "Dragon Pulse damage slightly increased",
+        "Raise Burning Jealousy accuracy",
+        "Bitter Malice freeze chance raised to 6%, for content",
+        "Judgment power increased",
+        "Espeon Mountaineer replaced with Momentum",
+        "Piplup Line Wave Rider replaced with Confidence",
+        "Roggenrola range increased to 4",
+        "Fraxure Parry changed to Momentum",
+        "Drifblim range decreased to 4"
+      ]
+    },
+
+    {
+      "version": "2.0.2",
+      "date": "2024-10-21",
+      "changes": [
+        "Fontaine edit added, colors and some textures changed and added to its design"
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "2.0.1",
+      "date": "2024-10-12",
+      "changes": [
+        "Fix to one of the bottom right jump pads on Neo Terrera, facing the wrong way",
+        "New text blurbs from Oichi about Neo Terrera",
+        "Fix to Crazy Old Man text blurb",
+        "updated title screen to show version number",
+        "Added credits to people who have caused the hack to become more popular or were reasons it came to fruition as it is now",
+        "Farm Level 3 model functional but not map itself Bug fixed",
+        "Heavily reworked Two Heroes to scale in difficulty better",
+        "No's Greatest Beauty story team made a lot better",
+        "Neo Terrera background gradient changed."
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "2.0.0",
+      "date": "2024-10-07",
+      "changes": [
+        "Large changes to the teams in Not Worth Fighting Over stories to reflect the Second Twin Dragons Tournament top placers!",
+        "Tweaks to Neo Valora to allow Levitate/Flying-type Pokemon traverse much easier (Bug fix), and additional lightning points that now hit the banners in the respective corners. On top of this, more lifts have been added to put you back on the outer ring of the map.",
+        "Neo Terrera Added. a 4 banner map with multiple layers, where the top has a 6x6 area with the banners atop it. getting hit when too close to the edge may cost you! Be careful- if you use a jump pad with one Pokemon, and use the same one with another and the place(s, in some instances) where the Jump Pad would send you is occupied, it send you to the next highest Jump Pad, so you can use this to go further up the tower in one move, but beware- The opponent can use this against you as well! Be sure to hold onto the banners as long as possible to win!",
+        "Changed Ignis to have plenty of new bridges and gift boxes galore! The higher elevation parts of the map are also lowered to be easier to maneuver from them!",
+        "Changed Dragnor to have new pathways with more nodes and newly added fight bells, alongside the fact that Water nodes now confuse and Grass nodes now Poison targets, and is now 23 turns for the map",
+        "Issues involving the main story where Pokemon would teleport to certain places outside of their range is now a minimized issue, the only instance where this happens now is with Tadakatsu's Dragonite on the first Valora attempt. Reinvade this kingdom if this Bug is too problematic for you!",
+        "Neo Valora edit has made it so that there are now lifts to bring you to the outer first layer from the bottom layer corners. The bridges to the middle have been removed as a measure to allow flying types go to the bottom easier, and fix a bug where they couldnt float between second layers!",
+        "Farm Level 3 now has plenty less pitfalls, and rearranged bridges.",
+        "Neo Sacred Ruins and Neo Nixtorm are now publicized, as they were from versions 1.8.0 as a secret map and 1.8.2 respectively. Neo Sacred Ruins is a simple battle map with a normal win condition, with many Dragon, Flying and Normal tiles scattered across the map to boost those moves' powers, with a banner in the middle for healing- but watch out, theres rocks in the four sides that aim directly for the middle! Neo Nixtorm is a map with hints of snow, ice pedestals, hidden water, and most importantly, *a random amount of banners on every load of the fight! This kingdom can either have 3 or 5 banners when it is attempted, making the approach to the map different between attempts to invade it!",
+        "Viperia now has both added hallways AND all of the hallways are two tiles wide instead of one, and the pathways into the middle room are three tiles wide! In lieu of this change, this map has the lowest amount of turns for a kingdom at 13!",
+        "Nobunaga Link Requirement now 60 for rank 2",
+        "Made warrior skill for Rank 3 Hero(ine) +1 move for everyone instead of defense boosting"
+      ],
+      "balanceChanges": [
+        "No Guard removed from Aggron Line, it has been replaced with Moxie",
+        "Gigantic nerf to fake out, it now is not possible for Fake Out to hit two turns in a row",
+        "Made warrior skill for Rank 3 Hero(ine) +1 move for everyone instead of defense boosting",
+        "Buffs to Outrage damage output and lessened side effects"
+      ]
+    },
+
+    {
+      "version": "1.8.2",
+      "date": "2024-06-10",
+      "changes": [
+        "Neo Sacred Ruins has been officially revealed and is playable in the current update!",
+        "Ignis is now capable of invading Violight, and vice versa.",
+        "Slight changes to the max link% of a few warriors' Pokemon that appear in Two Heroes.",
+        "Story flow change- Keiji's story now unlocks Yoshimoto's story instead of Masanori."
+      ],
+      "balanceChanges": [
+        "Stat Fixes with Forretress and Gigalith’s HP stat not being accurate. On top of this, every 1st Stage 2 Stage Pokemon has had their BST bumped from 635 to 660.",
+        "Monferno's move is changed to Brick Break.",
+        "Neo Sacred Ruins has been officially revealed and is playable in the current update!",
+        "Ignis is now capable of invading Violight, and vice versa.",
+        "Slight changes to the max link% of a few warriors' Pokemon that appear in Two Heroes.",
+        "Spirit now no longer gives Attack, and gives Accuracy instead.",
+        "Wigglytuff overhaul, Confidence -> Simple, Range is now 5, Echoed Voice is now Boomburst, which does double damage to sleeping targets and may raise the user's attack stat.",
+        "Munchlax Power Nap -> Spirit",
+        "Snorlax Immunity -> Inner Focus",
+        "(EXPERIMENTAL - MAY NOT WORK) - Deep Sleep now raises the speed and defense of those who are sleeping with this ability.",
+        "Dive accuracy and power nerfed.",
+        "Inferno Parade accuracy and power nerfed.",
+        "Chandelure Shackle -> Interference",
+        "Fixed Damage of Stuff Cheeks increased.",
+        "Snivy Range increased to 4.",
+        "Gyro Ball modified. Power and accuracy decreased, but range changed to Row2Ahead, and now lowers speed upon hit.",
+        "Forretress Sturdy -> Spirit",
+        "Mismagius range increased to 5.",
+        "Audino range increased to 4.",
+        "Psychic Noise power increased.",
+        "Starstriker now heals Staraptor more than before. Accuracy lowered and power slightly increased.",
+        "Excadrill Run Up -> Sniper, Stealth -> Climber, Sandpit -> Sprint",
+        "Krookodile Moxie -> Pressure, Intimidate -> Mold Breaker",
+        "Earthquake power decreased.",
+        "Leafeon Run Up -> Parry",
+        "Fiery Dance power and Accuracy nerfed.",
+        "(EXPERIMENTAL) - Aggron Line Run Up -> No Guard",
+        "Conkeldurr Line- Spirit -> Inner Focus",
+        "Raichu Lightningrod -> Spirit, Pikachu Lightningrod -> Limber",
+        "Dusknoir Frighten -> Interference",
+        "Munna Perception -> Medic, Deep Sleep -> Life Force, Musharna Power Nap -> Healer",
+        "Hypnosis Accuracy decreased",
+        "Bitter Malice Power decreased",
+        "Jolteon Run Up -> High-rise",
+        "Poison chance for Sludge Wave decreased",
+        "Gible + Gabite Sandpit -> Spirit",
+        "Laceration Power Increased",
+        "Deino evolution Line Last Bastion -> Moxie",
+        "Justified attack boost is higher",
+        "Umbreon Dodge -> Momentum, Momentum (3rd ability) -> Spirit",
+        "Rufflet Keen Eye -> Spirit",
+        "Braviary Keen Eye -> Confidence",
+        "Scyther Hero -> High-rise",
+        "Scizor Pride -> Climber",
+        "Climber renamed to Precision",
+        "High-rise renamed to Ambush",
+        "Quick Attack can never miss. Slight power boost",
+        "Bouncy Bubble damage increase",
+        "Pinion Blitz damage increase",
+        "Tail Slap damage increase",
+        "Flame Wheel -> Flame Charge, power decreased, guaranteed speed raise",
+        "Flame Burst power raised, can burn",
+        "Lowered non 100% link flinch chance for Draco Meteor",
+        "Scald power decreased",
+        "Brine power Slightly increased",
+        "Water Pulse power slightly increased",
+        "Spark power decreased",
+        "Absorb power and healing increased",
+        "Leaf Blade power increased",
+        "Powder Snow power increased",
+        "Icy Wind power increased",
+        "Ice Ball power decreased, 100% link effect is hits 4 to 5 times",
+        "Icicle Crash power slightly increased",
+        "Blizzard power increased, Accuracy decreased, freeze chance increased",
+        "Aura Sphere power increased",
+        "Storm Blow power and accuracy increased",
+        "Mud Slap power increased",
+        "Strength Sap deals less damage, heals more",
+        "Future Sight power increased",
+        "Rollout power increased",
+        "Lick power and Para chance increased",
+        "Crunch power nerfed",
+        "Metal Sound power increased",
+        "Bullet Punch power increased",
+        "Burnt Jealousy accuracy increased",
+        "Scorching Sand power increased",
+        "Triple Axel power increased",
+        "Skitter Smack power increased",
+        "Breaking Swipe power increased",
+        "Steel Spear power nerfed",
+        "Ice Burn power and accuracy nerfed",
+        "Ghastly Gambit power nerfed, accuracy increased",
+        "Chloroblast power greatly increased",
+        "Zoroark Illusion -> Sprint, Zorua Illusion -> High-rise (Ambush)",
+        "Carnivine Grass Cloak -> Climber (Precision), Life Force -> Mold Breaker",
+        "HP stat issue on Gigalith and Forretress fixed",
+        "Bidoof and Bibarel Deep Sleep -> Aqua Boost",
+        "Dragonair Mountaineer -> Inner Focus, Dragonite Last Bastion -> Aqua Boost",
+        "Monferno's move is changed to Brick Break",
+        "Lampent Flash Fire -> Flame Boost",
+        "Legendary Pokemon now have 3 abilities.",
+        "Terrakion- Justified/Hero/Run Up",
+        "Articuno- Frostbite/Momentum/Mold Breaker",
+        "Registeel- Clear Body/Battle Armor/Bodyguard",
+        "Groudon- Hot Blooded/Flame Body/Flash Fire",
+        "Dialga- Tenacity/Intimidate/Last Bastion",
+        "Mewtwo- Pressure/Life Force/Instinct",
+        "Reshiram- Turboblaze/Sequence/Unaware",
+        "Zekrom- Teravolt/Flame Boost/Simple",
+        "Arceus- Spirit/Levitate/Omnipotent",
+        "Rayquaza- Mood Maker/Moxie/Nomad",
+        "Mood Maker is renamed into Exhilarate",
+        "Magikarp Range reduced to 4",
+        "Petilil Range increased to 4",
+        "Story flow change- Keiji's story now unlocks Yoshimoto's story.",
+        "All of the base stat totals of 2 Stage 1st Stage Pokemon have been increased to a total of 660 instead of 635."
+      ]
+    },
+
+    {
+      "version": "1.8.1",
+      "date": "2024-03-27",
+      "changes": [
+        "Devolution Spray added. Make your fully evolved Pokemon hold this to devolve it to its base form. Good for gallery grinding or if you prefer a pre-evo!",
+        "Pokemon not showing up due to their evolution stages has been fixed. Standalone and Stage 1 2 Stage Pokemon should spawn in Level 1 facilities now, and Stage 2 3 Stage Pokemon should spawn in Level 2 Facilities now.",
+        "Bug on Valora where some Jump Pads would not activate has been fixed.",
+        "Turn count for all maps modified, now maps' Turn Count ends in either 3 or 8, making it so the last turn you can recruit Warriors for the 4 Turns criteria is the turn where the game flashes on the screen that you have (number ending in 0 or 5) turns left.",
+        "Neo Nixtorm added. Every time you challenge this map, the amount of banners will be random. In tournaments this will be completely random, in normal gameplay it will be 3 or 5 banners. Claim and last for 5 turns to win."
+      ],
+      "balanceChanges": [
+        "Foul Play will lower opponents defenses",
+        "Future Sight will have a 30% chance to confuse",
+        "Shadow Sneak will lower speed and hit the same range as Sludge Wave instead of 1 tile",
+        "Rock Tomb damage will be lowered slightly, but will hit a diamond range 2 ahead and lower speed and range",
+        "Teleport will hit a ring around Abra, but chance of Flinching will be nearly halved, brought down to 25%",
+        "Confusion will hit a Row 3 Ahead and will have a 40% chance to confuse",
+        "Spiritomb will get access to Life Force over Interference",
+        "Psybeam Confusion chance increased",
+        "Onix and Steelix will have their stats modified to be like Standalone Pokemon, sharing the Scyther/Scizor dynamic, Onix Range changed to 3, Steelix Range changed to 4",
+        "Groudon Earth Power and Registeel Flash Cannon nerfed yet range increased to Psystrike range",
+        "UnusedTwoDots range changed to an extended Row range, given to Foul Play, Skitter Smack, Leaf Blade, Icy Wind, Night Slash, Laceration and Sacred Sword (power nerfed for all)",
+        "Umbreon is given Momentum over Prankster, range increased to 4",
+        "Zorua range increased to 4",
+        "Slight damage increase to Ice Ball",
+        "Dialga, Registeel, Groudon, Mewtwo range increased to 4",
+        "Reshiram burn chances on Blue Flare increased",
+        "Bolt Strike will hit a row, but power will be slightly nerfed. chance to paralyze slightly raised",
+        "Electroweb accuracy greatly lowered (by 10%), and power nerfed, but hits similar range as Psystrike",
+        "Trailblaze damage buff",
+        "Reshiram and Zekrom range buffed to 4",
+        "Hidden Power renamed to Laceration, a Fury Cutter-like move. Echoed Voice power decreased, Fury Cutter power increased while accuracy is decreased"
+      ]
+    },
+
+    {
+      "version": "1.8.0.2",
+      "date": "2024-03-03",
+      "changes": [
+        "Changed Spawn Locations in Cragspur.",
+        "Changed Warrior's Pokemon in Legend Of Ransei in Cragspur and Valora to fix bug issues.",
+        "Altered evolution conditions of Stone Evolution pokemon to be lower than before."
+      ],
+      "balanceChanges": [
+        "Changed Chingling Range to 5."
+      ]
+    },
+
+    {
+      "version": "1.8.0.1",
+      "date": "2024-03-03",
+      "changes": [
+        "Text issue fixes",
+        "Sludge Wave knockback fixed"
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "1.8.0",
+      "date": "2024-02-29",
+      "changes": [
+        "Thrust renamed to Momentum",
+        "Spawns moved back to normal location on Dragnor",
+        "More items can be created through alchemy, like evolutionary stones."
+      ],
+      "balanceChanges": [
+        "Simisear given 5 Range, Hero replacing Instinct",
+        "Reckless Bolt is now Supercell Slam",
+        "Ice Ball nerfed to 12 power",
+        "Incinerate Power and Accuracy nerfed",
+        "Igglybuff Pound is now Fake Out",
+        "Pound is now Bouncy Bubble, Wooper and Panpour gets it",
+        "Water Gun replaced with Mind's Eye, given to Dusknoir and Mismagius",
+        "Mismagius has been given Thrust instead of Prankster.",
+        "Wooper and Quagsire now both have access to Aqua Boost, and Wooper additionally also gets access to Unaware",
+        "Glaceon now gets Thrust instead of Skater, and now has 5 Movement Range",
+        "Steel Spear odds buffed further",
+        "Arbok Shed Skin is now Thrust",
+        "Breaking Swipe Damage and Accuracy buffed",
+        "Lampent now gets Spirit Shackle, Spirit Shackle nerfed, Lampent and Chandelure get Shackle",
+        "Shadow Ball removed, changed to Sludge Wave, given to Arbok and Toxicroak",
+        "Kirlia now given Psychic, Psyshock changed to Strength Sap, given to Swadloon and Snivy",
+        "Treecko gets Vine Whip, which has been given a chance to Lower Defense",
+        "Charmander and Charmeleon now get Flame Boost instead of Warm Blanket",
+        "Tackle changed to Stuff Cheeks, exclusive to Munchlax, which has fixed damage and heals based on damage",
+        "Umbreon Range changed to 4",
+        "Cubchoo Range changed to 4",
+        "Chance to lower defense added to Sacred Sword, changed back to Row range",
+        "Dratini and Dragonair buffed to 4 Range",
+        "Snorunt buffed to 5 Range, Glalie buffed to 4 Range",
+        "Entire Aggron line changed to 4 Range",
+        "Duskull Range changed to 4, Astonish power buffed",
+        "Rhyperior Range changed to 4, Rock Wrecker changed to Cross2Ahead, move power nerfed for Rock Wrecker",
+        "Fraxure changed to 4 Range",
+        "Onix changed to 4 Range",
+        "Spiritomb changed to 4 Range",
+        "Eevee Perception is now Hero",
+        "Peck changed to Pinion Blitz, a two hit move with a heightened chance to crit and a 30% chance to lower Defense on each hit, being put on Starly and Zubat, which both have Thrust.",
+        "Thrust renamed to Momentum"
+      ]
+    },
+
+    {
+      "version": "1.7.2",
+      "date": "2023-10-24",
+      "changes": [
+        "Increase of prices of Power and Iron Wristband/Cuff/Brace items, now Power Cuff, Power Brace, and Iron Brace are exclusive to Traveling Merchant, all are more expensive by a large margin",
+        "Steep lowering of price of Everstone Crown, now impossible to purchase (must now grind/find them via events or specific stories that have them)",
+        "Starting link for Hero and Nobunaga have been drastically decreased in Two Heroes."
+      ],
+      "balanceChanges": [
+        "Inferno Parade Burn chance has been raised to 15% alongside Rising Voltage's Para chance.",
+        "Flinch chance of Splash has been dropped from 25% to 15%.",
+        "Litwick now gets Hex instead of Flame Burst.",
+        "Lampent now gets Shadow Ball instead of Hex.",
+        "Hex's power has been consequently nerfed.",
+        "Buffs to Rank 3 Hero and Rank 2 Nobunaga warrior skills.",
+        "Skorupi now gets Venoshock.",
+        "Leafeon now gets Celebrate instead of Grass Cloak, and Range has been increased to 4. Flareon now gets Flame Boost instead of Celebrate, and Confidence instead of Spirit."
+      ]
+    },
+
+    {
+      "version": "1.7.1",
+      "date": "2023-10-20",
+      "changes": [
+        "All custom maps now have the Pokemon facing the correct/intended direction.",
+        "Neo Pugilis is now out with this update! Pugilis now dawns a black and blue look with orange highlights, with 2 tile wide pathways to the middle on all 4 sides. This on top of there being 4 bells and new spawn locations means a new spin on what Pugilis was once before!",
+        "Neo Illusio's infamous glitch of Aya and Kanetsugu becoming unusable in battle by the opponent has finally been fixed.",
+        "Various changes to Pokemon species used by warriors in Yoshihiro's, Shingen's, Kenshin's, and Nobunaga's army in The Legend of Ransei."
+      ],
+      "balanceChanges": [
+        "Simisage's Melee has been changed to Celebrate.",
+        "Psychic Noise no longer causes double knockback. Chimecho's Calming has now been changed to Thrust. Psychic Noise is now 34 Power.",
+        "Fake Out - Nerfed Accuracy from 95% to 85%",
+        "Audino, Cinccino, and Persian's Ranges have all been dropped to 3 instead of 4.",
+        "Audino's Life Force has been replaced with Sprint.",
+        "Machamp's Conqueror has been replaced with Moxie.",
+        "Blizzard has been nerfed to have 45 Power and 85% Accuracy.",
+        "Icicle Crash has been buffed to have a range of Column2Tiles2Ahead.",
+        "Burnt Jealousy has been reworked. now 33 Power (buff), 75% accuracy (nerf), and 35% chance for a Burn (nerf).",
+        "Reckless Bolt's power has been decreased, but the defense drop has been changed for a High Critical Hit Chance. The range of the move is now shared with Air Cutter, meaning the Pokemon hits themselves with the move.",
+        "Luxray's Sprint has been changed to Sniper.",
+        "Zebstrika's Lightningrod has been changed to Volt Absorb.",
+        "Emolga's Range has been decreased from 5 to 4."
+      ]
+    },
+
+    {
+      "version": "1.7.0",
+      "date": "2023-10-05",
+      "changes": [
+        "A small edit has been made to the Viperia map to make it slightly less annoying to maneuver.",
+        "Sky Drop has been updated, but goes unused still. This is for the sake of move randomizers.",
+        "Dialogue Oichi says before battling a kingdom has now been changed to give useful advice about the map of the kingdom you are about to fight.",
+        "Renamed Shadow Dash to Prankster.",
+        "Readjusted Max Link Capacity for every monotype Pokemon, and all legendary Pokemon. Overall, this is a buff for about ~90% of the warlords.",
+        "Fixed issue with Tadakatsu where having Metagross or Dialga would cause the Max Link dialogue to appear after every action.",
+        "Some Perfect Links for Warlords have been edited, meaning that Warlords have a perfect link with just the fully evolved form of the Pokemon they were normally perfect links with, along with another Pokemon. The doc will be updated with this information soon! Postgame stories have accommodated this as well!",
+        "Another map has been edited as a hint towards its future appearance- find it in game to see the preview for yourself before its officially shown off!",
+        "Dragnor Water and Grass nodes now inflict Confusion and Poison statuses respectively.",
+        "Neo Greenleaf and Neo Floating Rock Level 2 have been added in replacement of their originals.Please report any bugs regarding them, especially Neo Greenleaf in the main story."
+      ],
+      "balanceChanges": [
+        "Mist Ball -> Draco Meteor, given to Garchomp and Hydreigon",
+        "Night Daze -> Psychic Noise, given to Chimecho and Gardevoir",
+        "Volt Tackle -> Acrobatics, given to Emolga, Raichu -> Volt Switch",
+        "Umbreon Night Daze -> Foul Play",
+        "Chesto! Renamed to Guts and Glory",
+        "Head Smash altered to Row2Ahead, moves user forward",
+        "Slightly adjusted other moves given to certain Pokemon",
+        "Treecko has had its Range increased to 5.",
+        "Bibarel now has Dive, a reskin of Dig, which was originally removed from the game.",
+        "Cross Chop -> Storm Blow, still on Machamp",
+        "Machamp no longer has Bodyguard, in replacement for Thrust.",
+        "Various buffs to Poison-type moves, granting most of them the ability to Badly Poison or have increased poison odds.",
+        "Incinerate Burn chance has been raised.",
+        "Typhoon Warrior Skill has been buffed.",
+        "Confidence has been changed to raise Accuracy instead of Speed.",
+        "Drifblim now has Tailwind.",
+        "Haunter now has Shadow Ball.",
+        "Mud Bomb range changed to Cross2Ahead.",
+        "Fake Out accuracy has been decreased slightly."
+      ]
+    },
+
+    {
+      "version": "1.6.1",
+      "date": "2023-08-13",
+      "changes": [
+        "Large difficulty increase in all Postgame stories",
+        "Set Oichi to ArmyLeader instead of ArmyMember in Recruit40Warriors story, where she is an army leader",
+        "Modified Tadakatsu's link% with Metagross evolutionary line in efforts to stop Perfect Link dialogue bug",
+        "The positions that the Pokemon start in on the Dragnor map have been adjusted to be closer than before.",
+        "Greenleaf is now 20 Turns. (increase)",
+        "Dragnor is now 20 Turns. (increase)",
+        "Avia is now 20 Turns. (decrease)",
+        "Pugilis is now 25 Turns. (decrease)",
+        "Team for Greenleaf in The Legend of Ransei has been slightly altered."
+      ],
+      "balanceChanges": [
+        "Mud Bomb accuracy buff.",
+        "Ice Ball can now hit 2-5 times,",
+        "Hypnosis accuracy has been nerfed",
+        "Electroweb nerfs in chance to paralyze, power, and accuracy",
+        "Nerfs to Ghastly Gambit in power and accuracy"
+      ]
+    },
+
+    {
+      "version": "1.6.0",
+      "date": "2023-07-24",
+      "changes": [
+        "Large difficulty increase in all Postgame stories",
+        "Fix “Oichi’s Army” issue in Recruit 40 Warriors stories",
+        "Fix \"Ranmaru's Army” issue in Two Heroes",
+        "Raise Capacity of all Warriors by 1 besides Ranmaru Rank 1",
+        "Fix Greed Warrior Skill Update Rank Up requirement to 70, and 85 for MC",
+        "Changed encounter tables for a few Pokemon (Pawniard, Axew, Sandile)",
+        "Guardian Charm now does give exp, but only about 20%",
+        "Dealt with issue in main story where Kai would teleport to the boulders to hit them"
+      ],
+      "balanceChanges": [
+        "Lower power of Starstriker",
+        "Lower power of Leaf Blade, now Row Range",
+        "Buffed Steel Spear’s chances of side effects"
+      ]
+    },
+
+    {
+      "version": "1.5.2",
+      "date": "2023-07-23",
+      "changes": [
+        "-----------------------------------------Issue where the Hero could not rank up to Rank III has been fixed."
+      ],
+      "balanceChanges": [
+        "-----------------------------------------Nothing of note."
+      ]
+    },
+
+    {
+      "version": "1.5.1",
+      "date": "2023-07-23",
+      "changes": [
+        "Fixed issue where logs in the Aurora kingdom tutorial fight would make the story impossible to progress in.",
+        "Fixed a few instances of Pokemon having an ability that they were once compatible with such Ability but no longer are."
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "1.5.0",
+      "date": "2023-06-09",
+      "changes": [
+        "Greenleaf (Recolored) has been added in replacement of Greenleaf. Fundamentally the same.",
+        "Neo Avia has been added in place of Avia. now a Claim Banner map with 5 banners. The banner closest to your team is already claimed by the opposing team, and the other way around for the defending team. This is the opposite case if you are the defending team.",
+        "Neo Illusio has been added in replacement of Illusio. A Claim Banner for 5 Turns map with one banner in the middle. Use Floating Rocks or Warps to get into the middle and hold the fort for as long as possible.",
+        "Issue with Harmony Cymbal has been fixed."
+      ],
+      "balanceChanges": [
+        "Readjusted Scizor, Scyther, Gastly and Zorua's BST to be accurate to the formula.",
+        "Froslass now has Blizzard.",
+        "Sealeo now has Icy Wind.",
+        "Walrein now has Ice Ball.",
+        "Rock Blast has been replaced with Rollout, still on Roggenrola.",
+        "Fraxure now has Dragon Claw.",
+        "Dragon Tail has been replaced with Tailwind, and has been given to Whimsicott.",
+        "Mega Drain was replaced with Hidden Power (Dragon), and has been given to Gible and Deino.",
+        "Grovyle now has Razor Leaf.",
+        "Dragon breath has replaced Dragon Rage, and is on Axew and Dratini.",
+        "Thunder has been replaced with Reckless Bolt, and is on Luxray and Zebstrika.",
+        "Audino's Range has decreased from 5 to 4.",
+        "Every move in the game has had its damage output altered for the sake of balance changes.",
+        "Darmanitan's Abilities have all been changed."
+      ]
+    },
+
+    {
+      "version": "1.4.1.1",
+      "date": "2023-03-18",
+      "changes": [
+        "Hideyori changed to have Pansear instead of Litwick"
+      ],
+      "balanceChanges": [
+        "Razor Leaf Move Range changed from Unused_2 to TShape"
+      ]
+    },
+
+    {
+      "version": "1.4.1",
+      "date": "2023-03-17",
+      "changes": [
+        "Guardian Charm renamed to Everstone Crown- nerfed to cause the holder to gain no Link EXP",
+        "Fog Machine renamed to Harmony Cymbal - buffed to also increase Link EXP gain by 37%",
+        "Large Sack costs less",
+        "All stones are now made available in basic Level 2 Shops, but have increased in price",
+        "Professor dialogue has been altered to be more helpful, Professor name changed to Crazy Old Man",
+        "slight nerfs to violight and changing the link% between pugilis and chrysalia",
+        "misc minor changes"
+      ],
+      "balanceChanges": [
+      ]
+    },
+
+    {
+      "version": "1.4.0",
+      "date": "2023-03-17",
+      "changes": [
+        "Pokemon Conquest: Twin Draggrons has been released",
+        "Miscellaneous changes and bug fixes",
+        "Detailed Info Source has been completely updated"
+      ],
+      "balanceChanges": [
+        "Rebalance of all moves, changing accuracy but mostly power of every move",
+        "Bastiodon now has the move Metal Sound, Iron Tail has been replaced",
+        "Steelix now has Earthquake"
+      ]
+    },
+
+    {
+      "version": "1.3.0",
+      "date": "2023-02-25",
+      "changes": [
+        "Removed random extra event with a female merchant and Jigglypuff for the time being",
+        "changed the Pokemon of a few warriors in the Legend of Ransei scenario",
+        "slight map changes",
+        "evolved various pokemon in all Postgame stories to increase difficulty",
+        "made link% exact on Two Heroes story"
+      ],
+      "balanceChanges": [
+        "Replaced Lash Out with Trailblaze",
+        "Lash Out on Hydreigon has changed to Night Daze, Sneasel changed to Feint Attack, Leafeon to Trailblaze, Grovyle to Trailblaze, Serperior to Petal Dance",
+        "Brave Bird has been changed to Starstriker",
+        "Forretress BST adjusted, Gyro Ball accuracy tweaked (nerf)",
+        "changed Teleport to have an additional flinch chance (for testing purposes)",
+        "various move nerfs",
+        "Yoshimoto's warrior skill tweaked (buff)"
+      ]
+    },
+
+    {
+      "version": "1.2.1",
+      "date": "2023-01-28",
+      "changes": [
+        "Various Bug Fixes"
+      ],
+      "balanceChanges": [
+        "changes to Chloroblast"
+      ]
+    },
+
+    {
+      "version": "1.2.0",
+      "date": "2023-01-28",
+      "changes": [
+        "changed \"other perfect links\" to 99%",
+        "fixed a bug with Splash causing Magikarp to go out of bounds",
+        "fixed a crash that happens when the Gallery is entered and a Pokemon with a long move description is viewed",
+        "fixed certain long item descriptions",
+        "added banners to infinite tower + terrera, altered illusio banners, portals and spawn points, altered banner locations and bell locations in Pugilis, and altered spawn points in Avia and Dragnor",
+        "painted grass tiles under jump tiles on avia to fix problems with certain AI functions",
+        "other non specific edits"
+      ],
+      "balanceChanges": [
+        "altered some move's powers/effects, Jolteon and Umbreon's stats have been altered",
+        "A new move range has been added, Chevron move range altered"
+      ]
+    },
+
+    {
+      "version": "1.1.0",
+      "date": "2022-08-11",
+      "changes": [
+        "Pokemon: Changed every Pokemon’s catch rate.",
+        "Warrior: Keiji in the “Legend of Ransei” story now starts with Shieldon.",
+        "Warrior: Various Warriors occupying the armies in Viperia, Avia, and Nixtorm have had their link% with their Pokemon altered slightly.",
+        "Event Speaker: Artist Implementation fixed."
+      ],
+      "balanceChanges": [
+        "Nerfs to Razor Leaf Power and Accuracy",
+        "Shadow Sneak now moves the user 2 squares forward."
+      ]
+    },
+
+    {
+      "version": "1.0.1",
+      "date": "2022-08-10",
+      "changes": [
+        "Pokemon: Some locations of Pokemon have changed slightly.",
+        "Pokemon: Flaaffy now evolves into Ampharos via Shiny Stone."
+      ],
+      "balanceChanges": [
+        "Head Smash and Mist Ball have been added, replacing Hyper Fang and Fire Blast."
+      ]
+    },
+
+    {
+      "version": "1.0.0",
+      "date": "2022-07-24",
+      "changes": [
+        "Sprites: A few title screen images have changed.",
+        "Battle Config: All maps now have a differently colored background. Rank 2 areas are meant to look like sunset while Rank 3 areas are supposed to look like night time versions of the Rank 1 areas.",
+        "Battle Config: Every area now has a bigger range of items.",
+        "Battle Config: Floating Rock Rank 2 now has 15 turns, Illusio has 20 turns.",
+        "Episode: Okunis, Ranmarus and Keijis Special Episodes are unlocked naturally.",
+        "Episode: The order of which episodes are unlocked have been vastly changed.",
+        "Text: Very slight changes to the text.",
+        "Item: Reaper Cloth removed, and replaced for Ice Stone.",
+        "Item: The Nugget item has been created, along with the Big Nugget. Their use is to be sold.",
+        "Item: All evolutionary items are cheaper than usual.",
+        "Scenario Appear Pokemon: All Pokemon have been marked as accessible to be caught (besides Legendary Pokemon).",
+        "Move Range: ~5 Move Ranges have been added, making moves more likely to be unique.",
+        "Scenario Kingdom: In the missions involving the goal of recruiting 40 warriors, every warlord now has their respective kingdom.",
+        "Move: 35 Moves have been added. ~5 have been replaced.",
+        "Move: Dig and Sky Drop go unused.",
+        "Move: All moves that have effects are amplified by 30% when the Pokemon is at 100% link.",
+        "Warrior Skill: Most warrior skills used by basic warriors now have the drawback of lowering defenses.",
+        "Warrior Skill: Motivate and Courage have been massively edited, along with Detox and Shout, and a few others.",
+        "Warrior Skill: Greed, Conquest, and Grand Serenity have been added.",
+        "Scenario Pokemon: Most Pokemon have been changed to have similar link percentages, unique warrior or otherwise.",
+        "Scenario Pokemon: Warriors in the main story of Conquest are much stronger than before to increase difficulty, along with some of those Pokemon being evolved.",
+        "Scenario Pokemon: All unique warriors are in each story (excluding the Player character).",
+        "Pokemon: All Pokemon have been rebalanced in stats. Stage 1 Pokemon with 2 stages have a total BST (HP plus Attack plus Defense plus Speed) of 635, Stage 2 Pokemon with 2 stages have a total of 835, Stage 1 Pokemon with 3 stages have a total of 585, Stage 2 Pokemon with 3 stages have a total of 735, Stage 3 Pokemon have a total of 885, Standalone Pokemon (ie Carnivine, Spiritomb, etc) have a total of 785. And Legendary Pokemon have a total of 1035.",
+        "Pokemon: Dusclops now evolves without any held item.",
+        "Pokemon: Eevee evolves into Glaceon with the Ice Stone, along with Snorunt into Glalie and Cubchoo into Beartic.",
+        "Pokemon: Eevee evolves into Espeon with a Dawn Stone, Umbreon with a Dusk Stone, and Leafeon with a Leaf Stone.",
+        "Pokemon: Even if a Pokemon evolves with a stone, they also must meet a stat requirement to evolve. This stat requirement is based on what the Pokemons stats would be at 30% (stage 1 3 stages), 45% (stage 1 2 stages), and 60% (stage 2 3 stages) with 15 IVs in each stat at normal Energy respectively.",
+        "Pokemon: Pokemon with low attack range tend to have higher movement range, and vice versa. There is no such thing as a pokemon having 1 or 2 Range naturally.",
+        "Pokemon: All Pokemon spawn in the areas of its type. Evolved Pokemon only spawn in the level 2 areas of its type, and basic pokemon of a type can show up in level 2 areas of adjacent kingdoms (ie Pichu in Chrysalia, Oshawott in Ignis).",
+        "Pokemon: Pokemon with the ability ‘Levitate’ now also have two other abilities.",
+        "Pokemon: Black Hole has been renamed to Pressure, and has been given to Mewtwo in replacement of Life Force.",
+        "Pokemon: A few Eeveelutions abilities have been adjusted.",
+        "Scenario Warrior: All of Nobunagas Army in the main story holds convenient items that make it more difficult to beat them. Their link %s with their Pokemon have been slightly boosted as well to make the main story more challenging.",
+        "Scenario Warrior: The Ninja story does not care about the type limitation it says it has lmfao",
+        "Scenario Warrior: The Recruit 40 Warriors mission only has 51 warriors in it to recruit.",
+        "Base Warrior: All Rank 1 unique warriors have a capacity of one (besides Ranmaru), All Rank 2 unique warriors have a capacity of three, All basic warriors have a capacity of two, and Rank 3’s have a capacity of four.",
+        "Base Warrior: Power, Wisdom and Charisma have been updated so that Power+Wisdom+Charisma for Rank 1 unique warriors are 200, normal warriors 225, Rank 2 unique warriors 250, and Rank 3’s add up to 275.",
+        "Base Warrior: Some character’s type proficiencies have changed.",
+        "Base Warrior: All characters that rank up now rank up with their perfect link at 50% (excluding Hideyoshi and the Player for rank 3).",
+        "Max Link: Every character now has a minimum of 2 perfect links (exception is Player and Nobunaga).",
+        "Max Link: All max links have been edited based on a formula.",
+        "Max Link: Every character can link with every Pokemon. The minimum % a Warrior can have with a Pokemon is 20%."
+      ],
+      "balanceChanges": [
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "gameId": "ultimate",
+  "latestDownloadVersion": "4.0.4",
+  "releases": [
+    {
+      "version": "4.0.4",
+      "releaseTag": "ultimate-v4.0.4",
+      "downloads": {
+        "xdelta": {
+          "fileName": "Pokemon.Conquest.Ultimate.v4.0.4.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.4/Pokemon.Conquest.Ultimate.v4.0.4.xdelta",
+          "sizeBytes": 8043546,
+          "sha256": "a2809da6c4dfe33f2795624c5a0afc894cd644190b19e5b7a5753c3ffa07898e"
+        },
+        "rlmod": {
+          "fileName": "Pokemon_Conquest__Ultimate_v4.0.4.rlmod",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.4/Pokemon_Conquest__Ultimate_v4.0.4.rlmod",
+          "sizeBytes": 10709626,
+          "sha256": "011289428e0ce4108f3a794ef54c5e6bc27219c1889dedb20f6aa2e02f73c705"
+        }
+      }
+    }
+  ]
+}

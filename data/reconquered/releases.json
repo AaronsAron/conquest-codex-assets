@@ -1,0 +1,175 @@
+{
+  "gameId": "reconquered",
+  "releases": [
+    {
+      "version": "3.2",
+      "date": "2024-04-20",
+      "changes": [
+        "Contact Flags should now properly reflect the move.",
+        "R Whimsicott",
+        "Two Heroes of Ransei has been majorly modified to become an increased challenge, it’s recommended you play every other story first!",
+        "Kommo-o’s Sprite has been updated",
+        "TargetedSpikes has been renamed to Lethal Spike",
+        "Solar Flash (Formerly Solar Beam) - 58 Power / 100% Accuracy / 3 Forward Range / Inactive Next Turn / 20% Chance to Lower Enemy Accuracy"
+      ]
+    },
+
+    {
+      "version": "3.1.5",
+      "date": "2023-08-22",
+      "changes": [
+        "Bastiodon is now properly a Rock/Flying Type.",
+        "Sen now PL’s with Gardevoir instead of RGallade."
+      ]
+    },
+
+    {
+      "version": "3.1",
+      "date": "2023-07-18",
+      "changes": [
+        "Zebstrika's Sprite has been readjusted to fit properly.",
+        "Aggron's Sprite properly reflects Head Smash (credit to @aaronsaron ).",
+        "All Swarm Pokémon now properly appear in every episode.",
+        "Cragspur's Shop in the Main Story is now Level 2",
+        "Removed Dragnor's Healing Banners",
+        "Each team in \"Two Heroes of Ransei\" now features 6 instead of 5 members.",
+        "Keiji alludes to stones in shops during the main story.",
+        "Each Side Story has been updated to feature more competent scaling difficulty-wise.",
+        "Leafeon now evolves via a Leaf Stone.",
+        "Sen and Masatsuna's PLs have changed to more accurately reflect their characters.",
+        "Seamitar Slash is now a Water type move.",
+        "Magma Burst is now Magma Surge (42 power, 90% accuracy, 2 tile column).",
+        "R Bastiodon is now Rock/Flying instead of Steel/Flying.",
+        "Luminous Wings is now a Rock type move with Chevron range."
+      ]
+    },
+
+    {
+      "version": "3.0",
+      "date": "2023-03-23",
+      "changes": [
+      ]
+    },
+
+    {
+      "version": "2.3",
+      "date": "2023-01-22",
+      "changes": [
+        "Flare Blitz now no longer does damage to the user and matches Brave Bird/Wild Charge.",
+        "Earthquake power dropped to 45 from 55.",
+        "Boomburst’s power raised to 60 from 56.",
+        "Pokemon who had Confidence now have new abilities:",
+        "Gardevoir - Share",
+        "Wigglytuff Line - Medic",
+        "Dragonite - Instinct",
+        "Cinccino Line - Tenacity",
+        "Leavanny - Shackle",
+        "Dunsparce and Absol have new Gallery Sprites.",
+        "Pursuit replaced by Spirit’s Rage (Spirit’s Rage (Spiritomb d135) - 41 Power / 100% Accuracy / Ghost / Diamond Range / Hits 2 to 3 Times / Zero Range Next Turn)"
+      ]
+    },
+
+    {
+      "version": "2.2",
+      "date": "2022-08-04",
+      "changes": [
+        "Flare Blitz, Wild Charge, Head Smash, and Pursuit now have movement flags.",
+        "Dunsparce has an updated sprite (thank you Snap)",
+        "Takahiro now has a proper link with the Venipede line.",
+        "Small misc text and item changes."
+      ]
+    },
+
+    {
+      "version": "2.1",
+      "date": "2022-06-07",
+      "changes": [
+        "Dusknoir now properly evolves with a Reaper Cloth instead of with a Potion",
+        "All RStyle Pokemon can be encountered in their type kingdoms",
+        "Carnivine is Floaty Bounce",
+        "Magoichi has Carnivine in Main Story",
+        "Hatsume has Drapion in Main Story",
+        "Golurk Evo condition is 110 Attack"
+      ]
+    },
+
+    {
+      "version": "2.0",
+      "date": "2022-06-01",
+      "changes": [
+      ]
+    },
+
+    {
+      "version": "1.5",
+      "date": "2022-03-19",
+      "changes": [
+      ]
+    },
+
+    {
+      "version": "1.4.1",
+      "date": "2021-12-24",
+      "changes": [
+        "Fixed abilities on 20 Pokemon throughout the game.",
+        "Muneshige now has Staravia instead of Starly in the Main Story (Improperly had Starly before)"
+      ]
+    },
+
+    {
+      "version": "1.4",
+      "date": "2021-12-19",
+      "changes": [
+        "All text changes are now added in RanseiLink itself, no .xdelta patch required.",
+        "An easter egg found with a wandering trader."
+      ]
+    },
+
+    {
+      "version": "1.3",
+      "date": "2021-12-13",
+      "changes": [
+        "Fixed Dusknoir’s Range to 3.",
+        "R-Style Audino",
+        "Ghastly Power (R Audino *Astonish*) 38 Power / 100% Accuracy / Ghost / Row of 3 Range / 30% Chance to Flinch / 30% Chance to Paralyze",
+        "R Audino: Move changed from 125 Attack to 145 Attack.",
+        "Spectra: Morinari now has R Audino instead of Spiritomb.",
+        "Changed Warlord Pokemon in Defeat Nobunaga stories.",
+        "Rank up changes for Hideyoshi, Nene, No.",
+        "Misc changes to Motochika and Motonari.",
+        "Hanbei and Kanbei are now unobtainable in the Main Story (They can be found and battled but cannot be recruited)."
+      ]
+    },
+
+    {
+      "version": "1.2",
+      "date": "2021-12-07",
+      "changes": [
+        "Fixed Serperior’s Typing to Grass/Dragon.",
+        "Drifloon: Move changed from Astonish to Sky Drop."
+      ]
+    },
+
+    {
+      "version": "1.1",
+      "date": "2021-12-05",
+      "changes": [
+        "Fixed Liquidation’s Typing from Normal to Water.",
+        "Bullet Seed (Simisage *Razor Leaf*) 31 Power / 100% Accuracy / 2 Forward Range / Hits 2 to 5 Times",
+        "Frenzy Plant (Sceptile *Leaf Storm*) 58 Power / 100% Accuracy / 2 Rows 2 Ahead Range / Inactive Next Turn",
+        "Soul Eater (Dusknoir *Dream Eater*) 48 Power / 100% Accuracy / 1 Forward Range / Heals User by Percentage of Damage",
+        "Mud-Slap - 26 Power",
+        "R Tepig: Move changed from Ember to Mud-Slap.",
+        "Dusknoir: Move changed from Shadow Ball to Soul Eater.",
+        "Leavanny - 55% Link"
+      ]
+    },
+
+    {
+      "version": "1.0",
+      "date": "2021-12-02",
+      "changes": [
+      ]
+    }
+  ]
+}
