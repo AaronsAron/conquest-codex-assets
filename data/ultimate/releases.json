@@ -112,10 +112,9 @@
       "version": "3.1.0",
       "date": "2025-03-10",
       "changes": [
-        "Muddy Water",
-        "Animation: Startup, projectile, and impact animation changed.",
-        "Convalesce: Duration changed from Three turns to One turn.",
-        "Soft Light: Duration changed from Three turns to One turn.",
+        "Muddy Water: Startup, projectile, and impact animation changed.",
+        "Convalesce: Duration changed from three turns to one turn.",
+        "Soft Light: Duration changed from three turns to one turn.",
         "Terumoto: Warrior Skill changed from Added Bonus to Top Speed.",
         "Updated all the icons for Armarouge.",
         "Updated the battle animations for Armarouge."
