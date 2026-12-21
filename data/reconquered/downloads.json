@@ -7,14 +7,14 @@
       "releaseTag": "reconquered-v3.2",
       "downloads": {
         "rlmod": {
-          "fileName": "Pokemon.Conquest.Reconquered.v3.2.rlmod",
-          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon.Conquest.Reconquered.v3.2.rlmod",
+          "fileName": "Pokemon_Conquest_Reconquered_v3.2.rlmod",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon_Conquest_Reconquered_v3.2.rlmod",
           "sizeBytes": 2778974,
           "sha256": "fbf27396f9a9891292534dd6bbeae3bafe75b3f3151b7f17bf4db1bf22ce2ab2"
         },
         "xdelta": {
-          "fileName": "Pokemon.Conquest.Reconquered.v3.2.xdelta",
-          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon.Conquest.Reconquered.v3.2.xdelta",
+          "fileName": "Pokemon_Conquest_Reconquered_v3.2.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon_Conquest_Reconquered_v3.2.xdelta",
           "sizeBytes": 6803381,
           "sha256": "f877b937490a02212677cc0de14761a25fcbcf7daa638f9b66853631e09bd154"
         }
