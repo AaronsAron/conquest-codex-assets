@@ -1,0 +1,23 @@
+{
+  "pokemonId": "golisopod",
+  "variantId": "default-alt",
+  "displayName": "Golisopod",
+  "tags": ["alternate", "default", "fully-evolved"],
+
+  "inheritsFrom": "default",
+
+  "animationFlags": {"asymmetric": false, "longAttack": false},
+
+  "credits": {
+    "animation": [
+      { "name": "Soulja", "role": "draw" }
+    ]
+  },
+
+  "dateModified": {
+    "animation": "2026-10-17"
+  },
+
+  "history": [],
+  "notes": ""
+}

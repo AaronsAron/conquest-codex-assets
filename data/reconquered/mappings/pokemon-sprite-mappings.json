@@ -384,7 +384,7 @@
       "displayName": "Shinx-Ransei",
 
       "pokemonId": "shinx",
-      "variantId": "default",
+      "variantId": "reconquered",
       "alternateSprites": {},
 
       "notes": ""
@@ -395,7 +395,7 @@
       "displayName": "Luxio-Ransei",
 
       "pokemonId": "luxio",
-      "variantId": "default",
+      "variantId": "reconquered",
       "alternateSprites": {},
 
       "notes": ""
@@ -406,7 +406,7 @@
       "displayName": "Luxray-Ransei",
 
       "pokemonId": "luxray",
-      "variantId": "default",
+      "variantId": "reconquered",
       "alternateSprites": {},
 
       "notes": ""
@@ -605,7 +605,10 @@
 
       "pokemonId": "dunsparce",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -616,7 +619,10 @@
 
       "pokemonId": "dudunsparce",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -660,7 +666,10 @@
 
       "pokemonId": "golurk",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1089,7 +1098,10 @@
 
       "pokemonId": "jangmo-o",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1100,7 +1112,10 @@
 
       "pokemonId": "hakamo-o",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1111,7 +1126,10 @@
 
       "pokemonId": "kommo-o",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1155,7 +1173,9 @@
 
       "pokemonId": "snom",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1166,7 +1186,10 @@
 
       "pokemonId": "frosmoth",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1375,7 +1398,10 @@
 
       "pokemonId": "bulbasaur",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -1386,7 +1412,10 @@
 
       "pokemonId": "ivysaur",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -2057,7 +2086,10 @@
 
       "pokemonId": "heracross",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },

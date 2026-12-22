@@ -33,7 +33,17 @@
                               "emotions": {}
                             }
                   },
-            "alternates": {}
+            "alternates": {
+                    "battleAnimation": [
+                              {
+                                          "id": "alternate-default",
+                                          "path": "pokemon/golisopod/alternate-default/battle/animation.png",
+                                          "animationFlags": {"asymmetric": false, "longAttack": false},
+                                          "artists": ["Soulja"],
+                                          "dateModified": "2026-10-17"
+                                        }
+                            ]
+                  }
           }
     }
 }

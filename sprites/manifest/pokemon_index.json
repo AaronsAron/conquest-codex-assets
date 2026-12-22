@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:06:23-05:00",
+  "generatedAt": "2026-12-21T19:03:14-05:00",
   "assetBase": "https://raw.githubusercontent.com/AaronsAron/conquest-codex-assets/main/sprites/",
   "rows": [
       {
@@ -11443,6 +11443,46 @@
   
       {
             "pokemonId": "shinx",
+            "variantId": "reconquered",
+            "displayName": "Shinx-Reconquered",
+            "nationalDexNumber": 403,
+            "types": ["electric", "dark"],
+            "tags": ["reconquered", "unevolved"],
+            "thumb": {
+                    "icon": "pokemon/shinx/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 200,
+                    "attack": 85,
+                    "defense": 73,
+                    "speed": 95,
+                    "bst": 453
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/shinx.json#reconquered"
+          },
+  
+      {
+            "pokemonId": "shinx",
             "variantId": "shiny",
             "displayName": "Shinx-Shiny",
             "nationalDexNumber": 403,
@@ -11520,6 +11560,47 @@
                     "artistsEmotions": ["Koei Tecmo"]
                   },
             "detail": "manifest/pokemon/luxio.json#default"
+          },
+  
+      {
+            "pokemonId": "luxio",
+            "variantId": "reconquered",
+            "displayName": "Luxio-Reconquered",
+            "nationalDexNumber": 404,
+            "types": ["electric", "dark"],
+            "tags": ["reconquered", "not-fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/luxio/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 230,
+                    "attack": 175,
+                    "defense": 103,
+                    "speed": 125,
+                    "bst": 633
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/luxio.json#reconquered"
           },
   
       {
@@ -11602,6 +11683,47 @@
                     "artistsEmotions": ["Koei Tecmo"]
                   },
             "detail": "manifest/pokemon/luxray.json#default"
+          },
+  
+      {
+            "pokemonId": "luxray",
+            "variantId": "reconquered",
+            "displayName": "Luxray-Reconquered",
+            "nationalDexNumber": 405,
+            "types": ["electric", "dark"],
+            "tags": ["reconquered", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/luxray/reconquered/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": true
+                  },
+            "stats": {
+                    "hp": 270,
+                    "attack": 245,
+                    "defense": 163,
+                    "speed": 145,
+                    "bst": 823
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01",
+                    "dateModifiedEmotionsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsIcons": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsPortraits": ["Koei Tecmo", "WhatAUsernameIHave"],
+                    "artistsEmotions": ["Koei Tecmo", "WhatAUsernameIHave"]
+                  },
+            "detail": "manifest/pokemon/luxray.json#reconquered"
           },
   
       {
@@ -20957,6 +21079,46 @@
           },
   
       {
+            "pokemonId": "golett",
+            "variantId": "default",
+            "displayName": "Golett",
+            "nationalDexNumber": 622,
+            "types": ["ground", "ghost"],
+            "tags": ["default", "unevolved"],
+            "thumb": {
+                    "icon": "pokemon/golett/default/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 228,
+                    "attack": 153,
+                    "defense": 105,
+                    "speed": 75,
+                    "bst": 561
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-04-01",
+                    "dateModifiedAnimation": "2026-04-01",
+                    "dateModifiedIcons": "2026-04-01",
+                    "dateModifiedPortraitsMax": "2026-04-01"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Snap", "GameFreak", "WhatAUsernameIHave"],
+                    "artistsAnimation": ["Snap"],
+                    "artistsIcons": ["Snap"],
+                    "artistsPortraits": ["GameFreak", "WhatAUsernameIHave"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/golett.json#default"
+          },
+  
+      {
             "pokemonId": "golurk",
             "variantId": "default",
             "displayName": "Golurk",
@@ -22734,6 +22896,46 @@
                     "artistsEmotions": []
                   },
             "detail": "manifest/pokemon/malamar.json#default"
+          },
+  
+      {
+            "pokemonId": "barbaracle",
+            "variantId": "default",
+            "displayName": "Barbaracle",
+            "nationalDexNumber": 689,
+            "types": ["rock", "water"],
+            "tags": ["default", "fully-evolved"],
+            "thumb": {
+                    "icon": "pokemon/barbaracle/default/icons/full-left.png"
+                  },
+            "has": {
+                    "animation": true,
+                    "icons": true,
+                    "profile": true,
+                    "intro": true,
+                    "emotions": false
+                  },
+            "stats": {
+                    "hp": 254,
+                    "attack": 215,
+                    "defense": 206,
+                    "speed": 141,
+                    "bst": 816
+                  },
+            "sortKeys": {
+                    "dateModifiedMax": "2026-10-18",
+                    "dateModifiedAnimation": "2026-10-18",
+                    "dateModifiedIcons": "2026-10-18",
+                    "dateModifiedPortraitsMax": "2026-10-18"
+                  },
+            "searchKeys": {
+                    "artistsAll": ["Soulja", "Aaron's Aron", "GameFreak"],
+                    "artistsAnimation": ["Soulja"],
+                    "artistsIcons": ["Soulja", "Aaron's Aron"],
+                    "artistsPortraits": ["GameFreak", "Aaron's Aron"],
+                    "artistsEmotions": []
+                  },
+            "detail": "manifest/pokemon/barbaracle.json#default"
           },
   
       {

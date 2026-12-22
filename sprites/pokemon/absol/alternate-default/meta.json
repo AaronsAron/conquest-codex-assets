@@ -1,0 +1,31 @@
+{
+  "pokemonId": "absol",
+  "variantId": "default-alt",
+  "displayName": "Absol",
+  "tags": ["alternate", "default", "fully-evolved"],
+
+  "inheritsFrom": "default",
+
+  "credits": {
+    "portraits": {
+      "profile": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "WhatAUsernameIHave", "role": "convert" }
+      ],
+      "intro": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "WhatAUsernameIHave", "role": "convert" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

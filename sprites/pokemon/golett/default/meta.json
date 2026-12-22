@@ -1,0 +1,63 @@
+{
+  "pokemonId": "golett",
+  "variantId": "default",
+  "displayName": "Golett",
+  "tags": ["default", "unevolved"],
+
+  "nationalDexNumber": 622,
+  "types": ["ground", "ghost"],
+  "baseStats": {
+    "hp": 59,
+    "atk": 74,
+    "def": 50,
+    "spa": 35,
+    "spd": 50,
+    "spe": 35
+  },
+  "stats": {
+    "hp": 228,
+    "attack": 153,
+    "defense": 105,
+    "speed": 75,
+    "bst": 561
+  },
+
+  "inheritsFrom": null,
+
+  "animationFlags": {"asymmetric": false, "longAttack": false},
+
+  "idleMotion": "grounded",
+
+  "portraitEmotions": [],
+
+  "credits": {
+    "animation": [
+      { "name": "Snap", "role": "draw" }
+    ],
+    "icons": [
+      { "name": "Snap", "role": "draw" }
+    ],
+    "portraits": {
+      "profile": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "WhatAUsernameIHave", "role": "convert" }
+      ],
+      "intro": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "WhatAUsernameIHave", "role": "convert" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "animation": "2026-04-01",
+    "icons": "2026-04-01",
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

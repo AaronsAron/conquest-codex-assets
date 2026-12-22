@@ -1,0 +1,27 @@
+{
+  "pokemonId": "snom",
+  "variantId": "default-alt",
+  "displayName": "Snom",
+  "tags": ["alternate", "default", "unevolved"],
+
+  "inheritsFrom": "default",
+
+  "credits": {
+    "portraits": {
+      "intro": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "WhatAUsernameIHave", "role": "convert" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "portraits": {
+      "profile": "2026-04-01",
+      "intro": "2026-04-01"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

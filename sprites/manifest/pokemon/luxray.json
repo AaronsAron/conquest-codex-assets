@@ -40,6 +40,44 @@
             "alternates": {}
           },
   
+      "reconquered": {
+            "displayName": "Luxray-Reconquered",
+            "types": ["electric", "dark"],
+            "tags": ["reconquered", "fully-evolved"],
+            "stats": {
+                    "hp": 270,
+                    "attack": 245,
+                    "defense": 163,
+                    "speed": 145,
+                    "bst": 823
+                  },
+            "animationFlags": {"asymmetric": false, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": ["default", "fierce", "shocked"],
+            "paths": {
+                    "meta": "pokemon/luxray/reconquered/meta.json",
+                    "battle": {
+                              "animation": "pokemon/luxray/reconquered/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/luxray/reconquered/icons/full-left.png",
+                              "fullRight": "pokemon/luxray/reconquered/icons/full-right.png",
+                              "croppedLeft": "pokemon/luxray/reconquered/icons/cropped-left.png",
+                              "croppedRight": "pokemon/luxray/reconquered/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/luxray/reconquered/portraits/profile.png",
+                              "intro": "pokemon/luxray/reconquered/portraits/intro.png",
+                              "emotions": {
+                                          "default": "pokemon/luxray/reconquered/portraits/default.png",
+                                          "fierce": "pokemon/luxray/reconquered/portraits/fierce.png",
+                                          "shocked": "pokemon/luxray/reconquered/portraits/shocked.png"
+                                        }
+                            }
+                  },
+            "alternates": {}
+          },
+  
       "shiny": {
             "displayName": "Luxray-Shiny",
             "types": ["electric"],

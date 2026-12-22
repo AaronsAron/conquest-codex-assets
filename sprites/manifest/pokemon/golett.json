@@ -1,0 +1,39 @@
+{
+  "pokemonId": "golett",
+  "nationalDexNumber": 622,
+  "variants": {
+      "default": {
+            "displayName": "Golett",
+            "types": ["ground", "ghost"],
+            "tags": ["default", "unevolved"],
+            "stats": {
+                    "hp": 228,
+                    "attack": 153,
+                    "defense": 105,
+                    "speed": 75,
+                    "bst": 561
+                  },
+            "animationFlags": {"asymmetric": false, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": [],
+            "paths": {
+                    "meta": "pokemon/golett/default/meta.json",
+                    "battle": {
+                              "animation": "pokemon/golett/default/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/golett/default/icons/full-left.png",
+                              "fullRight": "pokemon/golett/default/icons/full-right.png",
+                              "croppedLeft": "pokemon/golett/default/icons/cropped-left.png",
+                              "croppedRight": "pokemon/golett/default/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/golett/default/portraits/profile.png",
+                              "intro": "pokemon/golett/default/portraits/intro.png",
+                              "emotions": {}
+                            }
+                  },
+            "alternates": {}
+          }
+    }
+}

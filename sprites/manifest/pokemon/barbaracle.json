@@ -1,0 +1,39 @@
+{
+  "pokemonId": "barbaracle",
+  "nationalDexNumber": 689,
+  "variants": {
+      "default": {
+            "displayName": "Barbaracle",
+            "types": ["rock", "water"],
+            "tags": ["default", "fully-evolved"],
+            "stats": {
+                    "hp": 254,
+                    "attack": 215,
+                    "defense": 206,
+                    "speed": 141,
+                    "bst": 816
+                  },
+            "animationFlags": {"asymmetric": true, "longAttack": false},
+            "idleMotion": "grounded",
+            "portraitEmotions": [],
+            "paths": {
+                    "meta": "pokemon/barbaracle/default/meta.json",
+                    "battle": {
+                              "animation": "pokemon/barbaracle/default/battle/animation.png"
+                            },
+                    "icons": {
+                              "fullLeft": "pokemon/barbaracle/default/icons/full-left.png",
+                              "fullRight": "pokemon/barbaracle/default/icons/full-right.png",
+                              "croppedLeft": "pokemon/barbaracle/default/icons/cropped-left.png",
+                              "croppedRight": "pokemon/barbaracle/default/icons/cropped-right.png"
+                            },
+                    "portraits": {
+                              "profile": "pokemon/barbaracle/default/portraits/profile.png",
+                              "intro": "pokemon/barbaracle/default/portraits/intro.png",
+                              "emotions": {}
+                            }
+                  },
+            "alternates": {}
+          }
+    }
+}

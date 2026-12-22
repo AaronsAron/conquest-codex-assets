@@ -1,0 +1,64 @@
+{
+  "pokemonId": "barbaracle",
+  "variantId": "default",
+  "displayName": "Barbaracle",
+  "tags": ["default", "fully-evolved"],
+
+  "nationalDexNumber": 689,
+  "types": ["rock", "water"],
+  "baseStats": {
+    "hp": 72,
+    "atk": 105,
+    "def": 115,
+    "spa": 54,
+    "spd": 86,
+    "spe": 68
+  },
+  "stats": {
+    "hp": 254,
+    "attack": 215,
+    "defense": 206,
+    "speed": 141,
+    "bst": 816
+  },
+
+  "inheritsFrom": null,
+
+  "animationFlags": {"asymmetric": true, "longAttack": false},
+
+  "idleMotion": "grounded",
+
+  "portraitEmotions": [],
+
+  "credits": {
+    "animation": [
+      { "name": "Soulja", "role": "draw" }
+    ],
+    "icons": [
+      { "name": "Soulja", "role": "draw" },
+      { "name": "Aaron's Aron", "role": "convert" }
+    ],
+    "portraits": {
+      "profile": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "Aaron's Aron", "role": "convert" }
+      ],
+      "intro": [
+        { "name": "GameFreak", "role": "draw" },
+        { "name": "Aaron's Aron", "role": "convert" }
+      ]
+    }
+  },
+
+  "dateModified": {
+    "animation": "2026-10-18",
+    "icons": "2026-10-18",
+    "portraits": {
+      "profile": "2026-10-18",
+      "intro": "2026-10-18"
+    }
+  },
+
+  "history": [],
+  "notes": ""
+}

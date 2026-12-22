@@ -1,21 +1,21 @@
 {
   "run": {
-      "generatedAt": "2026-12-13T22:06:23-05:00",
+      "generatedAt": "2026-12-21T19:03:14-05:00",
       "assetsRepoRoot": "C:\\Users\\aaron\\Documents\\ConquestCodex\\GitHub\\conquest-codex-assets",
       "pokemonRoot": "C:\\Users\\aaron\\Documents\\ConquestCodex\\GitHub\\conquest-codex-assets\\sprites\\pokemon",
       "manifestRoot": "C:\\Users\\aaron\\Documents\\ConquestCodex\\GitHub\\conquest-codex-assets\\sprites\\manifest",
       "assetBase": "https://raw.githubusercontent.com/AaronsAron/conquest-codex-assets/main/sprites/"
     },
   "counts": {
-      "pokemonFolders": 440,
-      "variantFolders": 678,
-      "primaryVariants": 674,
-      "derivedVariants": 4,
-      "metaParsed": 678,
-      "metaParsedWithRepair": 1,
+      "pokemonFolders": 442,
+      "variantFolders": 698,
+      "primaryVariants": 679,
+      "derivedVariants": 19,
+      "metaParsed": 698,
+      "metaParsedWithRepair": 0,
       "metaErrors": 0,
-      "rowsWritten": 674,
-      "detailFilesWritten": 440
+      "rowsWritten": 679,
+      "detailFilesWritten": 442
     },
   "errors": [],
   "warnings": []
