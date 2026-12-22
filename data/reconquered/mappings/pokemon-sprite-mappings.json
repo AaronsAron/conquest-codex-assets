@@ -583,7 +583,10 @@
 
       "pokemonId": "ferroseed",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
@@ -594,7 +597,10 @@
 
       "pokemonId": "ferrothorn",
       "variantId": "default",
-      "alternateSprites": {},
+      "alternateSprites": {
+            "profile": "alternate-default",
+            "intro": "alternate-default"
+      },
 
       "notes": ""
     },
