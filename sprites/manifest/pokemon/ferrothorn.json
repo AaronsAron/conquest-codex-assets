@@ -33,7 +33,19 @@
                               "emotions": {}
                             }
                   },
-            "alternates": {}
+            "alternates": {
+                    "portraits": [
+                              {
+                                          "id": "alternate-default",
+                                          "paths": {
+                                                        "profile": "pokemon/ferrothorn/alternate-default/portraits/profile.png",
+                                                        "intro": "pokemon/ferrothorn/alternate-default/portraits/intro.png"
+                                                      },
+                                          "artists": ["GameFreak", "WhatAUsernameIHave"],
+                                          "dateModified": "2026-04-01"
+                                        }
+                            ]
+                  }
           }
     }
 }

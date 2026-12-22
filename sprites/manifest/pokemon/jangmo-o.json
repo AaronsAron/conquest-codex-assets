@@ -33,7 +33,19 @@
                               "emotions": {}
                             }
                   },
-            "alternates": {}
+            "alternates": {
+                    "portraits": [
+                              {
+                                          "id": "alternate-default",
+                                          "paths": {
+                                                        "profile": "pokemon/jangmo-o/alternate-default/portraits/profile.png",
+                                                        "intro": "pokemon/jangmo-o/alternate-default/portraits/intro.png"
+                                                      },
+                                          "artists": ["GameFreak", "WhatAUsernameIHave"],
+                                          "dateModified": "2026-04-01"
+                                        }
+                            ]
+                  }
           }
     }
 }
