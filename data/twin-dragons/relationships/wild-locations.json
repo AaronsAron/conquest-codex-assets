@@ -1,0 +1,1679 @@
+{
+  "schemaVersion": 1,
+
+  "_documentation": {
+      "description": "Manually maintained wild Pokemon encounter pools by location and minimum building level. The template is generated from battle-type buildings in raw/buildings.json.",
+      "locationKey": "Each key under locations is the game-local buildingIndex from raw/buildings.json. The buildingIndex is the authoritative connector for the location within this game.",
+      "pokemonValues": "Values in level1, level2, and level3 are objects containing the game-local pokemonIndex and the corresponding displayName from mappings/pokemon-sprite-mappings.json. pokemonIndex is the authoritative connector within this game; pokemonName is included for readability and auditing.",
+      "levelMeaning": {
+            "level1": "Pokemon available when the location is at building level 1.",
+            "level2": "Pokemon first added when the location reaches building level 2.",
+            "level3": "Pokemon first added when the location reaches building level 3."
+          },
+      "inheritance": "Encounter levels are cumulative. A level 2 location includes the Pokemon listed under level1 and level2. A level 3 location includes the Pokemon listed under level1, level2, and level3. List each Pokemon only at the minimum level where it first becomes available.",
+      "specialLocations": "Dedicated legendary encounter locations should list their Pokemon under level1, with level2 and level3 left empty, because those locations do not use normal building-level encounter progression. Any event, story, or unlock requirements are stored elsewhere.",
+      "placeholder": "Every generated level initially contains an example Pokemon object to make manual editing and formatting clear. Replace every placeholder with the correct pokemonIndex and pokemonName. Use an empty array when a level adds no Pokemon.",
+      "maintenance": "This file is intended to be generated once per game and then manually reviewed. Do not regenerate with --force after manual edits unless the game's building roster has changed and replacing the reviewed encounter data is intentional."
+    },
+
+  "locations": {
+    "4": {
+      "buildingId": "farm",
+      "displayName": "Farm",
+
+      "kingdomIndex": 0,
+      "kingdomName": "Aurora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" },
+                { "pokemonIndex": 184, "pokemonName": "Audino" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 20, "pokemonName": "Jigglypuff" },
+                { "pokemonIndex": 26, "pokemonName": "Staravia" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "5": {
+      "buildingId": "ravine",
+      "displayName": "Ravine",
+
+      "kingdomIndex": 0,
+      "kingdomName": "Aurora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" },
+                { "pokemonIndex": 184, "pokemonName": "Audino" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 20, "pokemonName": "Jigglypuff" },
+                { "pokemonIndex": 26, "pokemonName": "Staravia" }
+              ],
+              "level3": [
+                { "pokemonIndex": 21, "pokemonName": "Wigglytuff" },
+                { "pokemonIndex": 27, "pokemonName": "Staraptor" },
+                { "pokemonIndex": 29, "pokemonName": "Bibarel" },
+                { "pokemonIndex": 58, "pokemonName": "Persian" },
+                { "pokemonIndex": 96, "pokemonName": "Cinccino" },
+                { "pokemonIndex": 169, "pokemonName": "Braviary" },
+                { "pokemonIndex": 178, "pokemonName": "Snorlax" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "6": {
+      "buildingId": "sacred-ruins",
+      "displayName": "Sacred Ruins",
+
+      "kingdomIndex": 0,
+      "kingdomName": "Aurora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 198, "pokemonName": "Arceus" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "11": {
+      "buildingId": "cave",
+      "displayName": "Cave",
+
+      "kingdomIndex": 1,
+      "kingdomName": "Ignis",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" }
+              ],
+              "level2": [
+                { "pokemonIndex": 37, "pokemonName": "Lampent" },
+                { "pokemonIndex": 109, "pokemonName": "Charmeleon" },
+                { "pokemonIndex": 115, "pokemonName": "Monferno" },
+                { "pokemonIndex": 121, "pokemonName": "Pignite" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "12": {
+      "buildingId": "floating-rock",
+      "displayName": "Floating Rock",
+
+      "kingdomIndex": 1,
+      "kingdomName": "Ignis",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 37, "pokemonName": "Lampent" },
+                { "pokemonIndex": 109, "pokemonName": "Charmeleon" },
+                { "pokemonIndex": 115, "pokemonName": "Monferno" },
+                { "pokemonIndex": 121, "pokemonName": "Pignite" }
+              ],
+              "level3": [
+                { "pokemonIndex": 3, "pokemonName": "Flareon" },
+                { "pokemonIndex": 38, "pokemonName": "Chandelure" },
+                { "pokemonIndex": 110, "pokemonName": "Charizard" },
+                { "pokemonIndex": 116, "pokemonName": "Infernape" },
+                { "pokemonIndex": 122, "pokemonName": "Emboar" },
+                { "pokemonIndex": 138, "pokemonName": "Simisear" },
+                { "pokemonIndex": 142, "pokemonName": "Darmanitan" },
+                { "pokemonIndex": 173, "pokemonName": "Volcarona" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "13": {
+      "buildingId": "shrine-of-truth",
+      "displayName": "Shrine of Truth",
+
+      "kingdomIndex": 1,
+      "kingdomName": "Ignis",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 196, "pokemonName": "Reshiram" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "18": {
+      "buildingId": "ravine",
+      "displayName": "Ravine",
+
+      "kingdomIndex": 2,
+      "kingdomName": "Fontaine",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 189, "pokemonName": "Lapras" }
+              ],
+              "level2": [
+                { "pokemonIndex": 60, "pokemonName": "Sealeo" },
+                { "pokemonIndex": 106, "pokemonName": "Dewott" },
+                { "pokemonIndex": 133, "pokemonName": "Prinplup" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "19": {
+      "buildingId": "farm",
+      "displayName": "Farm",
+
+      "kingdomIndex": 2,
+      "kingdomName": "Fontaine",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" },
+                { "pokemonIndex": 189, "pokemonName": "Lapras" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 60, "pokemonName": "Sealeo" },
+                { "pokemonIndex": 106, "pokemonName": "Dewott" },
+                { "pokemonIndex": 133, "pokemonName": "Prinplup" }
+              ],
+              "level3": [
+                { "pokemonIndex": 1, "pokemonName": "Vaporeon" },
+                { "pokemonIndex": 13, "pokemonName": "Gyarados" },
+                { "pokemonIndex": 18, "pokemonName": "Quagsire" },
+                { "pokemonIndex": 29, "pokemonName": "Bibarel" },
+                { "pokemonIndex": 61, "pokemonName": "Walrein" },
+                { "pokemonIndex": 107, "pokemonName": "Samurott" },
+                { "pokemonIndex": 134, "pokemonName": "Empoleon" },
+                { "pokemonIndex": 140, "pokemonName": "Simipour" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "25": {
+      "buildingId": "sky-garden",
+      "displayName": "Sky Garden",
+
+      "kingdomIndex": 3,
+      "kingdomName": "Violight",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 179, "pokemonName": "Emolga" }
+              ],
+              "level2": [
+                { "pokemonIndex": 15, "pokemonName": "Pikachu" },
+                { "pokemonIndex": 34, "pokemonName": "Luxio" },
+                { "pokemonIndex": 45, "pokemonName": "Flaaffy" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "26": {
+      "buildingId": "floating-rock",
+      "displayName": "Floating Rock",
+
+      "kingdomIndex": 3,
+      "kingdomName": "Violight",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 179, "pokemonName": "Emolga" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 15, "pokemonName": "Pikachu" },
+                { "pokemonIndex": 34, "pokemonName": "Luxio" },
+                { "pokemonIndex": 45, "pokemonName": "Flaaffy" }
+              ],
+              "level3": [
+                { "pokemonIndex": 2, "pokemonName": "Jolteon" },
+                { "pokemonIndex": 16, "pokemonName": "Raichu" },
+                { "pokemonIndex": 35, "pokemonName": "Luxray" },
+                { "pokemonIndex": 46, "pokemonName": "Ampharos" },
+                { "pokemonIndex": 74, "pokemonName": "Zebstrika" },
+                { "pokemonIndex": 147, "pokemonName": "Galvantula" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "27": {
+      "buildingId": "idyllic-skies",
+      "displayName": "Idyllic Skies",
+
+      "kingdomIndex": 3,
+      "kingdomName": "Violight",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 197, "pokemonName": "Zekrom" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "32": {
+      "buildingId": "ravine",
+      "displayName": "Ravine",
+
+      "kingdomIndex": 4,
+      "kingdomName": "Greenleaf",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 185, "pokemonName": "Carnivine" }
+              ],
+              "level2": [
+                { "pokemonIndex": 118, "pokemonName": "Servine" },
+                { "pokemonIndex": 124, "pokemonName": "Swadloon" },
+                { "pokemonIndex": 130, "pokemonName": "Grovyle" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "33": {
+      "buildingId": "farm",
+      "displayName": "Farm",
+
+      "kingdomIndex": 4,
+      "kingdomName": "Greenleaf",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 42, "pokemonName": "Petilil" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 47, "pokemonName": "Cottonee" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 117, "pokemonName": "Snivy" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 129, "pokemonName": "Treecko" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 135, "pokemonName": "Pansage" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" },
+                { "pokemonIndex": 185, "pokemonName": "Carnivine" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 118, "pokemonName": "Servine" },
+                { "pokemonIndex": 124, "pokemonName": "Swadloon" },
+                { "pokemonIndex": 130, "pokemonName": "Grovyle" }
+              ],
+              "level3": [
+                { "pokemonIndex": 6, "pokemonName": "Leafeon" },
+                { "pokemonIndex": 43, "pokemonName": "Lilligant" },
+                { "pokemonIndex": 48, "pokemonName": "Whimsicott" },
+                { "pokemonIndex": 119, "pokemonName": "Serperior" },
+                { "pokemonIndex": 125, "pokemonName": "Leavanny" },
+                { "pokemonIndex": 131, "pokemonName": "Sceptile" },
+                { "pokemonIndex": 136, "pokemonName": "Simisage" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "39": {
+      "buildingId": "snowy-mountain",
+      "displayName": "Snowy Mountain",
+
+      "kingdomIndex": 5,
+      "kingdomName": "Nixtorm",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 103, "pokemonName": "Cubchoo" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 189, "pokemonName": "Lapras" }
+              ],
+              "level2": [
+                { "pokemonIndex": 60, "pokemonName": "Sealeo" }
+              ],
+              "level3": [
+                { "pokemonIndex": 181, "pokemonName": "Weavile" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "40": {
+      "buildingId": "sky-garden",
+      "displayName": "Sky Garden",
+
+      "kingdomIndex": 5,
+      "kingdomName": "Nixtorm",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 103, "pokemonName": "Cubchoo" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 189, "pokemonName": "Lapras" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 60, "pokemonName": "Sealeo" }
+              ],
+              "level3": [
+                { "pokemonIndex": 7, "pokemonName": "Glaceon" },
+                { "pokemonIndex": 61, "pokemonName": "Walrein" },
+                { "pokemonIndex": 93, "pokemonName": "Glalie" },
+                { "pokemonIndex": 94, "pokemonName": "Froslass" },
+                { "pokemonIndex": 104, "pokemonName": "Beartic" },
+                { "pokemonIndex": 181, "pokemonName": "Weavile" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "41": {
+      "buildingId": "icy-peak",
+      "displayName": "Icy Peak",
+
+      "kingdomIndex": 5,
+      "kingdomName": "Nixtorm",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 191, "pokemonName": "Articuno" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "46": {
+      "buildingId": "park",
+      "displayName": "Park",
+
+      "kingdomIndex": 6,
+      "kingdomName": "Pugilis",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" }
+              ],
+              "level2": [
+                { "pokemonIndex": 98, "pokemonName": "Machoke" },
+                { "pokemonIndex": 101, "pokemonName": "Gurdurr" },
+                { "pokemonIndex": 115, "pokemonName": "Monferno" },
+                { "pokemonIndex": 121, "pokemonName": "Pignite" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "47": {
+      "buildingId": "farm",
+      "displayName": "Farm",
+
+      "kingdomIndex": 6,
+      "kingdomName": "Pugilis",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 105, "pokemonName": "Oshawott" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 114, "pokemonName": "Chimchar" },
+                { "pokemonIndex": 120, "pokemonName": "Tepig" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 137, "pokemonName": "Pansear" },
+                { "pokemonIndex": 139, "pokemonName": "Panpour" },
+                { "pokemonIndex": 141, "pokemonName": "Darumaka" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 9, "pokemonName": "Kirlia" },
+                { "pokemonIndex": 98, "pokemonName": "Machoke" },
+                { "pokemonIndex": 101, "pokemonName": "Gurdurr" },
+                { "pokemonIndex": 115, "pokemonName": "Monferno" },
+                { "pokemonIndex": 121, "pokemonName": "Pignite" }
+              ],
+              "level3": [
+                { "pokemonIndex": 11, "pokemonName": "Gallade" },
+                { "pokemonIndex": 50, "pokemonName": "Lucario" },
+                { "pokemonIndex": 88, "pokemonName": "Toxicroak" },
+                { "pokemonIndex": 99, "pokemonName": "Machamp" },
+                { "pokemonIndex": 102, "pokemonName": "Conkeldurr" },
+                { "pokemonIndex": 116, "pokemonName": "Infernape" },
+                { "pokemonIndex": 122, "pokemonName": "Emboar" },
+                { "pokemonIndex": 165, "pokemonName": "Scrafty" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "53": {
+      "buildingId": "cave",
+      "displayName": "Cave",
+
+      "kingdomIndex": 7,
+      "kingdomName": "Viperia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 176, "pokemonName": "Beedrill" }
+              ],
+              "level2": [
+                { "pokemonIndex": 23, "pokemonName": "Golbat" },
+                { "pokemonIndex": 31, "pokemonName": "Whirlipede" },
+                { "pokemonIndex": 112, "pokemonName": "Haunter" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "54": {
+      "buildingId": "park",
+      "displayName": "Park",
+
+      "kingdomIndex": 7,
+      "kingdomName": "Viperia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 176, "pokemonName": "Beedrill" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 23, "pokemonName": "Golbat" },
+                { "pokemonIndex": 31, "pokemonName": "Whirlipede" },
+                { "pokemonIndex": 112, "pokemonName": "Haunter" }
+              ],
+              "level3": [
+                { "pokemonIndex": 24, "pokemonName": "Crobat" },
+                { "pokemonIndex": 32, "pokemonName": "Scolipede" },
+                { "pokemonIndex": 54, "pokemonName": "Arbok" },
+                { "pokemonIndex": 88, "pokemonName": "Toxicroak" },
+                { "pokemonIndex": 113, "pokemonName": "Gengar" },
+                { "pokemonIndex": 156, "pokemonName": "Drapion" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "60": {
+      "buildingId": "farm",
+      "displayName": "Farm",
+
+      "kingdomIndex": 8,
+      "kingdomName": "Terrera",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" }
+              ],
+              "level2": [
+                { "pokemonIndex": 66, "pokemonName": "Krokorok" },
+                { "pokemonIndex": 79, "pokemonName": "Pupitar" },
+                { "pokemonIndex": 85, "pokemonName": "Gabite" },
+                { "pokemonIndex": 160, "pokemonName": "Rhydon" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "61": {
+      "buildingId": "park",
+      "displayName": "Park",
+
+      "kingdomIndex": 8,
+      "kingdomName": "Terrera",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 66, "pokemonName": "Krokorok" },
+                { "pokemonIndex": 79, "pokemonName": "Pupitar" },
+                { "pokemonIndex": 85, "pokemonName": "Gabite" },
+                { "pokemonIndex": 160, "pokemonName": "Rhydon" }
+              ],
+              "level3": [
+                { "pokemonIndex": 18, "pokemonName": "Quagsire" },
+                { "pokemonIndex": 67, "pokemonName": "Krookodile" },
+                { "pokemonIndex": 86, "pokemonName": "Garchomp" },
+                { "pokemonIndex": 152, "pokemonName": "Excadrill" },
+                { "pokemonIndex": 161, "pokemonName": "Rhyperior" },
+                { "pokemonIndex": 175, "pokemonName": "Steelix" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "62": {
+      "buildingId": "ancient-cave",
+      "displayName": "Ancient Cave",
+
+      "kingdomIndex": 8,
+      "kingdomName": "Terrera",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 193, "pokemonName": "Groudon" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "67": {
+      "buildingId": "sky-garden",
+      "displayName": "Sky Garden",
+
+      "kingdomIndex": 9,
+      "kingdomName": "Avia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 179, "pokemonName": "Emolga" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 23, "pokemonName": "Golbat" },
+                { "pokemonIndex": 26, "pokemonName": "Staravia" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "68": {
+      "buildingId": "snowy-mountain",
+      "displayName": "Snowy Mountain",
+
+      "kingdomIndex": 9,
+      "kingdomName": "Avia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 108, "pokemonName": "Charmander" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 179, "pokemonName": "Emolga" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 23, "pokemonName": "Golbat" },
+                { "pokemonIndex": 26, "pokemonName": "Staravia" },
+                { "pokemonIndex": 76, "pokemonName": "Dragonair" },
+                { "pokemonIndex": 109, "pokemonName": "Charmeleon" }
+              ],
+              "level3": [
+                { "pokemonIndex": 13, "pokemonName": "Gyarados" },
+                { "pokemonIndex": 24, "pokemonName": "Crobat" },
+                { "pokemonIndex": 27, "pokemonName": "Staraptor" },
+                { "pokemonIndex": 77, "pokemonName": "Dragonite" },
+                { "pokemonIndex": 110, "pokemonName": "Charizard" },
+                { "pokemonIndex": 167, "pokemonName": "Drifblim" },
+                { "pokemonIndex": 169, "pokemonName": "Braviary" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "74": {
+      "buildingId": "floating-rock",
+      "displayName": "Floating Rock",
+
+      "kingdomIndex": 10,
+      "kingdomName": "Illusio",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" }
+              ],
+              "level2": [
+                { "pokemonIndex": 9, "pokemonName": "Kirlia" },
+                { "pokemonIndex": 63, "pokemonName": "Gothorita" },
+                { "pokemonIndex": 82, "pokemonName": "Metang" },
+                { "pokemonIndex": 127, "pokemonName": "Kadabra" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "75": {
+      "buildingId": "snowy-mountain",
+      "displayName": "Snowy Mountain",
+
+      "kingdomIndex": 10,
+      "kingdomName": "Illusio",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 9, "pokemonName": "Kirlia" },
+                { "pokemonIndex": 63, "pokemonName": "Gothorita" },
+                { "pokemonIndex": 82, "pokemonName": "Metang" },
+                { "pokemonIndex": 127, "pokemonName": "Kadabra" }
+              ],
+              "level3": [
+                { "pokemonIndex": 4, "pokemonName": "Espeon" },
+                { "pokemonIndex": 10, "pokemonName": "Gardevoir" },
+                { "pokemonIndex": 11, "pokemonName": "Gallade" },
+                { "pokemonIndex": 52, "pokemonName": "Chimecho" },
+                { "pokemonIndex": 64, "pokemonName": "Gothitelle" },
+                { "pokemonIndex": 72, "pokemonName": "Musharna" },
+                { "pokemonIndex": 83, "pokemonName": "Metagross" },
+                { "pokemonIndex": 128, "pokemonName": "Alakazam" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "76": {
+      "buildingId": "mystery-rock",
+      "displayName": "Mystery Rock",
+
+      "kingdomIndex": 10,
+      "kingdomName": "Illusio",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 195, "pokemonName": "Mewtwo" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "81": {
+      "buildingId": "ravine",
+      "displayName": "Ravine",
+
+      "kingdomIndex": 11,
+      "kingdomName": "Chrysalia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 176, "pokemonName": "Beedrill" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 31, "pokemonName": "Whirlipede" },
+                { "pokemonIndex": 124, "pokemonName": "Swadloon" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "82": {
+      "buildingId": "sky-garden",
+      "displayName": "Sky Garden",
+
+      "kingdomIndex": 11,
+      "kingdomName": "Chrysalia",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 14, "pokemonName": "Pichu" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 33, "pokemonName": "Shinx" },
+                { "pokemonIndex": 44, "pokemonName": "Mareep" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 73, "pokemonName": "Blitzle" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 97, "pokemonName": "Machop" },
+                { "pokemonIndex": 100, "pokemonName": "Timburr" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 176, "pokemonName": "Beedrill" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 31, "pokemonName": "Whirlipede" },
+                { "pokemonIndex": 124, "pokemonName": "Swadloon" }
+              ],
+              "level3": [
+                { "pokemonIndex": 32, "pokemonName": "Scolipede" },
+                { "pokemonIndex": 56, "pokemonName": "Forretress" },
+                { "pokemonIndex": 125, "pokemonName": "Leavanny" },
+                { "pokemonIndex": 147, "pokemonName": "Galvantula" },
+                { "pokemonIndex": 171, "pokemonName": "Armaldo" },
+                { "pokemonIndex": 173, "pokemonName": "Volcarona" },
+                { "pokemonIndex": 188, "pokemonName": "Scizor" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "88": {
+      "buildingId": "cave",
+      "displayName": "Cave",
+
+      "kingdomIndex": 12,
+      "kingdomName": "Cragspur",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" }
+              ],
+              "level2": [
+                { "pokemonIndex": 40, "pokemonName": "Boldore" },
+                { "pokemonIndex": 79, "pokemonName": "Pupitar" },
+                { "pokemonIndex": 149, "pokemonName": "Lairon" },
+                { "pokemonIndex": 160, "pokemonName": "Rhydon" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "89": {
+      "buildingId": "park",
+      "displayName": "Park",
+
+      "kingdomIndex": 12,
+      "kingdomName": "Cragspur",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 8, "pokemonName": "Ralts" },
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 51, "pokemonName": "Chingling" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 62, "pokemonName": "Gothita" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 71, "pokemonName": "Munna" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 126, "pokemonName": "Abra" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 40, "pokemonName": "Boldore" },
+                { "pokemonIndex": 79, "pokemonName": "Pupitar" },
+                { "pokemonIndex": 149, "pokemonName": "Lairon" },
+                { "pokemonIndex": 160, "pokemonName": "Rhydon" }
+              ],
+              "level3": [
+                { "pokemonIndex": 41, "pokemonName": "Gigalith" },
+                { "pokemonIndex": 80, "pokemonName": "Tyranitar" },
+                { "pokemonIndex": 150, "pokemonName": "Aggron" },
+                { "pokemonIndex": 161, "pokemonName": "Rhyperior" },
+                { "pokemonIndex": 163, "pokemonName": "Bastiodon" },
+                { "pokemonIndex": 171, "pokemonName": "Armaldo" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "95": {
+      "buildingId": "floating-rock",
+      "displayName": "Floating Rock",
+
+      "kingdomIndex": 13,
+      "kingdomName": "Spectra",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 186, "pokemonName": "Spiritomb" }
+              ],
+              "level2": [
+                { "pokemonIndex": 37, "pokemonName": "Lampent" },
+                { "pokemonIndex": 69, "pokemonName": "Dusclops" },
+                { "pokemonIndex": 112, "pokemonName": "Haunter" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "96": {
+      "buildingId": "cave",
+      "displayName": "Cave",
+
+      "kingdomIndex": 13,
+      "kingdomName": "Spectra",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 103, "pokemonName": "Cubchoo" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 186, "pokemonName": "Spiritomb" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 37, "pokemonName": "Lampent" },
+                { "pokemonIndex": 69, "pokemonName": "Dusclops" },
+                { "pokemonIndex": 112, "pokemonName": "Haunter" }
+              ],
+              "level3": [
+                { "pokemonIndex": 38, "pokemonName": "Chandelure" },
+                { "pokemonIndex": 70, "pokemonName": "Dusknoir" },
+                { "pokemonIndex": 94, "pokemonName": "Froslass" },
+                { "pokemonIndex": 113, "pokemonName": "Gengar" },
+                { "pokemonIndex": 167, "pokemonName": "Drifblim" },
+                { "pokemonIndex": 183, "pokemonName": "Mismagius" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "102": {
+      "buildingId": "sky-garden",
+      "displayName": "Sky Garden",
+
+      "kingdomIndex": 14,
+      "kingdomName": "Dragnor",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" }
+              ],
+              "level2": [
+                { "pokemonIndex": 76, "pokemonName": "Dragonair" },
+                { "pokemonIndex": 85, "pokemonName": "Gabite" },
+                { "pokemonIndex": 90, "pokemonName": "Zweilous" },
+                { "pokemonIndex": 144, "pokemonName": "Fraxure" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "103": {
+      "buildingId": "ravine",
+      "displayName": "Ravine",
+
+      "kingdomIndex": 14,
+      "kingdomName": "Dragnor",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 19, "pokemonName": "Igglybuff" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 28, "pokemonName": "Bidoof" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 57, "pokemonName": "Meowth" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 95, "pokemonName": "Minccino" },
+                { "pokemonIndex": 103, "pokemonName": "Cubchoo" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 177, "pokemonName": "Munchlax" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 76, "pokemonName": "Dragonair" },
+                { "pokemonIndex": 85, "pokemonName": "Gabite" },
+                { "pokemonIndex": 90, "pokemonName": "Zweilous" },
+                { "pokemonIndex": 144, "pokemonName": "Fraxure" }
+              ],
+              "level3": [
+                { "pokemonIndex": 77, "pokemonName": "Dragonite" },
+                { "pokemonIndex": 86, "pokemonName": "Garchomp" },
+                { "pokemonIndex": 91, "pokemonName": "Hydreigon" },
+                { "pokemonIndex": 145, "pokemonName": "Haxorus" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "104": {
+      "buildingId": "infinite-tower",
+      "displayName": "Infinite Tower",
+
+      "kingdomIndex": 14,
+      "kingdomName": "Dragnor",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 199, "pokemonName": "Rayquaza" },
+                { "pokemonIndex": 198, "pokemonName": "Arceus" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "109": {
+      "buildingId": "cave",
+      "displayName": "Cave",
+
+      "kingdomIndex": 15,
+      "kingdomName": "Yaksha",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 186, "pokemonName": "Spiritomb" }
+              ],
+              "level2": [
+                { "pokemonIndex": 66, "pokemonName": "Krokorok" },
+                { "pokemonIndex": 90, "pokemonName": "Zweilous" }
+              ],
+              "level3": [
+                { "pokemonIndex": 181, "pokemonName": "Weavile" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "110": {
+      "buildingId": "floating-rock",
+      "displayName": "Floating Rock",
+
+      "kingdomIndex": 15,
+      "kingdomName": "Yaksha",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 17, "pokemonName": "Wooper" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 30, "pokemonName": "Venipede" },
+                { "pokemonIndex": 39, "pokemonName": "Roggenrola" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 65, "pokemonName": "Sandile" },
+                { "pokemonIndex": 78, "pokemonName": "Larvitar" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 87, "pokemonName": "Croagunk" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 123, "pokemonName": "Sewaddle" },
+                { "pokemonIndex": 146, "pokemonName": "Joltik" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 153, "pokemonName": "Zorua" },
+                { "pokemonIndex": 155, "pokemonName": "Skorupi" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 159, "pokemonName": "Rhyhorn" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 164, "pokemonName": "Scraggy" },
+                { "pokemonIndex": 170, "pokemonName": "Anorith" },
+                { "pokemonIndex": 172, "pokemonName": "Larvesta" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 176, "pokemonName": "Beedrill" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 186, "pokemonName": "Spiritomb" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 66, "pokemonName": "Krokorok" },
+                { "pokemonIndex": 79, "pokemonName": "Pupitar" },
+                { "pokemonIndex": 90, "pokemonName": "Zweilous" }
+              ],
+              "level3": [
+                { "pokemonIndex": 5, "pokemonName": "Umbreon" },
+                { "pokemonIndex": 67, "pokemonName": "Krookodile" },
+                { "pokemonIndex": 80, "pokemonName": "Tyranitar" },
+                { "pokemonIndex": 91, "pokemonName": "Hydreigon" },
+                { "pokemonIndex": 154, "pokemonName": "Zoroark" },
+                { "pokemonIndex": 156, "pokemonName": "Drapion" },
+                { "pokemonIndex": 158, "pokemonName": "Bisharp" },
+                { "pokemonIndex": 165, "pokemonName": "Scrafty" },
+                { "pokemonIndex": 181, "pokemonName": "Weavile" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "116": {
+      "buildingId": "snowy-mountain",
+      "displayName": "Snowy Mountain",
+
+      "kingdomIndex": 16,
+      "kingdomName": "Valora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 82, "pokemonName": "Metang" },
+                { "pokemonIndex": 149, "pokemonName": "Lairon" }
+              ],
+              "level3": []
+            },
+
+      "notes": ""
+    },
+
+    "117": {
+      "buildingId": "park",
+      "displayName": "Park",
+
+      "kingdomIndex": 16,
+      "kingdomName": "Valora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 12, "pokemonName": "Magikarp" },
+                { "pokemonIndex": 22, "pokemonName": "Zubat" },
+                { "pokemonIndex": 25, "pokemonName": "Starly" },
+                { "pokemonIndex": 36, "pokemonName": "Litwick" },
+                { "pokemonIndex": 49, "pokemonName": "Riolu" },
+                { "pokemonIndex": 53, "pokemonName": "Ekans" },
+                { "pokemonIndex": 55, "pokemonName": "Pineco" },
+                { "pokemonIndex": 59, "pokemonName": "Spheal" },
+                { "pokemonIndex": 68, "pokemonName": "Duskull" },
+                { "pokemonIndex": 75, "pokemonName": "Dratini" },
+                { "pokemonIndex": 81, "pokemonName": "Beldum" },
+                { "pokemonIndex": 84, "pokemonName": "Gible" },
+                { "pokemonIndex": 89, "pokemonName": "Deino" },
+                { "pokemonIndex": 92, "pokemonName": "Snorunt" },
+                { "pokemonIndex": 103, "pokemonName": "Cubchoo" },
+                { "pokemonIndex": 111, "pokemonName": "Gastly" },
+                { "pokemonIndex": 132, "pokemonName": "Piplup" },
+                { "pokemonIndex": 143, "pokemonName": "Axew" },
+                { "pokemonIndex": 148, "pokemonName": "Aron" },
+                { "pokemonIndex": 151, "pokemonName": "Drilbur" },
+                { "pokemonIndex": 157, "pokemonName": "Pawniard" },
+                { "pokemonIndex": 162, "pokemonName": "Shieldon" },
+                { "pokemonIndex": 166, "pokemonName": "Drifloon" },
+                { "pokemonIndex": 168, "pokemonName": "Rufflet" },
+                { "pokemonIndex": 174, "pokemonName": "Onix" },
+                { "pokemonIndex": 180, "pokemonName": "Sneasel" },
+                { "pokemonIndex": 182, "pokemonName": "Misdreavus" },
+                { "pokemonIndex": 187, "pokemonName": "Scyther" }
+              ],
+              "level2": [
+                { "pokemonIndex": 0, "pokemonName": "Eevee" },
+                { "pokemonIndex": 82, "pokemonName": "Metang" },
+                { "pokemonIndex": 133, "pokemonName": "Prinplup" },
+                { "pokemonIndex": 149, "pokemonName": "Lairon" }
+              ],
+              "level3": [
+                { "pokemonIndex": 50, "pokemonName": "Lucario" },
+                { "pokemonIndex": 56, "pokemonName": "Forretress" },
+                { "pokemonIndex": 83, "pokemonName": "Metagross" },
+                { "pokemonIndex": 134, "pokemonName": "Empoleon" },
+                { "pokemonIndex": 150, "pokemonName": "Aggron" },
+                { "pokemonIndex": 152, "pokemonName": "Excadrill" },
+                { "pokemonIndex": 158, "pokemonName": "Bisharp" },
+                { "pokemonIndex": 163, "pokemonName": "Bastiodon" },
+                { "pokemonIndex": 175, "pokemonName": "Steelix" },
+                { "pokemonIndex": 188, "pokemonName": "Scizor" }
+              ]
+            },
+
+      "notes": ""
+    },
+
+    "118": {
+      "buildingId": "shrine-of-resolve",
+      "displayName": "Shrine of Resolve",
+
+      "kingdomIndex": 16,
+      "kingdomName": "Valora",
+
+      "encounters": {
+              "level1": [
+                { "pokemonIndex": 192, "pokemonName": "Registeel" }
+              ],
+              "level2": [],
+              "level3": []
+            },
+
+      "notes": ""
+    }
+
+  }
+}
