@@ -331,16 +331,16 @@
     "itemIndex": 41,
     "itemName": "Staff of Purpose",
 
-    "shortDescription": "Equipped: Restores 5% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 5% of its maximum HP."
+    "shortDescription": "Equipped: +5 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 5."
   },
 
   {
     "itemIndex": 42,
     "itemName": "Staff of Courage",
 
-    "shortDescription": "Equipped: Restores 10% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the erquipped Pokemon's turn, its HP is restored by 10% of its maximum HP."
+    "shortDescription": "Equipped: +10 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 10."
   },
 
   {
@@ -483,7 +483,7 @@
     "itemIndex": 63,
     "itemName": "Target Charm",
 
-    "shortDescription": "Equipped: Increases critical-hit chance; one battle.",
+    "shortDescription": "Equipped: Increases critical-hit chance; consumed after battle.",
     "longDescription": "Increases the equipped Pokemon's chance of landing critical hits. This item disappears after one battle."
   },
 

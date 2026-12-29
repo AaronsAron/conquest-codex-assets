@@ -48,6 +48,18 @@
       "assetNamespace": "twin-dragons",
       "isDefault": false,
       "isAvailable": true
+    },
+
+    {
+      "websiteId": "hard-plus",
+      "displayName": "Hard Plus",
+      "fullName": "Pokémon Conquest: Hard Plus",
+      "version": "3.9.0",
+      "description": "Aims to be as close to a vanilla balance patch as possible, with no changes that deviate from main series Pokemon data. Suitable for new players.",
+      "dataPath": "data/hard-plus",
+      "assetNamespace": "hard-plus",
+      "isDefault": false,
+      "isAvailable": true
     }
   ]
 }

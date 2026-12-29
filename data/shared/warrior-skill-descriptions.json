@@ -340,7 +340,7 @@
     "skillName": "Mayhem",
 
     "shortDescription": "Self: +1 Range, bypass height movement restriction, 40% flinch for three turns.",
-    "longDescription": "Raises the Range by one of this Pokemon. This Pokemon's moves have a 50% chance to make the target flinch. This Pokemon can move around freely and is not limited by terrain height. These effects last until the end of its third turn after activation."
+    "longDescription": "Raises the Range by one of this Pokemon. This Pokemon's moves have a 40% chance to make the target flinch. This Pokemon can move around freely and is not limited by terrain height. These effects last until the end of its third turn after activation."
   },
 
   {
@@ -484,7 +484,7 @@
     "skillName": "Cunning",
 
     "shortDescription": "Self: +2 Speed and bypasses accuracy checks for three turns.",
-    "longDescription": "This Pokemon's Speed stat is raised by two stages and this Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation. These effects last until the end of its fourth turn after activation."
+    "longDescription": "This Pokemon's Speed stat is raised by two stages and this Pokemon's moves do not check for accuracy and bypass dodge-granting abilities during damage calculation. These effects last until the end of its third turn after activation."
   },
 
   {

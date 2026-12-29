@@ -1,0 +1,31 @@
+[
+  {
+    "abilityIndex": 61,
+    "abilityName": "Hero",
+
+    "usesValue": true,
+
+    "shortDescription": "While army strength is below one-third of enemy army: +{value:increase-user-attack} Attack and +{value:increase-user-defence} Defense.",
+    "longDescription": "While the total strength of this Pokemon's army is below one-third of the opposing army's total strength, its Attack stage is increased by {value:increase-user-attack} and its Defense stage is increased by {value:increase-user-defence}."
+  },
+
+  {
+    "abilityIndex": 80,
+    "abilityName": "Confidence",
+
+    "usesValue": true,
+
+    "shortDescription": "Start of its turn: +{value:increase-user-defence} Defense and +{value:increase-user-accuracy} Accuracy to allies within two tiles until they act.",
+    "longDescription": "At the start of this Pokemon's turn, any allied Pokemon within two tiles has its Defense stage increased by {value:increase-user-defence} and its Accuracy stage increased by {value:increase-user-accuracy} until it acts this turn or its turn ends."
+  },
+
+  {
+    "abilityIndex": 99,
+    "abilityName": "Shackle",
+
+    "usesValue": true,
+
+    "shortDescription": "Pokemon hit have -{value:decrease-opponent-movement-range} Range and -{value:decrease-opponent-defence} Defense for one turn.",
+    "longDescription": "When this Pokemon hits another Pokemon with an attack, that Pokemon has its movement Range lowered by {value:decrease-opponent-movement-range} (to a minimum of one before the snow movement penalty) and its Defense stage lowered by {value:decrease-opponent-defence} until the end of its next turn."
+  }
+]

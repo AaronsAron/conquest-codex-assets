@@ -1,0 +1,12 @@
+{
+  "gameId": "hard-plus",
+  "releases": [
+    {
+      "version": "3.9.0",
+      "date": "2026-12-23",
+      "changes": [
+        "Release of 3.9.0."
+      ]
+    }
+  ]
+}

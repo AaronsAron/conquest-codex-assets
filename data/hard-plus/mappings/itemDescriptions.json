@@ -1,0 +1,113 @@
+[
+  {
+    "itemIndex": 5,
+    "itemName": "Emerald Grace",
+
+    "shortDescription": "Single-use: If standing on grass tile, restore x% of Pokemon's max HP for three turns. Evolves {pokemonIndex: 0}.",
+    "longDescription": "For a single use, if the Pokemon is standing on a grass tile when this item is activated, restore x% of this Pokemon's max HP for three turns. An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 6}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 10,
+    "itemName": "Ivory Grace",
+
+    "shortDescription": "Single-use: If standing on snow or ice tile, restore x% of Pokemon's max HP for three turns. Evolves {pokemonIndex: 0}.",
+    "longDescription": "For a single use, if the Pokemon is standing on a snow or ice tile when this item is activated, restore x% of this Pokemon's max HP for three turns. An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 7}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+  },
+
+  {
+    "itemIndex": 38,
+    "itemName": "Dumbbell",
+
+    "shortDescription": "Equipped: +30 Warrior Power (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Power by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 39,
+    "itemName": "Strategy Tome",
+
+    "shortDescription": "Equipped: +30 Warrior Wisdom (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Wisdom by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 40,
+    "itemName": "Magic Mirror",
+
+    "shortDescription": "Equipped: +30 Warrior Charisma (maximum 100).",
+    "longDescription": "Raises the equipped Warrior's Charisma by thirty points, up to a maximum of 100."
+  },
+
+  {
+    "itemIndex": 41,
+    "itemName": "Staff of Purpose",
+
+    "shortDescription": "Equipped: +15 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 15."
+  },
+
+  {
+    "itemIndex": 42,
+    "itemName": "Staff of Courage",
+
+    "shortDescription": "Equipped: +30 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 30."
+  },
+
+  {
+    "itemIndex": 49,
+    "itemName": "Power Brace",
+
+    "shortDescription": "Equipped: +1 Attack.",
+    "longDescription": "Raises the equipped Pokemon's Attack by one stage."
+  },
+
+  {
+    "itemIndex": 52,
+    "itemName": "Iron Brace",
+
+    "shortDescription": "Equipped: +1 Defense.",
+    "longDescription": "Raises the equipped Pokemon's Defense by one stage."
+  },
+
+  {
+    "itemIndex": 54,
+    "itemName": "Harmony Incense",
+
+    "shortDescription": "Equipped: Increases Link growth by 100%; consumed after battle.",
+    "longDescription": "Increases the rate at which the equipped Warrior and Pokemon gain Link by 100%. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 63,
+    "itemName": "Hunter's Charm",
+
+    "shortDescription": "Equipped: +1 Attack. Increases critical-hit chance; one battle.",
+    "longDescription": "Raises the equipped Pokemon's Attack by one stage. Increases the equipped Pokemon's chance of landing critical hits. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 64,
+    "itemName": "Traveler's Charm",
+
+    "shortDescription": "Equipped: Prevents status conditions and battlefield hazard damage; disappears after one battle.",
+    "longDescription": "Prevents the equipped Pokemon from being afflicted with status conditions and prevents damage to the equipped Pokemon from battlefield features. This item disappears after one battle."
+  },
+
+  {
+    "itemIndex": 72,
+    "itemName": "Everstone Charm",
+
+    "shortDescription": "Equipped: When last ally standing, +3 Attack, +3 Defense, +1 Range, x0.2 Link gain.",
+    "longDescription": "When the equipped Pokemon is the last remaining Pokemon in its army, raises its Attack and Defense stats by three stages, raises its movement Range by one, and reduces the rate at which the equipped Warrior and Pokemon gain Link by 80%."
+  },
+
+  {
+    "itemIndex": 73,
+    "itemName": "Harmony Cymbal",
+
+    "shortDescription": "Equipped: Prevents taking critical hits. Increases Link growth by 20%",
+    "longDescription": "Prevents enemy attacks from landing critical hits on the equipped Pokemon, even if the attacker has an effect active that would guarantee a critical hit. Increases the rate at which the equipped Warrior and Pokemon gain Link by 20%."
+  }
+]

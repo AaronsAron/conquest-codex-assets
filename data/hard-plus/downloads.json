@@ -1,0 +1,24 @@
+{
+  "gameId": "hard-plus",
+  "latestDownloadVersion": "3.9.0",
+  "releases": [
+    {
+      "version": "3.9.0",
+      "releaseTag": "hard-plus-v3.9.0",
+      "downloads": {
+        "rlmod": {
+          "fileName": "Pokemon_Conquest_Hard_Plus_v3.9.0.rlmod",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/hard-plus-v3.9.0/Pokemon_Conquest_Hard_Plus_v3.9.0.rlmod",
+          "sizeBytes": 327672,
+          "sha256": "104cdddbb450317dc1bef5302020d6298c4645fe6a8342a4cd9bf8817057c5fc"
+        },
+        "xdelta": {
+          "fileName": "Pokemon_Conquest_Hard_Plus_v3.9.0.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/hard-plus-v3.9.0/Pokemon_Conquest_Hard_Plus_v3.9.0.xdelta",
+          "sizeBytes": 379185,
+          "sha256": "9829c89dec3187afbae9b203bc491d5f6f168f8f43e83978e45d9633dd6ec423"
+        }
+      }
+    }
+  ]
+}

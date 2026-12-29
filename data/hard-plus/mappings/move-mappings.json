@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+
+  "_documentation": {
+      "description": "Maps each game move record to a stable Conquest Codex website identity. This allows move names and URLs to remain consistent across games, romhacks, and character-limited in-game naming schemes.",
+      "mappingKey": "Each key under mappings is the game-local moveIndex from raw/moves.json. moveIndex is the authoritative connector between move-related files within this game.",
+      "fields": {
+            "websiteId": "Stable website route ID for this move. Equivalent moves should use the same websiteId across games and romhacks whenever they represent the same move.",
+            "displayName": "Name displayed by Conquest Codex. This may be more descriptive than the in-game move name when abbreviations or character limits were used.",
+            "makesContact": "Whether this move makes contact. Defaults to false during generation and should be manually reviewed for each game.",
+            "notes": "Optional explanation for renamed moves, shortened names, romhack-specific variants, or other mapping decisions."
+          },
+      "maintenance": "This file is intended to be generated once per game and then manually reviewed. Do not regenerate with --force after manual review unless replacing existing mappings is intentional."
+    },
+
+  "mappings": {
+    "0": {
+      "websiteId": "splash",
+      "displayName": "Splash",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "1": {
+      "websiteId": "pound",
+      "displayName": "Pound",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "2": {
+      "websiteId": "aerial-ace",
+      "displayName": "Aerial Ace",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "3": {
+      "websiteId": "double-slap",
+      "displayName": "Double Slap",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "4": {
+      "websiteId": "fury-swipes",
+      "displayName": "Fury Swipes",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "5": {
+      "websiteId": "quick-attack",
+      "displayName": "Quick Attack",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "6": {
+      "websiteId": "headbutt",
+      "displayName": "Headbutt",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "7": {
+      "websiteId": "tail-slap",
+      "displayName": "Tail Slap",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "8": {
+      "websiteId": "body-slam",
+      "displayName": "Body Slam",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "9": {
+      "websiteId": "bullet-seed",
+      "displayName": "Bullet Seed",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "10": {
+      "websiteId": "fake-out",
+      "displayName": "Fake Out",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "11": {
+      "websiteId": "uproar",
+      "displayName": "Uproar",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "12": {
+      "websiteId": "judgment",
+      "displayName": "Judgment",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "13": {
+      "websiteId": "ember",
+      "displayName": "Ember",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "14": {
+      "websiteId": "fire-fang",
+      "displayName": "Fire Fang",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "15": {
+      "websiteId": "flame-wheel",
+      "displayName": "Flame Wheel",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "16": {
+      "websiteId": "flame-burst",
+      "displayName": "Flame Burst",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "17": {
+      "websiteId": "heat-crash",
+      "displayName": "Heat Crash",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "18": {
+      "websiteId": "fire-spin",
+      "displayName": "Fire Spin",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "19": {
+      "websiteId": "flamethrower",
+      "displayName": "Flamethrower",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "20": {
+      "websiteId": "fiery-dance",
+      "displayName": "Fiery Dance",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "21": {
+      "websiteId": "blast-burn",
+      "displayName": "Blast Burn",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "22": {
+      "websiteId": "blue-flare",
+      "displayName": "Blue Flare",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "23": {
+      "websiteId": "incinerate",
+      "displayName": "Incinerate",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "24": {
+      "websiteId": "bubble",
+      "displayName": "Bubble",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "25": {
+      "websiteId": "water-gun",
+      "displayName": "Water Gun",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "26": {
+      "websiteId": "lava-plume",
+      "displayName": "Lava Plume",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "27": {
+      "websiteId": "brine",
+      "displayName": "Brine",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "28": {
+      "websiteId": "water-pulse",
+      "displayName": "Water Pulse",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "29": {
+      "websiteId": "aqua-tail",
+      "displayName": "Aqua Tail",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "30": {
+      "websiteId": "hydro-pump",
+      "displayName": "Hydro Pump",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "31": {
+      "websiteId": "thunder-shock",
+      "displayName": "Thunder Shock",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "32": {
+      "websiteId": "electro-ball",
+      "displayName": "Electro Ball",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "33": {
+      "websiteId": "spark",
+      "displayName": "Spark",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "34": {
+      "websiteId": "discharge",
+      "displayName": "Discharge",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "35": {
+      "websiteId": "thunderbolt",
+      "displayName": "Thunderbolt",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "36": {
+      "websiteId": "drain-punch",
+      "displayName": "Drain Punch",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "37": {
+      "websiteId": "thunder",
+      "displayName": "Thunder",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "38": {
+      "websiteId": "volt-tackle",
+      "displayName": "Volt Tackle",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "39": {
+      "websiteId": "bolt-strike",
+      "displayName": "Bolt Strike",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "40": {
+      "websiteId": "mega-drain",
+      "displayName": "Mega Drain",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "41": {
+      "websiteId": "vine-whip",
+      "displayName": "Vine Whip",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "42": {
+      "websiteId": "giga-drain",
+      "displayName": "Giga Drain",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "43": {
+      "websiteId": "leaf-blade",
+      "displayName": "Leaf Blade",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "44": {
+      "websiteId": "razor-leaf",
+      "displayName": "Razor Leaf",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "45": {
+      "websiteId": "petal-dance",
+      "displayName": "Petal Dance",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "46": {
+      "websiteId": "leaf-storm",
+      "displayName": "Leaf Storm",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "47": {
+      "websiteId": "powder-snow",
+      "displayName": "Powder Snow",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "48": {
+      "websiteId": "icy-wind",
+      "displayName": "Icy Wind",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "49": {
+      "websiteId": "ice-beam",
+      "displayName": "Ice Beam",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "50": {
+      "websiteId": "ice-ball",
+      "displayName": "Ice Ball",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "51": {
+      "websiteId": "icicle-crash",
+      "displayName": "Icicle Crash",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "52": {
+      "websiteId": "blizzard",
+      "displayName": "Blizzard",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "53": {
+      "websiteId": "karate-chop",
+      "displayName": "Karate Chop",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "54": {
+      "websiteId": "force-palm",
+      "displayName": "Force Palm",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "55": {
+      "websiteId": "wake-up-slap",
+      "displayName": "Wake-Up Slap",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "56": {
+      "websiteId": "echoed-voice",
+      "displayName": "Echoed Voice",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "57": {
+      "websiteId": "aura-sphere",
+      "displayName": "Aura Sphere",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "58": {
+      "websiteId": "cross-chop",
+      "displayName": "Cross Chop",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "59": {
+      "websiteId": "superpower",
+      "displayName": "Superpower",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "60": {
+      "websiteId": "razor-shell",
+      "displayName": "Razor Shell",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "61": {
+      "websiteId": "poison-sting",
+      "displayName": "Poison Sting",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "62": {
+      "websiteId": "poison-tail",
+      "displayName": "Poison Tail",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "63": {
+      "websiteId": "poison-fang",
+      "displayName": "Poison Fang",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "64": {
+      "websiteId": "cross-poison",
+      "displayName": "Cross Poison",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "65": {
+      "websiteId": "gunk-shot",
+      "displayName": "Gunk Shot",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "66": {
+      "websiteId": "poison-jab",
+      "displayName": "Poison Jab",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "67": {
+      "websiteId": "earthquake",
+      "displayName": "Earthquake",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "68": {
+      "websiteId": "mud-slap",
+      "displayName": "Mud-Slap",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "69": {
+      "websiteId": "bulldoze",
+      "displayName": "Bulldoze",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "70": {
+      "websiteId": "mud-bomb",
+      "displayName": "Mud Bomb",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "71": {
+      "websiteId": "dig",
+      "displayName": "Dig",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "72": {
+      "websiteId": "drill-run",
+      "displayName": "Drill Run",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "73": {
+      "websiteId": "earth-power",
+      "displayName": "Earth Power",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "74": {
+      "websiteId": "wing-attack",
+      "displayName": "Wing Attack",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "76": {
+      "websiteId": "brave-bird",
+      "displayName": "Brave Bird",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "77": {
+      "websiteId": "confusion",
+      "displayName": "Confusion",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "78": {
+      "websiteId": "teleport",
+      "displayName": "Teleport",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "79": {
+      "websiteId": "psybeam",
+      "displayName": "Psybeam",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "80": {
+      "websiteId": "hypnosis",
+      "displayName": "Hypnosis",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "81": {
+      "websiteId": "dream-eater",
+      "displayName": "Dream Eater",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "82": {
+      "websiteId": "psyshock",
+      "displayName": "Psyshock",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "83": {
+      "websiteId": "psycho-cut",
+      "displayName": "Psycho Cut",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "84": {
+      "websiteId": "psychic",
+      "displayName": "Psychic",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "85": {
+      "websiteId": "future-sight",
+      "displayName": "Future Sight",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "86": {
+      "websiteId": "psystrike",
+      "displayName": "Psystrike",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "87": {
+      "websiteId": "bug-bite",
+      "displayName": "Bug Bite",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "88": {
+      "websiteId": "fury-cutter",
+      "displayName": "Fury Cutter",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "89": {
+      "websiteId": "x-scissor",
+      "displayName": "X-Scissor",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "90": {
+      "websiteId": "pin-missile",
+      "displayName": "Pin Missile",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "91": {
+      "websiteId": "rock-blast",
+      "displayName": "Rock Blast",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "92": {
+      "websiteId": "rock-tomb",
+      "displayName": "Rock Tomb",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "93": {
+      "websiteId": "rock-slide",
+      "displayName": "Rock Slide",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "94": {
+      "websiteId": "stone-edge",
+      "displayName": "Stone Edge",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "95": {
+      "websiteId": "rock-wrecker",
+      "displayName": "Rock Wrecker",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "96": {
+      "websiteId": "lick",
+      "displayName": "Lick",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "97": {
+      "websiteId": "astonish",
+      "displayName": "Astonish",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "98": {
+      "websiteId": "hex",
+      "displayName": "Hex",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "99": {
+      "websiteId": "shadow-sneak",
+      "displayName": "Shadow Sneak",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "100": {
+      "websiteId": "shadow-ball",
+      "displayName": "Shadow Ball",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "101": {
+      "websiteId": "dragon-rage",
+      "displayName": "Dragon Rage",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "102": {
+      "websiteId": "dragon-claw",
+      "displayName": "Dragon Claw",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "103": {
+      "websiteId": "dragon-tail",
+      "displayName": "Dragon Tail",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "104": {
+      "websiteId": "dragon-pulse",
+      "displayName": "Dragon Pulse",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "105": {
+      "websiteId": "dragon-rush",
+      "displayName": "Dragon Rush",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "106": {
+      "websiteId": "roar-of-time",
+      "displayName": "Roar of Time",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "107": {
+      "websiteId": "outrage",
+      "displayName": "Outrage",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "108": {
+      "websiteId": "faint-attack",
+      "displayName": "Feint Attack",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "109": {
+      "websiteId": "assurance",
+      "displayName": "Assurance",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "110": {
+      "websiteId": "bite",
+      "displayName": "Bite",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "111": {
+      "websiteId": "foul-play",
+      "displayName": "Foul Play",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "112": {
+      "websiteId": "night-slash",
+      "displayName": "Night Slash",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "113": {
+      "websiteId": "crunch",
+      "displayName": "Crunch",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "114": {
+      "websiteId": "night-daze",
+      "displayName": "Night Daze",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "115": {
+      "websiteId": "metal-claw",
+      "displayName": "Metal Claw",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "116": {
+      "websiteId": "iron-head",
+      "displayName": "Iron Head",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "117": {
+      "websiteId": "iron-tail",
+      "displayName": "Iron Tail",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "118": {
+      "websiteId": "meteor-mash",
+      "displayName": "Meteor Mash",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "119": {
+      "websiteId": "flare-blitz",
+      "displayName": "Flare Blitz",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "120": {
+      "websiteId": "waterfall",
+      "displayName": "Waterfall",
+
+      "makesContact": true,
+      "notes": ""
+    },
+
+    "121": {
+      "websiteId": "flash-cannon",
+      "displayName": "Flash Cannon",
+
+      "makesContact": false,
+      "notes": ""
+    },
+
+    "122": {
+      "websiteId": "low-kick",
+      "displayName": "Low Kick",
+
+      "makesContact": true,
+      "notes": ""
+    }
+  }
+}

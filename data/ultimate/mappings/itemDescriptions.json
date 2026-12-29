@@ -67,16 +67,16 @@
     "itemIndex": 41,
     "itemName": "Staff of Purpose",
 
-    "shortDescription": "Equipped: Restores 15% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 15% of its maximum HP."
+    "shortDescription": "Equipped: +15 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 15."
   },
 
   {
     "itemIndex": 42,
     "itemName": "Staff of Courage",
 
-    "shortDescription": "Equipped: Restores 30% of Pokemon's max HP at the start of its turn.",
-    "longDescription": "At the start of the equipped Pokemon's turn, its HP is restored by 30% of its maximum HP."
+    "shortDescription": "Equipped: +30 max HP.",
+    "longDescription": "Raises the equipped Pokemon's max HP by 30."
   },
 
    {
