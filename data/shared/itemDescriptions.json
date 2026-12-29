@@ -756,7 +756,7 @@
     "itemName": "Fire Stone",
 
     "shortDescription": "Evolution item: Evolves {pokemonIndex: 0} and {pokemonIndex: 137}.",
-    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 3} and {pokemonIndex: 137} into {pokemonIndex: 138}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
+    "longDescription": "An evolution item used to evolve {pokemonIndex: 0} into {pokemonIndex: 1} and {pokemonIndex: 137} into {pokemonIndex: 138}. When the evolution conditions are met, the Pokemon will evolve and this item will be lost."
   },
 
   {
