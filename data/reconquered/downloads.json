@@ -1,20 +1,26 @@
 {
   "gameId": "reconquered",
-  "latestDownloadVersion": "3.2",
+  "latestDownloadVersion": "3.2.0",
   "releases": [
     {
-      "version": "3.2",
-      "releaseTag": "reconquered-v3.2",
+      "version": "3.2.0",
+      "releaseTag": "reconquered-v3.2.0",
       "downloads": {
+        "bps": {
+          "fileName": "Pokemon_Conquest_Reconquered_v3.2.0.bps",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2.0/Pokemon_Conquest_Reconquered_v3.2.0.bps",
+          "sizeBytes": 103736041,
+          "sha256": "a97b20ab583bc72812eeb426ac77c0648a775e93c3fdd8a64f935d798f67c2bf"
+        },
         "rlmod": {
-          "fileName": "Pokemon_Conquest_Reconquered_v3.2.rlmod",
-          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon_Conquest_Reconquered_v3.2.rlmod",
+          "fileName": "Pokemon_Conquest_Reconquered_v3.2.0.rlmod",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2.0/Pokemon_Conquest_Reconquered_v3.2.0.rlmod",
           "sizeBytes": 2778974,
           "sha256": "fbf27396f9a9891292534dd6bbeae3bafe75b3f3151b7f17bf4db1bf22ce2ab2"
         },
         "xdelta": {
-          "fileName": "Pokemon_Conquest_Reconquered_v3.2.xdelta",
-          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2/Pokemon_Conquest_Reconquered_v3.2.xdelta",
+          "fileName": "Pokemon_Conquest_Reconquered_v3.2.0.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/reconquered-v3.2.0/Pokemon_Conquest_Reconquered_v3.2.0.xdelta",
           "sizeBytes": 6803381,
           "sha256": "f877b937490a02212677cc0de14761a25fcbcf7daa638f9b66853631e09bd154"
         }

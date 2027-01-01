@@ -11,6 +11,18 @@
           "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/twin-dragons-v3.0.2/Pokemon_Conquest_Twin_Dragons_v3.0.2.rlmod",
           "sizeBytes": 1097383,
           "sha256": "f1069ec815ffe48b63e529c3a01285a931f0b2f18069aa4e5d5136ddd562a6b0"
+        },
+        "bps": {
+          "fileName": "Pokemon_Conquest_Twin_Dragons_v3.0.2.bps",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/twin-dragons-v3.0.2/Pokemon_Conquest_Twin_Dragons_v3.0.2.bps",
+          "sizeBytes": 104859425,
+          "sha256": "5e1a4c9d51690947e9206c8f0289812f8aebb50b93fe17a614187a0710210ad0"
+        },
+        "xdelta": {
+          "fileName": "Pokemon_Conquest_Twin_Dragons_v3.0.2.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/twin-dragons-v3.0.2/Pokemon_Conquest_Twin_Dragons_v3.0.2.xdelta",
+          "sizeBytes": 729149,
+          "sha256": "96c3b5e3ad80e2ca5efdbb1d31d61baac82cdb782be83ed815ce826fdb25eb92"
         }
       }
     }

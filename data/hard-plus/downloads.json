@@ -17,6 +17,12 @@
           "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/hard-plus-v3.9.0/Pokemon_Conquest_Hard_Plus_v3.9.0.xdelta",
           "sizeBytes": 379185,
           "sha256": "9829c89dec3187afbae9b203bc491d5f6f168f8f43e83978e45d9633dd6ec423"
+        },
+        "bps": {
+          "fileName": "Pokemon_Conquest_Hard_Plus_v3.9.0.bps",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/hard-plus-v3.9.0/Pokemon_Conquest_Hard_Plus_v3.9.0.bps",
+          "sizeBytes": 104337398,
+          "sha256": "b6cf1cdf14f35a19799bc4a6bae40a1b1d7a1e5f3aac37c65ed767c88627af09"
         }
       }
     }

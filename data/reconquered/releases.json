@@ -2,7 +2,7 @@
   "gameId": "reconquered",
   "releases": [
     {
-      "version": "3.2",
+      "version": "3.2.0",
       "date": "2024-04-20",
       "changes": [
         "Contact Flags should now properly reflect the move.",

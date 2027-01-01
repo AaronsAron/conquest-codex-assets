@@ -17,6 +17,12 @@
           "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.4/Pokemon_Conquest_Ultimate_v4.0.4.xdelta",
           "sizeBytes": 8043546,
           "sha256": "a2809da6c4dfe33f2795624c5a0afc894cd644190b19e5b7a5753c3ffa07898e"
+        },
+        "bps": {
+          "fileName": "Pokemon_Conquest_Ultimate_v4.0.4.bps",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.4/Pokemon_Conquest_Ultimate_v4.0.4.bps",
+          "sizeBytes": 105518636,
+          "sha256": "fe90d9eff2c5c9e78a35d728dab350194b0e9d7035bee4353070e9d8290ad285"
         }
       }
     }
