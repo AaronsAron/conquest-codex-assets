@@ -30,7 +30,7 @@
       "websiteId": "reconquered",
       "displayName": "Reconquered",
       "fullName": "Pokémon Conquest: Reconquered",
-      "version": "3.2",
+      "version": "3.2.0",
       "description": "Introduces new and custom moves, type changes, updated sprites, and eight additional evolution lines featuring 16 Pokémon.",
       "dataPath": "data/reconquered",
       "assetNamespace": "reconquered",
