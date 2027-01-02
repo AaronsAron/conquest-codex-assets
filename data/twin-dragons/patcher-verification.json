@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "gameId": "twin-dragons",
+  "releases": [
+    {
+      "version": "3.0.2",
+      "patches": [
+        {
+          "id": "twin-dragons-3.0.2",
+          "label": "Twin Dragons v3.0.2",
+          "format": "xdelta",
+          "patchSha256": "96c3b5e3ad80e2ca5efdbb1d31d61baac82cdb782be83ed815ce826fdb25eb92",
+          "verificationStatus": "verified",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "c8f42014d7e7e4614fcfd31b2e0c307cec02cd1ed77ca0e1ecbaa4792e8b054b",
+              "outputSize": 268435456
+            }
+          ]
+        },
+        {
+          "id": "twin-dragons-3.0.2-bps",
+          "label": "Twin Dragons v3.0.2 BPS",
+          "format": "bps",
+          "patchSha256": "5e1a4c9d51690947e9206c8f0289812f8aebb50b93fe17a614187a0710210ad0",
+          "verificationStatus": "verified",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "c8f42014d7e7e4614fcfd31b2e0c307cec02cd1ed77ca0e1ecbaa4792e8b054b",
+              "outputSize": 268435456
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

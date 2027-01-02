@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "gameId": "reconquered",
+  "releases": [
+    {
+      "version": "3.2.0",
+      "patches": [
+        {
+          "id": "reconquered-3.2.0",
+          "label": "Reconquered v3.2.0",
+          "format": "xdelta",
+          "patchSha256": "f877b937490a02212677cc0de14761a25fcbcf7daa638f9b66853631e09bd154",
+          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "22ba015792868f80144e018c352f46ff31633157c867b1b651f3f5f80dba6e9d",
+              "outputSize": 268435456
+            }
+          ]
+        },
+        {
+          "id": "reconquered-3.2.0-bps",
+          "label": "Reconquered v3.2.0 BPS",
+          "format": "bps",
+          "patchSha256": "a97b20ab583bc72812eeb426ac77c0648a775e93c3fdd8a64f935d798f67c2bf",
+          "verificationStatus": "verified",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "22ba015792868f80144e018c352f46ff31633157c867b1b651f3f5f80dba6e9d",
+              "outputSize": 268435456
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

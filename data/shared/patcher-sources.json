@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "vpyt-version-0",
+      "description": "Previously tested source (game code VPYT, version byte 0)",
+      "sha256": "f14a35cb0b1c86dd1a295f43bbe319a87304aec08d2a3e22bb6a935e9fcca5e6",
+      "size": 268435456
+    }
+  ]
+}
