@@ -34,7 +34,7 @@
     "armyIndex": 14,
     "kingdom": { "kingdomIndex": 14, "kingdomName": "Dragnor" },
 
-    "item": { "itemIndex": 16, "itemName": "Full Heal" },
+    "item": { "itemIndex": 64, "itemName": "Traveler's Charm" },
 
     "pokemonSlot": 82,
     "pokemon": { "pokemonIndex": 197, "pokemonName": "Zekrom" },

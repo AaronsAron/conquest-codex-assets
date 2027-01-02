@@ -478,12 +478,12 @@
     "name": "Strategist",
 
     "target": { "index": 2, "name": "All Allies" },
-    "duration": 3,
+    "duration": 1,
 
     "effects": [
-      { "index": 2, "name": "Raise Speed", "amount": 1 },
-      { "index": 23, "name": "Block Crits", "amount": 0 },
-      { "index": 25, "name": "Block Status", "amount": 0 }
+      { "index": 26, "name": "Chance To Flinch Opponent", "amount": 50 },
+      { "index": 24, "name": "Increase Status Chance", "amount": 90 },
+      { "index": 18, "name": "Cant Move", "amount": 0 }
     ],
 
     "animation": { "index": 213, "name": "Blue Rising Blobs" }
@@ -652,7 +652,7 @@
 
     "effects": [
       { "index": 1, "name": "Raise Defence", "amount": 3 },
-      { "index": 3, "name": "Raise Accuracy", "amount": 3 },
+      { "index": 20, "name": "Guarantee Hit", "amount": 0 },
       { "index": 23, "name": "Block Crits", "amount": 0 }
     ],
 
@@ -801,7 +801,7 @@
     "name": "Compassion",
 
     "target": { "index": 2, "name": "All Allies" },
-    "duration": 3,
+    "duration": 2,
 
     "effects": [
       { "index": 1, "name": "Raise Defence", "amount": 1 },
@@ -847,7 +847,7 @@
     "name": "Faith",
 
     "target": { "index": 2, "name": "All Allies" },
-    "duration": 3,
+    "duration": 4,
 
     "effects": [
       { "index": 20, "name": "Guarantee Hit", "amount": 0 }

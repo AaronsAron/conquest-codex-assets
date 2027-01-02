@@ -350,7 +350,7 @@
       "movementAnimation": { "animationIndex": 16, "animationName": "Default" },
       "movementTiming": { "timingIndex": 8, "timingName": "Default" },
       "startupAnimation": { "animationIndex": 255, "animationName": "Default" },
-      "projectileAnimation": { "animationIndex": 55, "animationName": "Blank 1" },
+      "projectileAnimation": { "animationIndex": 94, "animationName": "Mud Ball Rising" },
       "impactAnimation": { "animationIndex": 118, "animationName": "Green Splatter Rubble" },
       "additionalAnimation": { "animationIndex": 255, "animationName": "Default" },
       "enableAdditional": false
@@ -3550,7 +3550,7 @@
     "types": [
       { "typeIndex": 13, "name": "Ghost" }
     ],
-    "power": 26,
+    "power": 31,
     "accuracy": 100,
 
     "range": { "rangeIndex": 1, "rangeName": "Ahead 1 Tile" },

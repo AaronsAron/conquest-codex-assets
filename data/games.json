@@ -54,7 +54,7 @@
       "websiteId": "hard-plus",
       "displayName": "Hard Plus",
       "fullName": "Pokémon Conquest: Hard Plus",
-      "documentationVersion": "3.9.0",
+      "documentationVersion": "3.9.1",
       "description": "Aims to be as close to a vanilla balance patch as possible, with no changes that deviate from main series Pokemon data. Suitable for new players.",
       "dataPath": "data/hard-plus",
       "assetNamespace": "hard-plus",
