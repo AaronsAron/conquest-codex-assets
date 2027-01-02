@@ -845,8 +845,8 @@
 
     "usesValue": false,
 
-    "shortDescription": "Allows its Warrior to use their Warrior Skill twice.",
-    "longDescription": "The Warrior linked with this Pokemon can use their Warrior Skill twice during the battle."
+    "shortDescription": "This Pokemon gains the benefits of all allied Warrior Skills (excluding taking extra turns).",
+    "longDescription": "This Pokemon is affected by all allied Warrior Skills, regardless of where it is on the battlefield. However, this effect does not apply to Warrior Skills which allow a Pokemon to move a second time in a turn."
   },
 
   {
