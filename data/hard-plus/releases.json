@@ -2,6 +2,14 @@
   "gameId": "hard-plus",
   "releases": [
     {
+      "version": "3.9.1",
+      "date": "2026-12-28",
+      "changes": [
+        "Reverted Bullet Seed animation.",
+        "Reworked Strategist."
+      ]
+    },
+    {
       "version": "3.9.0",
       "date": "2026-12-23",
       "changes": [
