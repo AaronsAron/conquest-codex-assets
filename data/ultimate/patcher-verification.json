@@ -10,7 +10,7 @@
           "label": "Ultimate v4.0.5",
           "format": "xdelta",
           "patchSha256": "7c0c397d47e3ceaaff1f7ec78b34babc4a8e8a43c7672049ef50e720bad8f0e1",
-          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "verificationStatus": "verified",
           "sources": [
             {
               "sourceId": "vpyt-version-0",
@@ -24,7 +24,7 @@
           "label": "Ultimate v4.0.5 BPS",
           "format": "bps",
           "patchSha256": "3ce36023c8947ea78e80688ca51cd6be923fe4679c7327ed77716781d853fb42",
-          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "verificationStatus": "verified",
           "sources": [
             {
               "sourceId": "vpyt-version-0",
