@@ -1,0 +1,21 @@
+{
+  "gameId": "hard-plus",
+  "resources": [
+    {
+      "id": "viability-guide",
+      "title": "Viability Guide",
+      "description": "A guide to Pokémon viability in Hard Plus.",
+      "fileName": "viability-guide.docx",
+      "path": "resources/viability-guide.docx",
+      "type": "docx"
+    },
+    {
+      "id": "hard-plus-save-file",
+      "title": "Hard Plus Save File",
+      "description": "A Pokémon Conquest Hard Plus save file.",
+      "fileName": "Pokemon_Conquest_Hard_Plus.dsv",
+      "path": "resources/Pokemon_Conquest_Hard_Plus.dsv",
+      "type": "dsv"
+    }
+  ]
+}
