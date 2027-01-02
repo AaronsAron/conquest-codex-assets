@@ -10,7 +10,7 @@
           "label": "Hard Plus v3.9.1",
           "format": "xdelta",
           "patchSha256": "c690f0adb2448c78a0c8a43fe2f90b14e83d3d68bf49916034e1c8b767b18701",
-          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "verificationStatus": "verified",
           "sources": [
             {
               "sourceId": "vpyt-version-0",
@@ -24,7 +24,7 @@
           "label": "Hard Plus v3.9.1 BPS",
           "format": "bps",
           "patchSha256": "770f9b8024036989155014d6f0ade48b760dfa3b07d2155c53d2138add666f43",
-          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "verificationStatus": "verified",
           "sources": [
             {
               "sourceId": "vpyt-version-0",
