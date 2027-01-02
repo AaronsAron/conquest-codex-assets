@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ultimate",
+  "releases": [
+    {
+      "version": "4.0.5",
+      "patches": [
+        {
+          "id": "ultimate-4.0.5",
+          "label": "Ultimate v4.0.5",
+          "format": "xdelta",
+          "patchSha256": "7c0c397d47e3ceaaff1f7ec78b34babc4a8e8a43c7672049ef50e720bad8f0e1",
+          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "b0e8e27e718bcd7aa9f6fb21bd098b15429aad42475fcc58760d6167f242f665",
+              "outputSize": 268435456
+            }
+          ]
+        },
+        {
+          "id": "ultimate-4.0.5-bps",
+          "label": "Ultimate v4.0.5 BPS",
+          "format": "bps",
+          "patchSha256": "3ce36023c8947ea78e80688ca51cd6be923fe4679c7327ed77716781d853fb42",
+          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "b0e8e27e718bcd7aa9f6fb21bd098b15429aad42475fcc58760d6167f242f665",
+              "outputSize": 268435456
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "patches": [
+        {
+          "id": "ultimate-4.0.4",
+          "label": "Ultimate v4.0.4",
+          "format": "xdelta",
+          "patchSha256": "a2809da6c4dfe33f2795624c5a0afc894cd644190b19e5b7a5753c3ffa07898e",
+          "verificationStatus": "expected-output-verified-wrapper-untested",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "6e225b228896aa7947eae910daf61b9290768c403a6acd306f7cb13e5948071d",
+              "outputSize": 268435456
+            }
+          ]
+        },
+        {
+          "id": "ultimate-4.0.4-bps",
+          "label": "Ultimate v4.0.4 BPS",
+          "format": "bps",
+          "patchSha256": "fe90d9eff2c5c9e78a35d728dab350194b0e9d7035bee4353070e9d8290ad285",
+          "verificationStatus": "verified",
+          "sources": [
+            {
+              "sourceId": "vpyt-version-0",
+              "outputSha256": "6e225b228896aa7947eae910daf61b9290768c403a6acd306f7cb13e5948071d",
+              "outputSize": 268435456
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,17 @@
   "gameId": "ultimate",
   "releases": [
     {
+      "version": "4.0.5",
+      "date": "2027-01-01",
+      "changes": [
+        "Corrected an issue where Marshadow might not appear correctly in the wild.",
+        "Corrected an issue that incorrectly allowed Giga Impact to be used again on the turn after successfully hitting a target.",
+        "Corrected an issue that caused Spirit Shackle to have no 100% link effect.",
+        "Updated the swarm Pokémon for all kingdoms."
+      ]
+    },
+
+    {
       "version": "4.0.4",
       "date": "2026-03-31",
       "changes": [

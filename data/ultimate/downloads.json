@@ -1,7 +1,31 @@
 {
   "gameId": "ultimate",
-  "latestDownloadVersion": "4.0.4",
+  "latestDownloadVersion": "4.0.5",
   "releases": [
+    {
+      "version": "4.0.5",
+      "releaseTag": "ultimate-v4.0.5",
+      "downloads": {
+        "rlmod": {
+          "fileName": "Pokémon_Conquest__Ultimate_v4.0.5.rlmod",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.5/Pok%C3%A9mon_Conquest__Ultimate_v4.0.5.rlmod",
+          "sizeBytes": 10709612,
+          "sha256": "c855be3241e2c9479170d1b7edd1bed4fe397b65cd1ecde487b415cb8758399a"
+        },
+        "xdelta": {
+          "fileName": "Pokemon_Conquest_Ultimate_v4.0.5.xdelta",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.5/Pokemon_Conquest_Ultimate_v4.0.5.xdelta",
+          "sizeBytes": 7894951,
+          "sha256": "7c0c397d47e3ceaaff1f7ec78b34babc4a8e8a43c7672049ef50e720bad8f0e1"
+        },
+        "bps": {
+          "fileName": "Pokemon_Conquest_Ultimate_v4.0.5.bps",
+          "url": "https://github.com/AaronsAron/conquest-codex-patches/releases/download/ultimate-v4.0.5/Pokemon_Conquest_Ultimate_v4.0.5.bps",
+          "sizeBytes": 105518690,
+          "sha256": "3ce36023c8947ea78e80688ca51cd6be923fe4679c7327ed77716781d853fb42"
+        }
+      }
+    },
     {
       "version": "4.0.4",
       "releaseTag": "ultimate-v4.0.4",
