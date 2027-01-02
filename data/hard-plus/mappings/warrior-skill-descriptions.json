@@ -187,8 +187,8 @@
     "skillIndex": 32,
     "skillName": "Strategist",
 
-    "shortDescription": "All allies: +1 Speed and blocks status and critical hits for three turns.",
-    "longDescription": "Raises the Speed stat by one stage of all allied Pokemon, blocks enemies from landing critical hits on allied Pokemon, and prevents allied Pokemon from being afflicted with status conditions. These effects last until the end of its third turn after activation."
+    "shortDescription": "All allies: +50% chance to flinch targets, +90% move secondary effect chance, and Range to 0 for one turn.",
+    "longDescription": "All allied Pokemon's moves have a 50% chance to make the target flinch and a 90% increased chance of it's secondary effects triggering. The Range of all allied Pokemon is lowered to zero. These effects last until the end of this turn."
   },
 
   {
