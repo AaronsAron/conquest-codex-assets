@@ -12,7 +12,7 @@
     {
       "id": "hard-plus-save-file",
       "title": "Hard Plus Save File",
-      "description": "A Pokémon Conquest Hard Plus save file.",
+      "description": "A fully completed Pokémon Conquest Hard Plus save file.",
       "fileName": "Pokemon_Conquest_Hard_Plus.dsv",
       "path": "resources/Pokemon_Conquest_Hard_Plus.dsv",
       "type": "dsv"
