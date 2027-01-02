@@ -522,7 +522,7 @@
 
   {
     "skillIndex": 35,
-    "name": "Nene Ninp?",
+    "name": "Nene Ninpo",
 
     "target": { "index": 0, "name": "Self" },
     "duration": 1,
@@ -538,7 +538,7 @@
 
   {
     "skillIndex": 36,
-    "name": "F?rin Kazan",
+    "name": "Furin Kazan",
 
     "target": { "index": 1, "name": "Self and Adjacent Allies" },
     "duration": 3,
