@@ -18,7 +18,7 @@
       "websiteId": "ultimate",
       "displayName": "Ultimate",
       "fullName": "Pokémon Conquest: Ultimate",
-      "documentationVersion": "4.0.4",
+      "documentationVersion": "4.0.5",
       "description": "Adds 150 Pokémon from Generations 1-9, with a comprehensive gameplay overhaul, extensive rebalancing, and significantly increased difficulty.",
       "dataPath": "data/ultimate",
       "assetNamespace": "ultimate",
